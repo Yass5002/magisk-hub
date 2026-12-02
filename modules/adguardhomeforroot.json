@@ -10,12 +10,12 @@
   ],
   "license": "MIT",
   "icon": null,
-  "stars": 1627,
+  "stars": 1630,
   "latestRelease": {
-    "tag": "20261027",
-    "publishedAt": "2026-10-27T13:11:11Z",
-    "url": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/tag/20261027",
-    "downloadUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20261027/AdGuardHomeForRoot_arm64.zip",
+    "tag": "20261201",
+    "publishedAt": "2026-12-01T06:34:00Z",
+    "url": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/tag/20261201",
+    "downloadUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20261201/AdGuardHomeForRoot_arm64.zip",
     "assetName": "AdGuardHomeForRoot_arm64.zip"
   },
   "seo": {

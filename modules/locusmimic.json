@@ -12,11 +12,11 @@
   "icon": "assets/icons/locusmimic.png",
   "stars": 157,
   "latestRelease": {
-    "tag": "20302-2.3.2",
-    "publishedAt": "2026-11-05T12:10:58Z",
-    "url": "https://github.com/wchunlin1006/LocusMimic/releases/tag/20302-2.3.2",
-    "downloadUrl": "https://github.com/wchunlin1006/LocusMimic/releases/download/20302-2.3.2/LocusMimic-2.3.2-20261105.apk",
-    "assetName": "LocusMimic-2.3.2-20261105.apk"
+    "tag": "20400-2.4.0",
+    "publishedAt": "2026-12-01T13:16:18Z",
+    "url": "https://github.com/wchunlin1006/LocusMimic/releases/tag/20400-2.4.0",
+    "downloadUrl": "https://github.com/wchunlin1006/LocusMimic/releases/download/20400-2.4.0/LocusMimic-2.4.0-20261201.apk",
+    "assetName": "LocusMimic-2.4.0-20261201.apk"
   },
   "seo": {
     "title": "LocusMimic Location & Route Simulator (com.locusmimic.app) – Download | Magisk Hub",
