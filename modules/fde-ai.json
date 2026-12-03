@@ -1,7 +1,7 @@
 {
   "id": "fde-ai",
   "name": "FDE.AI",
-  "repo": "feravolt/FDE.AI-docs",
+  "repo": "fitsuli/FDE.AI-docs",
   "category": "performance-kernel",
   "softwareType": "standalone-app",
   "description": "Systemless AI-driven Android optimizer tuning kernel, VM, CPU/GPU governors, thermal throttling, and charging behavior for rooted devices.",
@@ -14,11 +14,11 @@
   "icon": "assets/icons/fde-ai.png",
   "stars": 701,
   "latestRelease": {
-    "tag": "26.08.1",
-    "publishedAt": "2026-08-19T16:48:46Z",
-    "url": "https://github.com/feravolt/FDE.AI-docs/releases/tag/26.08.1",
-    "downloadUrl": "https://github.com/feravolt/FDE.AI-docs/releases/download/26.08.1/FDE.AI-v26.08.1.apk",
-    "assetName": "FDE.AI-v26.08.1.apk"
+    "tag": "26.12.1",
+    "publishedAt": "2026-12-02T20:04:54Z",
+    "url": "https://github.com/fitsuli/FDE.AI-docs/releases/tag/26.12.1",
+    "downloadUrl": "https://github.com/fitsuli/FDE.AI-docs/releases/download/26.12.1/FDE.AI-v26.12.1.apk",
+    "assetName": "FDE.AI-v26.12.1.apk"
   },
   "seo": {
     "title": "FDE.AI – Systemless Kernel & AI Optimizer (APK) | Magisk Hub",
