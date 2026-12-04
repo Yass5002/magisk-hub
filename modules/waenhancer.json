@@ -15,11 +15,11 @@
   "icon": "assets/icons/waenhancer.png",
   "stars": 1947,
   "latestRelease": {
-    "tag": "1.6.8-b3184915",
-    "publishedAt": "2026-12-02T10:58:42Z",
-    "url": "https://github.com/Waenhancer-Dev/WaEnhancer/releases/tag/1.6.8-b3184915",
-    "downloadUrl": "https://github.com/Waenhancer-Dev/WaEnhancer/releases/download/1.6.8-b3184915/WaEnhancer-1.6.8.B3184915.apk",
-    "assetName": "WaEnhancer-1.6.8.B3184915.apk"
+    "tag": "1.6.9-8fcc9d81",
+    "publishedAt": "2026-12-04T12:59:03Z",
+    "url": "https://github.com/Waenhancer-Dev/WaEnhancer/releases/tag/1.6.9-8fcc9d81",
+    "downloadUrl": "https://github.com/Waenhancer-Dev/WaEnhancer/releases/download/1.6.9-8fcc9d81/WaEnhancer-1.6.9.8FCC9D81.apk",
+    "assetName": "WaEnhancer-1.6.9.8FCC9D81.apk"
   },
   "seo": {
     "title": "WaEnhancer – WhatsApp Privacy & UI Xposed Module | Magisk Hub",
