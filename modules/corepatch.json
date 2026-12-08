@@ -13,12 +13,12 @@
   ],
   "license": "GPL-2.0-only",
   "icon": "assets/icons/corepatch.png",
-  "stars": 3648,
+  "stars": 3652,
   "latestRelease": {
-    "tag": "N-1.0",
-    "publishedAt": "2026-07-19T06:50:27Z",
-    "url": "https://github.com/LSPosed/CorePatch/releases/tag/N-1.0",
-    "downloadUrl": "https://github.com/LSPosed/CorePatch/releases/download/N-1.0/app-release.apk",
+    "tag": "N-1.1",
+    "publishedAt": "2026-12-08T14:33:35Z",
+    "url": "https://github.com/LSPosed/CorePatch/releases/tag/N-1.1",
+    "downloadUrl": "https://github.com/LSPosed/CorePatch/releases/download/N-1.1/app-release.apk",
     "assetName": "app-release.apk"
   },
   "seo": {
