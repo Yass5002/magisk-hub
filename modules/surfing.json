@@ -11,13 +11,13 @@
   ],
   "license": "GPL-3.0",
   "icon": "assets/icons/surfing.png",
-  "stars": 2561,
+  "stars": 2563,
   "latestRelease": {
-    "tag": "v7.9.0",
-    "publishedAt": "2026-11-14T23:15:54Z",
-    "url": "https://github.com/GitMetaio/Surfing/releases/tag/v7.9.0",
-    "downloadUrl": "https://github.com/GitMetaio/Surfing/releases/download/v7.9.0/Surfing_v7.9.0_release.zip",
-    "assetName": "Surfing_v7.9.0_release.zip"
+    "tag": "v7.10.0",
+    "publishedAt": "2026-12-07T17:00:33Z",
+    "url": "https://github.com/GitMetaio/Surfing/releases/tag/v7.10.0",
+    "downloadUrl": "https://github.com/GitMetaio/Surfing/releases/download/v7.10.0/Surfing_v7.10.0_release.zip",
+    "assetName": "Surfing_v7.10.0_release.zip"
   },
   "seo": {
     "title": "Surfing – Download (Magisk/KSU) | Magisk Hub",
