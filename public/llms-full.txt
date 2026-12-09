@@ -16,7 +16,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: flashable-module
 - Source Channel: github
 - Supported Platforms: Magisk
-- GitHub Stars: 64,630
+- GitHub Stars: 64,638
 - Latest Release: v31.1
 - Download Asset: https://github.com/topjohnwu/Magisk/releases/download/v31.1/Magisk-v31.1.apk
 - Upstream Source: https://github.com/topjohnwu/Magisk
@@ -29,7 +29,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: standalone-app
 - Source Channel: github
 - Supported Platforms: Shizuku, Rootless, Magisk, KernelSU, APatch
-- GitHub Stars: 35,864
+- GitHub Stars: 35,890
 - Latest Release: v13.6.0
 - Download Asset: https://github.com/RikkaApps/Shizuku/releases/download/v13.6.0/shizuku-v13.6.0.r1086.2650830c-release.apk
 - Upstream Source: https://github.com/RikkaApps/Shizuku
@@ -42,7 +42,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: standalone-app
 - Source Channel: github
 - Supported Platforms: Magisk, KernelSU, APatch, LSPosed
-- GitHub Stars: 31,186
+- GitHub Stars: 31,190
 - Latest Release: v1.0.4
 - Download Asset: https://github.com/librepods-org/librepods/releases/download/v1.0.4/LibrePods-FOSS-v1.0.4-100040301-release.apk
 - Upstream Source: https://github.com/librepods-org/librepods
@@ -55,7 +55,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: flashable-module
 - Source Channel: github
 - Supported Platforms: Magisk, KernelSU, APatch
-- GitHub Stars: 25,867
+- GitHub Stars: 25,873
 - Latest Release: v1.9.2
 - Download Asset: https://github.com/LSPosed/LSPosed/releases/download/v1.9.2/LSPosed-v1.9.2-7024-riru-release.zip
 - Upstream Source: https://github.com/LSPosed/LSPosed
@@ -68,7 +68,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: standalone-app
 - Source Channel: github
 - Supported Platforms: KernelSU
-- GitHub Stars: 21,562
+- GitHub Stars: 21,573
 - Latest Release: v3.3.1
 - Download Asset: https://github.com/tiann/KernelSU/releases/download/v3.3.1/KernelSU_v3.3.1_32680-release.apk
 - Upstream Source: https://github.com/tiann/KernelSU
@@ -93,7 +93,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: flashable-module
 - Source Channel: github
 - Supported Platforms: Magisk
-- GitHub Stars: 13,510
+- GitHub Stars: 13,514
 - Latest Release: v2.2
 - Download Asset: https://github.com/JingMatrix/Vector/releases/download/v2.2/Vector-v2.2-3080-Release.zip
 - Upstream Source: https://github.com/JingMatrix/Vector
@@ -118,7 +118,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: flashable-module
 - Source Channel: github
 - Supported Platforms: Magisk, KernelSU, APatch
-- GitHub Stars: 11,379
+- GitHub Stars: 11,384
 - Latest Release: v1.5.3
 - Download Asset: https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.5.3/Zygisk-Next-1.5.3-880-22a1bf5-release.zip
 - Upstream Source: https://github.com/Dr-TSNG/ZygiskNext
@@ -131,7 +131,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: standalone-app
 - Source Channel: github
 - Supported Platforms: Shizuku, Magisk, KernelSU, APatch
-- GitHub Stars: 9,859
+- GitHub Stars: 9,864
 - Latest Release: v4.1.1
 - Download Asset: https://github.com/MuntashirAkon/AppManager/releases/download/v4.1.1/AppManager_v4.1.1.apk
 - Upstream Source: https://github.com/MuntashirAkon/AppManager
@@ -144,7 +144,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: standalone-app
 - Source Channel: github
 - Supported Platforms: Shizuku, Magisk, KernelSU, APatch
-- GitHub Stars: 9,686
+- GitHub Stars: 9,694
 - Latest Release: v1.7.5
 - Download Asset: https://github.com/zhanghai/MaterialFiles/releases/download/v1.7.5/app-release-universal.apk
 - Upstream Source: https://github.com/zhanghai/MaterialFiles
@@ -157,7 +157,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: standalone-app
 - Source Channel: github
 - Supported Platforms: APatch
-- GitHub Stars: 8,296
+- GitHub Stars: 8,297
 - Latest Release: 11289
 - Download Asset: https://github.com/bmax121/APatch/releases/download/11289/APatch_11289_e5b8618_HEAD-release-signed.apk
 - Upstream Source: https://github.com/bmax121/APatch
@@ -170,7 +170,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: standalone-app
 - Source Channel: github
 - Supported Platforms: Shizuku, Rootless, Magisk, KernelSU, APatch
-- GitHub Stars: 8,201
+- GitHub Stars: 8,220
 - Latest Release: v4.1.0
 - Download Asset: https://github.com/samolego/Canta/releases/download/v4.1.0/androidApp-release.apk
 - Upstream Source: https://github.com/samolego/Canta
@@ -195,7 +195,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: standalone-app
 - Source Channel: github
 - Supported Platforms: Rootless, Shizuku, Magisk, KernelSU, APatch
-- GitHub Stars: 7,879
+- GitHub Stars: 7,886
 - Latest Release: 26.09
 - Download Asset: https://github.com/wxxsfxyzm/InstallerX-Revived/releases/download/26.09/InstallerX-Revived-online-26.09.apk
 - Upstream Source: https://github.com/wxxsfxyzm/InstallerX-Revived
@@ -220,7 +220,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: standalone-app
 - Source Channel: github
 - Supported Platforms: Shizuku, Rootless, Magisk, KernelSU, APatch
-- GitHub Stars: 7,673
+- GitHub Stars: 7,676
 - Latest Release: v1.11.0
 - Download Asset: https://github.com/aistra0528/Hail/releases/download/v1.11.0/Hail-v1.11.0.apk
 - Upstream Source: https://github.com/aistra0528/Hail
@@ -245,9 +245,9 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: standalone-app
 - Source Channel: github
 - Supported Platforms: Rootless, Magisk, KernelSU, APatch
-- GitHub Stars: 7,032
-- Latest Release: 3.3.18
-- Download Asset: https://github.com/reqable/reqable-app/releases/download/3.3.18/reqable-app-android-arm64.apk
+- GitHub Stars: 7,035
+- Latest Release: 3.3.19
+- Download Asset: https://github.com/reqable/reqable-app/releases/download/3.3.19/reqable-app-android-arm64.apk
 - Upstream Source: https://github.com/reqable/reqable-app
 
 ### Multi-OEM Dynamic Boot Animation (`multi-oem-bootanimation`)
@@ -295,7 +295,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: flashable-module
 - Source Channel: github
 - Supported Platforms: Magisk, KernelSU, APatch
-- GitHub Stars: 6,384
+- GitHub Stars: 6,386
 - Latest Release: shamiko-414
 - Download Asset: https://github.com/LSPosed/LSPosed.github.io/releases/download/shamiko-414/Shamiko-v1.2.5-414-release.zip
 - Upstream Source: https://github.com/LSPosed/LSPosed.github.io
@@ -332,7 +332,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: flashable-module
 - Source Channel: github
 - Supported Platforms: Magisk
-- GitHub Stars: 4,762
+- GitHub Stars: 4,763
 - Latest Release: v19
 - Download Asset: https://github.com/osm0sis/PlayIntegrityFork/releases/download/v19/PlayIntegrityFork-v19.zip
 - Upstream Source: https://github.com/osm0sis/PlayIntegrityFork
@@ -357,7 +357,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: standalone-app
 - Source Channel: github
 - Supported Platforms: Rootless, Shizuku, Magisk, KernelSU, APatch
-- GitHub Stars: 4,652
+- GitHub Stars: 4,653
 - Latest Release: v2.13.1
 - Download Asset: https://github.com/iamr0s/Dhizuku/releases/download/v2.13.1/Dhizuku_v2.13.1.apk
 - Upstream Source: https://github.com/iamr0s/Dhizuku
@@ -383,7 +383,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: flashable-module
 - Source Channel: github
 - Supported Platforms: Magisk, KernelSU, APatch
-- GitHub Stars: 4,487
+- GitHub Stars: 4,489
 - Latest Release: oss-177
 - Download Asset: https://github.com/frknkrc44/HMA-OSS/releases/download/oss-177/HMA-OSS-ZYGISK-oss-177-release.zip
 - Upstream Source: https://github.com/frknkrc44/HMA-OSS
@@ -396,7 +396,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: flashable-module
 - Source Channel: github
 - Supported Platforms: Magisk
-- GitHub Stars: 4,295
+- GitHub Stars: 4,296
 - Latest Release: v4.9-inject-s
 - Download Asset: https://github.com/KOWX712/PlayIntegrityFix/releases/download/v4.9-inject-s/PlayIntegrityFix_v4.9-inject-s.zip
 - Upstream Source: https://github.com/KOWX712/PlayIntegrityFix
@@ -422,7 +422,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: flashable-module
 - Source Channel: github
 - Supported Platforms: Magisk, KernelSU, APatch
-- GitHub Stars: 4,216
+- GitHub Stars: 4,217
 - Latest Release: v1.0.0
 - Download Asset: https://github.com/PerformanC/ReZygisk/releases/download/v1.0.0/ReZygisk-v1.0.0-release.zip
 - Upstream Source: https://github.com/PerformanC/ReZygisk
@@ -447,7 +447,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: xposed-module
 - Source Channel: github
 - Supported Platforms: LSPosed, Magisk, KernelSU, APatch
-- GitHub Stars: 3,652
+- GitHub Stars: 3,659
 - Latest Release: N-1.1
 - Download Asset: https://github.com/LSPosed/CorePatch/releases/download/N-1.1/app-release.apk
 - Upstream Source: https://github.com/LSPosed/CorePatch
@@ -460,7 +460,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: flashable-module
 - Source Channel: github
 - Supported Platforms: KernelSU, APatch, Magisk
-- GitHub Stars: 3,582
+- GitHub Stars: 3,583
 - Latest Release: v4.4
 - Download Asset: https://github.com/KOWX712/Tricky-Addon-Update-Target-List/releases/download/v4.4/TrickyAddonModule-v4.4.zip
 - Upstream Source: https://github.com/KOWX712/Tricky-Addon-Update-Target-List
@@ -473,7 +473,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: standalone-app
 - Source Channel: github
 - Supported Platforms: Shizuku, Rootless, Magisk, KernelSU, APatch
-- GitHub Stars: 3,521
+- GitHub Stars: 3,522
 - Latest Release: 0.9.2
 - Download Asset: https://github.com/zacharee/InstallWithOptions/releases/download/0.9.2/InstallWithOptions_0.9.2-release.apk
 - Upstream Source: https://github.com/zacharee/InstallWithOptions
@@ -523,7 +523,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: flashable-module
 - Source Channel: github
 - Supported Platforms: Magisk, KernelSU
-- GitHub Stars: 2,888
+- GitHub Stars: 2,892
 - Latest Release: v4.0
 - Download Asset: https://github.com/JingMatrix/TEESimulator/releases/download/v4.0/TEESimulator-v4.0-34-Release.zip
 - Upstream Source: https://github.com/JingMatrix/TEESimulator
@@ -536,7 +536,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: flashable-module
 - Source Channel: github
 - Supported Platforms: Magisk, KernelSU
-- GitHub Stars: 2,837
+- GitHub Stars: 2,838
 - Latest Release: v1.5.2+_R28
 - Download Asset: https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R28/ksu_module_susfs_1.5.2%2B.zip
 - Upstream Source: https://github.com/sidex15/susfs4ksu-module
@@ -549,7 +549,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: flashable-module
 - Source Channel: github
 - Supported Platforms: Magisk
-- GitHub Stars: 2,784
+- GitHub Stars: 2,785
 - Latest Release: Kana
 - Download Asset: https://github.com/nakixii/Magisk_AsoulOpt/releases/download/Kana/Magisk_AsoulOpt_Kana.zip
 - Upstream Source: https://github.com/nakixii/Magisk_AsoulOpt
@@ -562,7 +562,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: flashable-module
 - Source Channel: github
 - Supported Platforms: Magisk, KernelSU, APatch
-- GitHub Stars: 2,708
+- GitHub Stars: 2,712
 - Latest Release: v2.4
 - Download Asset: https://github.com/JingMatrix/NeoZygisk/releases/download/v2.4/NeoZygisk-v2.4-289-release.zip
 - Upstream Source: https://github.com/JingMatrix/NeoZygisk
@@ -601,7 +601,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: flashable-module
 - Source Channel: github
 - Supported Platforms: Magisk, KernelSU
-- GitHub Stars: 2,564
+- GitHub Stars: 2,566
 - Latest Release: v7.10.0
 - Download Asset: https://github.com/GitMetaio/Surfing/releases/download/v7.10.0/Surfing_v7.10.0_release.zip
 - Upstream Source: https://github.com/GitMetaio/Surfing
@@ -651,7 +651,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: flashable-module
 - Source Channel: github
 - Supported Platforms: Magisk, KernelSU
-- GitHub Stars: 2,238
+- GitHub Stars: 2,240
 - Latest Release: v1.24.0
 - Download Asset: https://github.com/j-hc/zygisk-detach/releases/download/v1.24.0/zygisk-detach-v1.24.0.zip
 - Upstream Source: https://github.com/j-hc/zygisk-detach
@@ -664,7 +664,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: standalone-app
 - Source Channel: github
 - Supported Platforms: Rootless, Magisk, KernelSU, APatch
-- GitHub Stars: 2,234
+- GitHub Stars: 2,235
 - Latest Release: v1.8.4
 - Download Asset: https://github.com/vvb2060/KeyAttestation/releases/download/v1.8.4/KeyAttestation-v1.8.4.apk
 - Upstream Source: https://github.com/vvb2060/KeyAttestation
@@ -689,7 +689,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: flashable-module
 - Source Channel: github
 - Supported Platforms: Magisk, KernelSU
-- GitHub Stars: 2,111
+- GitHub Stars: 2,108
 - Latest Release: v6.0.1-282
 - Download Asset: https://github.com/Enginex0/TEESimulator-RS/releases/download/v6.0.1-282/TEESimulator-RS-v6.0.1-282-Release.zip
 - Upstream Source: https://github.com/Enginex0/TEESimulator-RS
@@ -777,7 +777,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: flashable-module
 - Source Channel: github
 - Supported Platforms: Magisk
-- GitHub Stars: 1,641
+- GitHub Stars: 1,642
 - Latest Release: 20261205
 - Download Asset: https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20261205/AdGuardHomeForRoot_arm64.zip
 - Upstream Source: https://github.com/twoone-3/AdGuardHomeForRoot
@@ -803,7 +803,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: flashable-module
 - Source Channel: github
 - Supported Platforms: Magisk
-- GitHub Stars: 1,603
+- GitHub Stars: 1,604
 - Latest Release: Uperf-Game-Turbo-1.51
 - Download Asset: https://github.com/yinwanxi/Uperf-Game-Turbo/releases/download/Uperf-Game-Turbo-1.51/Uperf_Game_Turbo-1.51.zip
 - Upstream Source: https://github.com/yinwanxi/Uperf-Game-Turbo
@@ -816,7 +816,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: flashable-module
 - Source Channel: github
 - Supported Platforms: Magisk, KernelSU
-- GitHub Stars: 1,593
+- GitHub Stars: 1,594
 - Latest Release: v2.1.5
 - Download Asset: https://github.com/bindhosts/bindhosts/releases/download/v2.1.5/bindhosts.zip
 - Upstream Source: https://github.com/bindhosts/bindhosts
@@ -854,7 +854,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: flashable-module
 - Source Channel: github
 - Supported Platforms: Magisk
-- GitHub Stars: 1,526
+- GitHub Stars: 1,528
 - Latest Release: v8.7.4
 - Download Asset: https://github.com/Fanju6/NetProxy-Magisk/releases/download/v8.7.4/NetProxy_v8.7.4_1134.zip
 - Upstream Source: https://github.com/Fanju6/NetProxy-Magisk
@@ -871,6 +871,19 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Latest Release: v1.0.0
 - Download Asset: https://apk.magisk.vip/download.php?id=74
 
+### Magisk-Frida (`magisk-frida`)
+- Description: Packs and runs the official frida-server daemon systemlessly on boot across ARM, ARM64, x86, and x86_64 devices with Action toggle support.
+- Module URL: https://magisk.yssn.tech/modules/magisk-frida/
+- Chinese Module URL: https://magisk.yssn.tech/zh/modules/magisk-frida/
+- Category: https://magisk.yssn.tech/categories/development-instrumentation/
+- Software Type: flashable-module
+- Source Channel: github
+- Supported Platforms: Magisk, KernelSU, APatch
+- GitHub Stars: 1,495
+- Latest Release: 17.31.1-1
+- Download Asset: https://github.com/ViRb3/magisk-frida/releases/download/17.31.1-1/MagiskFrida-17.31.1-1.zip
+- Upstream Source: https://github.com/ViRb3/magisk-frida
+
 ### MIUI Camera Feature Completion & Expansion (`miui-camera-feature-expansion`)
 - Description: Systemless privileged MIUI Camera upgrade unlocking 480FPS slow motion, Super Moon, Clone, Movie Frame, Multi-Camera concurrent recording, and Pro photography profiles.
 - Module URL: https://magisk.yssn.tech/modules/miui-camera-feature-expansion/
@@ -883,19 +896,6 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Latest Release: v4.3.001951.0
 - Download Asset: https://apk.magisk.vip/download.php?id=290
 
-### Magisk-Frida (`magisk-frida`)
-- Description: Packs and runs the official frida-server daemon systemlessly on boot across ARM, ARM64, x86, and x86_64 devices with Action toggle support.
-- Module URL: https://magisk.yssn.tech/modules/magisk-frida/
-- Chinese Module URL: https://magisk.yssn.tech/zh/modules/magisk-frida/
-- Category: https://magisk.yssn.tech/categories/development-instrumentation/
-- Software Type: flashable-module
-- Source Channel: github
-- Supported Platforms: Magisk, KernelSU, APatch
-- GitHub Stars: 1,494
-- Latest Release: 17.31.1-1
-- Download Asset: https://github.com/ViRb3/magisk-frida/releases/download/17.31.1-1/MagiskFrida-17.31.1-1.zip
-- Upstream Source: https://github.com/ViRb3/magisk-frida
-
 ### DisableFlagSecure (Enable Screenshot) (`disable-flag-secure`)
 - Description: Official LSPosed module that enables screenshots and screen recording in FLAG_SECURE-protected apps while disabling Android 14+ screenshot and Android 15+ recording detection.
 - Module URL: https://magisk.yssn.tech/modules/disable-flag-secure/
@@ -904,7 +904,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: xposed-module
 - Source Channel: github
 - Supported Platforms: LSPosed, Magisk, KernelSU, APatch
-- GitHub Stars: 1,443
+- GitHub Stars: 1,444
 - Latest Release: v5.0.1
 - Download Asset: https://github.com/LSPosed/DisableFlagSecure/releases/download/v5.0.1/app-release.apk
 - Upstream Source: https://github.com/LSPosed/DisableFlagSecure
@@ -917,7 +917,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: flashable-module
 - Source Channel: github
 - Supported Platforms: Magisk, KernelSU, APatch
-- GitHub Stars: 1,405
+- GitHub Stars: 1,406
 - Latest Release: v5.53.1
 - Download Asset: https://github.com/Enginex0/tricky-addon-enhanced/releases/download/v5.53.1/TA_enhanced-v5.53.1.zip
 - Upstream Source: https://github.com/Enginex0/tricky-addon-enhanced
@@ -930,7 +930,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: flashable-module
 - Source Channel: github
 - Supported Platforms: Magisk
-- GitHub Stars: 1,387
+- GitHub Stars: 1,388
 - Latest Release: 0.0.7
 - Download Asset: https://github.com/MhmRdd/NoHello/releases/download/0.0.7/Nohello-v0.0.7-53-4d53ecf-release.zip
 - Upstream Source: https://github.com/MhmRdd/NoHello
@@ -1051,7 +1051,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: flashable-module
 - Source Channel: github
 - Supported Platforms: Magisk, KernelSU, APatch
-- GitHub Stars: 1,183
+- GitHub Stars: 1,185
 - Latest Release: 13614
 - Download Asset: https://github.com/Magisk-Modules-Repo/busybox-ndk/releases/download/13614/UPDATE-Busybox.Installer.v1.36.1-ALL-signed.zip
 - Upstream Source: https://github.com/Magisk-Modules-Repo/busybox-ndk
@@ -1089,7 +1089,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: flashable-module
 - Source Channel: github
 - Supported Platforms: KernelSU, APatch, Magisk
-- GitHub Stars: 1,125
+- GitHub Stars: 1,126
 - Latest Release: v4.9.1
 - Download Asset: https://github.com/shadow3aaa/fas-rs/releases/download/v4.9.1/fas-rs.zip
 - Upstream Source: https://github.com/shadow3aaa/fas-rs
@@ -1223,7 +1223,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: flashable-module
 - Source Channel: github
 - Supported Platforms: Magisk, KernelSU
-- GitHub Stars: 958
+- GitHub Stars: 957
 - Latest Release: v1.7.0
 - Download Asset: https://github.com/Seyud/device_faker/releases/download/v1.7.0/device_faker_v1.7.0.zip
 - Upstream Source: https://github.com/Seyud/device_faker
@@ -1260,7 +1260,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: flashable-module
 - Source Channel: github
 - Supported Platforms: Magisk, KernelSU
-- GitHub Stars: 872
+- GitHub Stars: 874
 - Latest Release: v2.0.0
 - Download Asset: https://github.com/dpejoh/specter/releases/download/v2.0.0/specter-v2.0.0.zip
 - Upstream Source: https://github.com/dpejoh/specter
@@ -1298,7 +1298,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: flashable-module
 - Source Channel: github
 - Supported Platforms: Magisk, KernelSU
-- GitHub Stars: 851
+- GitHub Stars: 853
 - Latest Release: 1.3.0-7742865
 - Download Asset: https://github.com/qwq233/OhMyKeymint/releases/download/1.3.0-7742865/OhMyKeymint-release-arm64-v8a-1.3.0-7742865.zip
 - Upstream Source: https://github.com/qwq233/OhMyKeymint
@@ -1311,7 +1311,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: flashable-module
 - Source Channel: github
 - Supported Platforms: Magisk
-- GitHub Stars: 817
+- GitHub Stars: 818
 - Latest Release: v30.0
 - Download Asset: https://github.com/DanGLVK/Hide-Navbar/releases/download/v30.0/HideNavBar.zip
 - Upstream Source: https://github.com/DanGLVK/Hide-Navbar
@@ -1373,7 +1373,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: flashable-module
 - Source Channel: github
 - Supported Platforms: Magisk, KernelSU
-- GitHub Stars: 733
+- GitHub Stars: 734
 - Latest Release: v1.3.1
 - Download Asset: https://github.com/okhsunrog/vpnhide/releases/download/v1.3.1/vpnhide-kpm.zip
 - Upstream Source: https://github.com/okhsunrog/vpnhide
@@ -1423,7 +1423,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: flashable-module
 - Source Channel: github
 - Supported Platforms: KernelSU, APatch, Magisk
-- GitHub Stars: 669
+- GitHub Stars: 670
 - Latest Release: v4.2.0
 - Download Asset: https://github.com/Tools-cx-app/meta-magic_mount-rs/releases/download/v4.2.0/magic_mount_rs-4.2.0-980-universal.zip
 - Upstream Source: https://github.com/Tools-cx-app/meta-magic_mount-rs
@@ -1472,7 +1472,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: flashable-module
 - Source Channel: github
 - Supported Platforms: Magisk
-- GitHub Stars: 572
+- GitHub Stars: 573
 - Latest Release: v3.84
 - Download Asset: https://github.com/pantsufan/Magisk-Ad-Blocking-Module/releases/download/v3.84/BlockAds-v3.84.zip
 - Upstream Source: https://github.com/pantsufan/Magisk-Ad-Blocking-Module
@@ -1575,7 +1575,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: flashable-module
 - Source Channel: github
 - Supported Platforms: Magisk
-- GitHub Stars: 508
+- GitHub Stars: 509
 - Latest Release: v2.0
 - Download Asset: https://github.com/evdenis/adb_root/releases/download/v2.0/adb_root-v2.0.zip
 - Upstream Source: https://github.com/evdenis/adb_root
@@ -1619,6 +1619,19 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Download Asset: https://github.com/symbuzzer/livebootmodule/releases/download/v6.0.1/livebootmodule.zip
 - Upstream Source: https://github.com/symbuzzer/livebootmodule
 
+### BRENE (`brene`)
+- Description: KernelSU module with SUSFS support and more
+- Module URL: https://magisk.yssn.tech/modules/brene/
+- Chinese Module URL: https://magisk.yssn.tech/zh/modules/brene/
+- Category: https://magisk.yssn.tech/categories/root-management/
+- Software Type: flashable-module
+- Source Channel: github
+- Supported Platforms: Magisk, KernelSU
+- GitHub Stars: 470
+- Latest Release: v0.0.77
+- Download Asset: https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.77/BRENE-v0.0.77.zip
+- Upstream Source: https://github.com/rrr333nnn333/BRENE
+
 ### Redmi Dolby Atmos Sound Enhancement (`redmi-dolby-atmos`)
 - Description: Configures vendor audio properties and DAX profiles to unlock Dolby Atmos spatial surround sound and acoustic enhancements on Redmi devices.
 - Module URL: https://magisk.yssn.tech/modules/redmi-dolby-atmos/
@@ -1631,19 +1644,6 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Latest Release: v23.11.08
 - Download Asset: https://apk.magisk.vip/download.php?id=469
 
-### BRENE (`brene`)
-- Description: KernelSU module with SUSFS support and more
-- Module URL: https://magisk.yssn.tech/modules/brene/
-- Chinese Module URL: https://magisk.yssn.tech/zh/modules/brene/
-- Category: https://magisk.yssn.tech/categories/root-management/
-- Software Type: flashable-module
-- Source Channel: github
-- Supported Platforms: Magisk, KernelSU
-- GitHub Stars: 468
-- Latest Release: v0.0.77
-- Download Asset: https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.77/BRENE-v0.0.77.zip
-- Upstream Source: https://github.com/rrr333nnn333/BRENE
-
 ### ViPERFX_RE (`viperfx-re`)
 - Description: Reverse Engineering of ViPER4Android FX
 - Module URL: https://magisk.yssn.tech/modules/viperfx-re/
@@ -1652,7 +1652,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: flashable-module
 - Source Channel: github
 - Supported Platforms: Magisk, KernelSU
-- GitHub Stars: 455
+- GitHub Stars: 456
 - Latest Release: v2.1.2
 - Download Asset: https://github.com/likelikeslike/ViPERFX_RE/releases/download/v2.1.2/ViPER4Android-RE-v2.1.2.zip
 - Upstream Source: https://github.com/likelikeslike/ViPERFX_RE
@@ -1703,7 +1703,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: flashable-module
 - Source Channel: github
 - Supported Platforms: Magisk, KernelSU
-- GitHub Stars: 381
+- GitHub Stars: 382
 - Latest Release: 0.0.11
 - Download Asset: https://github.com/PerformanC/Treat-Wheel-Zygisk/releases/download/0.0.11/TreatWheel.zip
 - Upstream Source: https://github.com/PerformanC/Treat-Wheel-Zygisk
@@ -1742,7 +1742,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: flashable-module
 - Source Channel: github
 - Supported Platforms: Magisk
-- GitHub Stars: 354
+- GitHub Stars: 356
 - Latest Release: v4.5
 - Download Asset: https://github.com/Briclyaz/NLSound/releases/download/v4.5/NLSound.v4.5.Qcom.Devices.zip
 - Upstream Source: https://github.com/Briclyaz/NLSound
@@ -1807,7 +1807,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: flashable-module
 - Source Channel: github
 - Supported Platforms: Magisk, KernelSU
-- GitHub Stars: 311
+- GitHub Stars: 312
 - Latest Release: 4.6
 - Download Asset: https://github.com/Drsexo/Frosty/releases/download/4.6/Frosty-4.6.zip
 - Upstream Source: https://github.com/Drsexo/Frosty
@@ -1833,7 +1833,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: flashable-module
 - Source Channel: github
 - Supported Platforms: Magisk
-- GitHub Stars: 298
+- GitHub Stars: 297
 - Latest Release: v2.3.2
 - Download Asset: https://github.com/ukriu/HyperUnlocked/releases/download/v2.3.2/HyperUnlocked.zip
 - Upstream Source: https://github.com/ukriu/HyperUnlocked
@@ -1937,7 +1937,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: flashable-module
 - Source Channel: github
 - Supported Platforms: Magisk
-- GitHub Stars: 240
+- GitHub Stars: 241
 - Latest Release: v0.210
 - Download Asset: https://github.com/PixelUpdater/PixelUpdater/releases/download/v0.210/PixelUpdater-v0.210-release.zip
 - Upstream Source: https://github.com/PixelUpdater/PixelUpdater
@@ -1976,7 +1976,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: flashable-module
 - Source Channel: github
 - Supported Platforms: Magisk, KernelSU
-- GitHub Stars: 226
+- GitHub Stars: 227
 - Latest Release: v10.1
 - Download Asset: https://github.com/RipperHybrid/AshLooper/releases/download/v10.1/AshReXcue_Bootloop_Protector_10.1_201.zip
 - Upstream Source: https://github.com/RipperHybrid/AshLooper
@@ -2054,7 +2054,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: flashable-module
 - Source Channel: github
 - Supported Platforms: Magisk, KernelSU, APatch
-- GitHub Stars: 192
+- GitHub Stars: 191
 - Latest Release: v6.20-vd
 - Download Asset: https://github.com/VD171/COPG-VD/releases/download/v6.20-vd/COPG-VD-v6.20-vd.zip
 - Upstream Source: https://github.com/VD171/COPG-VD
@@ -2067,7 +2067,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: xposed-module
 - Source Channel: github
 - Supported Platforms: LSPosed
-- GitHub Stars: 181
+- GitHub Stars: 183
 - Latest Release: 3-3.0
 - Download Asset: https://github.com/Xposed-Modules-Repo/me.bingyue.fuckqishui/releases/download/3-3.0/_3.0.apk
 - Upstream Source: https://github.com/Xposed-Modules-Repo/me.bingyue.fuckqishui
@@ -2664,7 +2664,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: flashable-module
 - Source Channel: github
 - Supported Platforms: Magisk, KernelSU
-- GitHub Stars: 67
+- GitHub Stars: 66
 - Latest Release: 102-V5.2.2
 - Download Asset: https://github.com/FLYCOM-E/ClearBox/releases/download/102-V5.2.2/ClearBox-V5.2.2-102.zip
 - Upstream Source: https://github.com/FLYCOM-E/ClearBox
@@ -2807,7 +2807,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Software Type: flashable-module
 - Source Channel: github
 - Supported Platforms: Magisk
-- GitHub Stars: 48
+- GitHub Stars: 49
 - Latest Release: v4.9
 - Download Asset: https://github.com/g7755726/Dynamic-System-Tweaks-Magisk-Module/releases/download/v4.9/DynamicSystemTweaks-v4.9.zip
 - Upstream Source: https://github.com/g7755726/Dynamic-System-Tweaks-Magisk-Module
@@ -2929,6 +2929,19 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Download Asset: https://github.com/ThePedroo/DebugAssistant/releases/download/v3.0.2/DebugAssistant-3.0.2.zip
 - Upstream Source: https://github.com/ThePedroo/DebugAssistant
 
+### EvilFont (`evilfont`)
+- Description: A systemless module to change default Arabic/Persian font + Apple emojis.
+- Module URL: https://magisk.yssn.tech/modules/evilfont/
+- Chinese Module URL: https://magisk.yssn.tech/zh/modules/evilfont/
+- Category: https://magisk.yssn.tech/categories/customization-ui/
+- Software Type: flashable-module
+- Source Channel: github
+- Supported Platforms: Magisk, KernelSU
+- GitHub Stars: 31
+- Latest Release: v2.2
+- Download Asset: https://github.com/dedeadend/EvilFont/releases/download/v2.2/Evilfont-v2.2.zip
+- Upstream Source: https://github.com/dedeadend/EvilFont
+
 ### magisk-cromite-webview (`magisk-cromite-webview`)
 - Description: Magisk/KernelSU module that automatically replaces Android System WebView with Cromite. Auto-built daily via GitHub Actions.
 - Module URL: https://magisk.yssn.tech/modules/magisk-cromite-webview/
@@ -2954,19 +2967,6 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Latest Release: batteryhoney7.2
 - Download Asset: https://github.com/kaminarich/BatteryHoney/releases/download/batteryhoney7.2/Battery.Honey.7.2.Awaken.zip
 - Upstream Source: https://github.com/kaminarich/BatteryHoney
-
-### EvilFont (`evilfont`)
-- Description: A systemless module to change default Arabic/Persian font + Apple emojis.
-- Module URL: https://magisk.yssn.tech/modules/evilfont/
-- Chinese Module URL: https://magisk.yssn.tech/zh/modules/evilfont/
-- Category: https://magisk.yssn.tech/categories/customization-ui/
-- Software Type: flashable-module
-- Source Channel: github
-- Supported Platforms: Magisk, KernelSU
-- GitHub Stars: 30
-- Latest Release: v2.2
-- Download Asset: https://github.com/dedeadend/EvilFont/releases/download/v2.2/Evilfont-v2.2.zip
-- Upstream Source: https://github.com/dedeadend/EvilFont
 
 ### xhhttp (`xhhttp`)
 - Description: Friendly and fast tool for sending HTTP requests as Magisk module
