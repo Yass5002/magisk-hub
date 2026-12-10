@@ -1,7 +1,7 @@
 {
   "id": "oosgms-optimiser",
   "name": "OOSGMS-OPTIMISER",
-  "repo": "epicmann24/OOSGMS-OPTIMISER",
+  "repo": "NickyPearson/OOSGMS-OPTIMISER",
   "category": "performance-kernel",
   "softwareType": "flashable-module",
   "description": "Magisk module to optimise and remove trackers for GMS and OOS",
@@ -15,8 +15,8 @@
   "latestRelease": {
     "tag": "v1.0.8",
     "publishedAt": "2025-10-12T14:13:20Z",
-    "url": "https://github.com/epicmann24/OOSGMS-OPTIMISER/releases/tag/v1.0.8",
-    "downloadUrl": "https://github.com/epicmann24/OOSGMS-OPTIMISER/releases/download/v1.0.8/OOSGMS-OPTIMISER.zip",
+    "url": "https://github.com/NickyPearson/OOSGMS-OPTIMISER/releases/tag/v1.0.8",
+    "downloadUrl": "https://github.com/NickyPearson/OOSGMS-OPTIMISER/releases/download/v1.0.8/OOSGMS-OPTIMISER.zip",
     "assetName": "OOSGMS-OPTIMISER.zip"
   },
   "seo": {
