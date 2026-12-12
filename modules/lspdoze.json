@@ -10,13 +10,13 @@
   ],
   "license": "GPL-3.0-or-later",
   "icon": "assets/icons/lspdoze.png",
-  "stars": 133,
+  "stars": 135,
   "latestRelease": {
-    "tag": "167-5.5",
-    "publishedAt": "2026-10-18T06:15:59Z",
-    "url": "https://github.com/Xposed-Modules-Repo/com.op.lspdoze/releases/tag/167-5.5",
-    "downloadUrl": "https://github.com/Xposed-Modules-Repo/com.op.lspdoze/releases/download/167-5.5/LSPDoze-5.5-167.apk",
-    "assetName": "LSPDoze-5.5-167.apk"
+    "tag": "168-6.0",
+    "publishedAt": "2026-12-12T13:27:35Z",
+    "url": "https://github.com/Xposed-Modules-Repo/com.op.lspdoze/releases/tag/168-6.0",
+    "downloadUrl": "https://github.com/Xposed-Modules-Repo/com.op.lspdoze/releases/download/168-6.0/LSPDoze-6.0-168.apk",
+    "assetName": "LSPDoze-6.0-168.apk"
   },
   "seo": {
     "title": "LSPDoze Standby Battery & Fullscreen AOD (com.op.lspdoze) – Download | Magisk Hub",

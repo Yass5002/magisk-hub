@@ -11,12 +11,12 @@
   ],
   "license": "MIT",
   "icon": "assets/icons/magicnet.png",
-  "stars": 246,
+  "stars": 248,
   "latestRelease": {
-    "tag": "v1.9.13",
-    "publishedAt": "2026-12-12T00:42:36Z",
-    "url": "https://github.com/LIghtJUNction/MagicNet/releases/tag/v1.9.13",
-    "downloadUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.13/MagicNet.zip",
+    "tag": "v1.9.14",
+    "publishedAt": "2026-12-12T19:19:45Z",
+    "url": "https://github.com/LIghtJUNction/MagicNet/releases/tag/v1.9.14",
+    "downloadUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.14/MagicNet.zip",
     "assetName": "MagicNet.zip"
   },
   "seo": {

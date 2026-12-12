@@ -12,13 +12,13 @@
   ],
   "license": "GPL-3.0",
   "icon": "assets/icons/meta-magic-mount-rs.png",
-  "stars": 674,
+  "stars": 673,
   "latestRelease": {
-    "tag": "v4.2.0",
-    "publishedAt": "2026-11-28T08:49:12Z",
-    "url": "https://github.com/Tools-cx-app/meta-magic_mount-rs/releases/tag/v4.2.0",
-    "downloadUrl": "https://github.com/Tools-cx-app/meta-magic_mount-rs/releases/download/v4.2.0/magic_mount_rs-4.2.0-980-universal.zip",
-    "assetName": "magic_mount_rs-4.2.0-980-universal.zip"
+    "tag": "v4.2.1",
+    "publishedAt": "2026-12-12T13:56:07Z",
+    "url": "https://github.com/Tools-cx-app/meta-magic_mount-rs/releases/tag/v4.2.1",
+    "downloadUrl": "https://github.com/Tools-cx-app/meta-magic_mount-rs/releases/download/v4.2.1/magic_mount_rs-4.2.1-999-universal.zip",
+    "assetName": "magic_mount_rs-4.2.1-999-universal.zip"
   },
   "seo": {
     "title": "Magic Mount-rs – Download (KSU/APatch/Magisk) | Magisk Hub",

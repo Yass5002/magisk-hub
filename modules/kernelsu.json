@@ -10,13 +10,13 @@
   ],
   "license": "GPL-3.0",
   "icon": "assets/icons/kernelsu.png",
-  "stars": 21764,
+  "stars": 21845,
   "latestRelease": {
-    "tag": "v3.3.1",
-    "publishedAt": "2026-10-12T22:52:06Z",
-    "url": "https://github.com/tiann/KernelSU/releases/tag/v3.3.1",
-    "downloadUrl": "https://github.com/tiann/KernelSU/releases/download/v3.3.1/KernelSU_v3.3.1_32680-release.apk",
-    "assetName": "KernelSU_v3.3.1_32680-release.apk"
+    "tag": "v3.3.2",
+    "publishedAt": "2026-12-12T11:05:56Z",
+    "url": "https://github.com/tiann/KernelSU/releases/tag/v3.3.2",
+    "downloadUrl": "https://github.com/tiann/KernelSU/releases/download/v3.3.2/KernelSU_v3.3.2_32767-release.apk",
+    "assetName": "KernelSU_v3.3.2_32767-release.apk"
   },
   "seo": {
     "title": "KernelSU – Download (KSU) | Magisk Hub",
