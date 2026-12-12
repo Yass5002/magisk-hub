@@ -12,11 +12,11 @@
   "icon": "assets/icons/copg.png",
   "stars": 448,
   "latestRelease": {
-    "tag": "v7.8.2",
-    "publishedAt": "2026-11-21T14:02:51Z",
-    "url": "https://github.com/AlirezaParsi/COPG/releases/tag/v7.8.2",
-    "downloadUrl": "https://github.com/AlirezaParsi/COPG/releases/download/v7.8.2/COPG-v7.8.2.zip",
-    "assetName": "COPG-v7.8.2.zip"
+    "tag": "v7.8.3",
+    "publishedAt": "2026-12-11T09:39:49Z",
+    "url": "https://github.com/AlirezaParsi/COPG/releases/tag/v7.8.3",
+    "downloadUrl": "https://github.com/AlirezaParsi/COPG/releases/download/v7.8.3/COPG-v7.8.3.zip",
+    "assetName": "COPG-v7.8.3.zip"
   },
   "seo": {
     "title": "COPG – Download (Magisk) | Magisk Hub",

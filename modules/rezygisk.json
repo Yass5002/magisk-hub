@@ -10,9 +10,9 @@
     "KernelSU",
     "APatch"
   ],
-  "license": "GPL-3.0",
+  "license": "AGPL-3.0",
   "icon": null,
-  "stars": 4224,
+  "stars": 4226,
   "latestRelease": {
     "tag": "v1.0.0",
     "publishedAt": "2026-05-10T23:08:58Z",

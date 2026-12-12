@@ -12,13 +12,13 @@
   ],
   "license": "AGPL-3.0",
   "icon": "assets/icons/hma-oss.png",
-  "stars": 4516,
+  "stars": 4549,
   "latestRelease": {
-    "tag": "oss-177",
-    "publishedAt": "2026-11-18T20:40:00Z",
-    "url": "https://github.com/frknkrc44/HMA-OSS/releases/tag/oss-177",
-    "downloadUrl": "https://github.com/frknkrc44/HMA-OSS/releases/download/oss-177/HMA-OSS-ZYGISK-oss-177-release.zip",
-    "assetName": "HMA-OSS-ZYGISK-oss-177-release.zip"
+    "tag": "oss-179",
+    "publishedAt": "2026-12-11T12:19:10Z",
+    "url": "https://github.com/frknkrc44/HMA-OSS/releases/tag/oss-179",
+    "downloadUrl": "https://github.com/frknkrc44/HMA-OSS/releases/download/oss-179/HMA-OSS-ZYGISK-oss-179-release.zip",
+    "assetName": "HMA-OSS-ZYGISK-oss-179-release.zip"
   },
   "seo": {
     "title": "HMA-OSS – Download (Magisk/KSU/APatch) | Magisk Hub",
