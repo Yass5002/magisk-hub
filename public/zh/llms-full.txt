@@ -15,7 +15,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk
-- GitHub Star: 64,771
+- GitHub Star: 64,793
 - 最新版本: v31.1
 - 官方下载地址: https://github.com/topjohnwu/Magisk/releases/download/v31.1/Magisk-v31.1.apk
 - 上游仓库: https://github.com/topjohnwu/Magisk
@@ -27,7 +27,7 @@
 - 软件包类型: standalone-app
 - 收录渠道: github
 - 兼容平台: Shizuku, Rootless, Magisk, KernelSU, APatch
-- GitHub Star: 36,533
+- GitHub Star: 36,642
 - 最新版本: v13.6.0
 - 官方下载地址: https://github.com/RikkaApps/Shizuku/releases/download/v13.6.0/shizuku-v13.6.0.r1086.2650830c-release.apk
 - 上游仓库: https://github.com/RikkaApps/Shizuku
@@ -39,7 +39,7 @@
 - 软件包类型: standalone-app
 - 收录渠道: github
 - 兼容平台: Magisk, KernelSU, APatch, LSPosed
-- GitHub Star: 31,261
+- GitHub Star: 31,274
 - 最新版本: v1.0.4
 - 官方下载地址: https://github.com/librepods-org/librepods/releases/download/v1.0.4/LibrePods-FOSS-v1.0.4-100040301-release.apk
 - 上游仓库: https://github.com/librepods-org/librepods
@@ -51,7 +51,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk, KernelSU, APatch
-- GitHub Star: 25,963
+- GitHub Star: 25,982
 - 最新版本: v1.9.2
 - 官方下载地址: https://github.com/LSPosed/LSPosed/releases/download/v1.9.2/LSPosed-v1.9.2-7024-riru-release.zip
 - 上游仓库: https://github.com/LSPosed/LSPosed
@@ -63,7 +63,7 @@
 - 软件包类型: standalone-app
 - 收录渠道: github
 - 兼容平台: KernelSU
-- GitHub Star: 21,942
+- GitHub Star: 22,001
 - 最新版本: v3.3.2
 - 官方下载地址: https://github.com/tiann/KernelSU/releases/download/v3.3.2/KernelSU_v3.3.2_32767-release.apk
 - 上游仓库: https://github.com/tiann/KernelSU
@@ -86,7 +86,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk
-- GitHub Star: 13,574
+- GitHub Star: 13,586
 - 最新版本: v2.2
 - 官方下载地址: https://github.com/JingMatrix/Vector/releases/download/v2.2/Vector-v2.2-3080-Release.zip
 - 上游仓库: https://github.com/JingMatrix/Vector
@@ -109,7 +109,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk, KernelSU, APatch
-- GitHub Star: 11,462
+- GitHub Star: 11,481
 - 最新版本: v1.5.3
 - 官方下载地址: https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.5.3/Zygisk-Next-1.5.3-880-22a1bf5-release.zip
 - 上游仓库: https://github.com/Dr-TSNG/ZygiskNext
@@ -121,7 +121,7 @@
 - 软件包类型: standalone-app
 - 收录渠道: github
 - 兼容平台: Shizuku, Magisk, KernelSU, APatch
-- GitHub Star: 9,929
+- GitHub Star: 9,943
 - 最新版本: v4.1.1
 - 官方下载地址: https://github.com/MuntashirAkon/AppManager/releases/download/v4.1.1/AppManager_v4.1.1.apk
 - 上游仓库: https://github.com/MuntashirAkon/AppManager
@@ -133,7 +133,7 @@
 - 软件包类型: standalone-app
 - 收录渠道: github
 - 兼容平台: Shizuku, Magisk, KernelSU, APatch
-- GitHub Star: 9,755
+- GitHub Star: 9,763
 - 最新版本: v1.7.5
 - 官方下载地址: https://github.com/zhanghai/MaterialFiles/releases/download/v1.7.5/app-release-universal.apk
 - 上游仓库: https://github.com/zhanghai/MaterialFiles
@@ -145,7 +145,7 @@
 - 软件包类型: standalone-app
 - 收录渠道: github
 - 兼容平台: Shizuku, Rootless, Magisk, KernelSU, APatch
-- GitHub Star: 8,436
+- GitHub Star: 8,481
 - 最新版本: v4.1.0
 - 官方下载地址: https://github.com/samolego/Canta/releases/download/v4.1.0/androidApp-release.apk
 - 上游仓库: https://github.com/samolego/Canta
@@ -157,7 +157,7 @@
 - 软件包类型: standalone-app
 - 收录渠道: github
 - 兼容平台: APatch
-- GitHub Star: 8,346
+- GitHub Star: 8,353
 - 最新版本: 11307
 - 官方下载地址: https://github.com/bmax121/APatch/releases/download/11307/APatch_11307_6ccd02f_HEAD-release-signed.apk
 - 上游仓库: https://github.com/bmax121/APatch
@@ -169,7 +169,7 @@
 - 软件包类型: standalone-app
 - 收录渠道: github
 - 兼容平台: Rootless, Shizuku, Magisk, KernelSU, APatch
-- GitHub Star: 8,002
+- GitHub Star: 8,015
 - 最新版本: 26.09
 - 官方下载地址: https://github.com/wxxsfxyzm/InstallerX-Revived/releases/download/26.09/InstallerX-Revived-online-26.09.apk
 - 上游仓库: https://github.com/wxxsfxyzm/InstallerX-Revived
@@ -192,7 +192,7 @@
 - 软件包类型: standalone-app
 - 收录渠道: github
 - 兼容平台: Shizuku, Rootless, Magisk, KernelSU, APatch
-- GitHub Star: 7,756
+- GitHub Star: 7,764
 - 最新版本: v1.11.0
 - 官方下载地址: https://github.com/aistra0528/Hail/releases/download/v1.11.0/Hail-v1.11.0.apk
 - 上游仓库: https://github.com/aistra0528/Hail
@@ -226,7 +226,7 @@
 - 软件包类型: standalone-app
 - 收录渠道: github
 - 兼容平台: Rootless, Magisk, KernelSU, APatch
-- GitHub Star: 7,065
+- GitHub Star: 7,068
 - 最新版本: 3.3.19
 - 官方下载地址: https://github.com/reqable/reqable-app/releases/download/3.3.19/reqable-app-android-arm64.apk
 - 上游仓库: https://github.com/reqable/reqable-app
@@ -260,7 +260,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk, KernelSU
-- GitHub Star: 6,554
+- GitHub Star: 6,553
 - 最新版本: 1.4.1
 - 官方下载地址: https://github.com/5ec1cff/TrickyStore/releases/download/1.4.1/Tricky-Store-v1.4.1-245-72b2e84-release.zip
 - 上游仓库: https://github.com/5ec1cff/TrickyStore
@@ -272,7 +272,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk, KernelSU, APatch
-- GitHub Star: 6,386
+- GitHub Star: 6,388
 - 最新版本: shamiko-414
 - 官方下载地址: https://github.com/LSPosed/LSPosed.github.io/releases/download/shamiko-414/Shamiko-v1.2.5-414-release.zip
 - 上游仓库: https://github.com/LSPosed/LSPosed.github.io
@@ -306,7 +306,7 @@
 - 软件包类型: standalone-app
 - 收录渠道: github
 - 兼容平台: Rootless, Shizuku, Magisk, KernelSU, APatch
-- GitHub Star: 4,898
+- GitHub Star: 4,942
 - 最新版本: v2.13.1
 - 官方下载地址: https://github.com/iamr0s/Dhizuku/releases/download/v2.13.1/Dhizuku_v2.13.1.apk
 - 上游仓库: https://github.com/iamr0s/Dhizuku
@@ -318,7 +318,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk
-- GitHub Star: 4,780
+- GitHub Star: 4,788
 - 最新版本: v19
 - 官方下载地址: https://github.com/osm0sis/PlayIntegrityFork/releases/download/v19/PlayIntegrityFork-v19.zip
 - 上游仓库: https://github.com/osm0sis/PlayIntegrityFork
@@ -334,18 +334,6 @@
 - 最新版本: v11.0
 - 官方下载地址: https://apk.magisk.vip/download.php?id=221
 
-### FingerprintPay（第三方 ROM 指纹支付模块） (`fingerprintpay`)
-- 模块简介: 通过桥接 Android 标准 BiometricPrompt API，为类原生及第三方 ROM 上的支付宝、微信、QQ 等应用解锁指纹支付。
-- 中文详情页: https://magisk.yssn.tech/zh/modules/fingerprintpay/
-- 所属分类: https://magisk.yssn.tech/zh/categories/customization-ui/
-- 软件包类型: flashable-module
-- 收录渠道: github
-- 兼容平台: Magisk
-- GitHub Star: 4,622
-- 最新版本: 7.1.1-ci
-- 官方下载地址: https://github.com/eritpchy/FingerprintPay/releases/download/7.1.1-ci/zygisk-module-xfingerprint-pay-all-v7.1.1-release.zip
-- 上游仓库: https://github.com/eritpchy/FingerprintPay
-
 ### HMA-OSS (隐藏应用列表开源版) (`hma-oss`)
 - 模块简介: 开源的 Zygisk 隐藏应用列表模块，无需依赖 LSPosed 即可为指定应用过滤已安装应用列表、系统设置及包安装器查询。
 - 中文详情页: https://magisk.yssn.tech/zh/modules/hma-oss/
@@ -353,10 +341,22 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk, KernelSU, APatch
-- GitHub Star: 4,610
+- GitHub Star: 4,625
 - 最新版本: oss-179
 - 官方下载地址: https://github.com/frknkrc44/HMA-OSS/releases/download/oss-179/HMA-OSS-ZYGISK-oss-179-release.zip
 - 上游仓库: https://github.com/frknkrc44/HMA-OSS
+
+### FingerprintPay（第三方 ROM 指纹支付模块） (`fingerprintpay`)
+- 模块简介: 通过桥接 Android 标准 BiometricPrompt API，为类原生及第三方 ROM 上的支付宝、微信、QQ 等应用解锁指纹支付。
+- 中文详情页: https://magisk.yssn.tech/zh/modules/fingerprintpay/
+- 所属分类: https://magisk.yssn.tech/zh/categories/customization-ui/
+- 软件包类型: flashable-module
+- 收录渠道: github
+- 兼容平台: Magisk
+- GitHub Star: 4,623
+- 最新版本: 7.1.1-ci
+- 官方下载地址: https://github.com/eritpchy/FingerprintPay/releases/download/7.1.1-ci/zygisk-module-xfingerprint-pay-all-v7.1.1-release.zip
+- 上游仓库: https://github.com/eritpchy/FingerprintPay
 
 ### PlayIntegrityFix (PIF) (`playintegrityfix`)
 - 模块简介: 社区主流维护的 PlayIntegrityFix 分支，通过 Zygisk 注入与设备指纹伪装修复 Android 设备的 Play Integrity 认证。
@@ -365,7 +365,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk
-- GitHub Star: 4,314
+- GitHub Star: 4,319
 - 最新版本: v4.9-inject-s
 - 官方下载地址: https://github.com/KOWX712/PlayIntegrityFix/releases/download/v4.9-inject-s/PlayIntegrityFix_v4.9-inject-s.zip
 - 上游仓库: https://github.com/KOWX712/PlayIntegrityFix
@@ -377,7 +377,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk, KernelSU
-- GitHub Star: 4,271
+- GitHub Star: 4,270
 - 最新版本: 167
 - 官方下载地址: https://github.com/NoName-exe/revanced-extended/releases/download/167/youtube-music-morphe-module-v9.35.54-arm64-v8a.zip
 - 上游仓库: https://github.com/NoName-exe/revanced-extended
@@ -389,7 +389,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk, KernelSU, APatch
-- GitHub Star: 4,231
+- GitHub Star: 4,233
 - 最新版本: v1.0.0
 - 官方下载地址: https://github.com/PerformanC/ReZygisk/releases/download/v1.0.0/ReZygisk-v1.0.0-release.zip
 - 上游仓库: https://github.com/PerformanC/ReZygisk
@@ -412,7 +412,7 @@
 - 软件包类型: xposed-module
 - 收录渠道: github
 - 兼容平台: LSPosed, Magisk, KernelSU, APatch
-- GitHub Star: 3,697
+- GitHub Star: 3,700
 - 最新版本: N-1.1
 - 官方下载地址: https://github.com/LSPosed/CorePatch/releases/download/N-1.1/app-release.apk
 - 上游仓库: https://github.com/LSPosed/CorePatch
@@ -424,7 +424,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: KernelSU, APatch, Magisk
-- GitHub Star: 3,587
+- GitHub Star: 3,590
 - 最新版本: v4.4
 - 官方下载地址: https://github.com/KOWX712/Tricky-Addon-Update-Target-List/releases/download/v4.4/TrickyAddonModule-v4.4.zip
 - 上游仓库: https://github.com/KOWX712/Tricky-Addon-Update-Target-List
@@ -436,7 +436,7 @@
 - 软件包类型: standalone-app
 - 收录渠道: github
 - 兼容平台: Shizuku, Rootless, Magisk, KernelSU, APatch
-- GitHub Star: 3,534
+- GitHub Star: 3,539
 - 最新版本: 0.9.2
 - 官方下载地址: https://github.com/zacharee/InstallWithOptions/releases/download/0.9.2/InstallWithOptions_0.9.2-release.apk
 - 上游仓库: https://github.com/zacharee/InstallWithOptions
@@ -470,7 +470,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk, KernelSU
-- GitHub Star: 3,000
+- GitHub Star: 3,002
 - 最新版本: v3.12
 - 官方下载地址: https://github.com/chenxiaolong/BCR/releases/download/v3.12/BCR-3.12-release.zip
 - 上游仓库: https://github.com/chenxiaolong/BCR
@@ -482,7 +482,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk, KernelSU
-- GitHub Star: 2,895
+- GitHub Star: 2,896
 - 最新版本: v4.0
 - 官方下载地址: https://github.com/JingMatrix/TEESimulator/releases/download/v4.0/TEESimulator-v4.0-34-Release.zip
 - 上游仓库: https://github.com/JingMatrix/TEESimulator
@@ -494,7 +494,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk, KernelSU
-- GitHub Star: 2,852
+- GitHub Star: 2,855
 - 最新版本: v1.5.2+_R28
 - 官方下载地址: https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R28/ksu_module_susfs_1.5.2%2B.zip
 - 上游仓库: https://github.com/sidex15/susfs4ksu-module
@@ -506,7 +506,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk
-- GitHub Star: 2,790
+- GitHub Star: 2,793
 - 最新版本: Kana
 - 官方下载地址: https://github.com/nakixii/Magisk_AsoulOpt/releases/download/Kana/Magisk_AsoulOpt_Kana.zip
 - 上游仓库: https://github.com/nakixii/Magisk_AsoulOpt
@@ -518,7 +518,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk, KernelSU, APatch
-- GitHub Star: 2,732
+- GitHub Star: 2,734
 - 最新版本: v2.4
 - 官方下载地址: https://github.com/JingMatrix/NeoZygisk/releases/download/v2.4/NeoZygisk-v2.4-289-release.zip
 - 上游仓库: https://github.com/JingMatrix/NeoZygisk
@@ -554,7 +554,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk, KernelSU
-- GitHub Star: 2,576
+- GitHub Star: 2,579
 - 最新版本: v7.10.0
 - 官方下载地址: https://github.com/GitMetaio/Surfing/releases/download/v7.10.0/Surfing_v7.10.0_release.zip
 - 上游仓库: https://github.com/GitMetaio/Surfing
@@ -600,7 +600,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk, KernelSU
-- GitHub Star: 2,246
+- GitHub Star: 2,248
 - 最新版本: v1.24.0
 - 官方下载地址: https://github.com/j-hc/zygisk-detach/releases/download/v1.24.0/zygisk-detach-v1.24.0.zip
 - 上游仓库: https://github.com/j-hc/zygisk-detach
@@ -612,7 +612,7 @@
 - 软件包类型: standalone-app
 - 收录渠道: github
 - 兼容平台: Rootless, Magisk, KernelSU, APatch
-- GitHub Star: 2,244
+- GitHub Star: 2,247
 - 最新版本: v1.8.4
 - 官方下载地址: https://github.com/vvb2060/KeyAttestation/releases/download/v1.8.4/KeyAttestation-v1.8.4.apk
 - 上游仓库: https://github.com/vvb2060/KeyAttestation
@@ -635,7 +635,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk, KernelSU
-- GitHub Star: 2,119
+- GitHub Star: 2,121
 - 最新版本: v6.0.1-282
 - 官方下载地址: https://github.com/Enginex0/TEESimulator-RS/releases/download/v6.0.1-282/TEESimulator-RS-v6.0.1-282-Release.zip
 - 上游仓库: https://github.com/Enginex0/TEESimulator-RS
@@ -659,7 +659,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk, KernelSU
-- GitHub Star: 2,006
+- GitHub Star: 2,007
 - 最新版本: v3.0.6
 - 官方下载地址: https://github.com/Yurii0307/yurikey/releases/download/v3.0.6/Yurikey-v3.0.6.signed.zip
 - 上游仓库: https://github.com/Yurii0307/yurikey
@@ -671,7 +671,7 @@
 - 软件包类型: xposed-module
 - 收录渠道: github
 - 兼容平台: LSPosed, Magisk, KernelSU, APatch
-- GitHub Star: 1,968
+- GitHub Star: 1,973
 - 最新版本: 1.7.0-88f9e7dc
 - 官方下载地址: https://github.com/Waenhancer-Dev/WaEnhancer/releases/download/1.7.0-88f9e7dc/WaEnhancer-1.7.0.88F9E7DC.apk
 - 上游仓库: https://github.com/Waenhancer-Dev/WaEnhancer
@@ -716,7 +716,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk
-- GitHub Star: 1,646
+- GitHub Star: 1,648
 - 最新版本: 20261212
 - 官方下载地址: https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20261212/AdGuardHomeForRoot_arm64.zip
 - 上游仓库: https://github.com/twoone-3/AdGuardHomeForRoot
@@ -728,7 +728,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk, KernelSU
-- GitHub Star: 1,626
+- GitHub Star: 1,629
 - 最新版本: v3.1.0
 - 官方下载地址: https://github.com/beakthoven/TrickyStoreOSS/releases/download/v3.1.0/Tricky-Store-OSS-v3.1.0-172-41383f5-Release.zip
 - 上游仓库: https://github.com/beakthoven/TrickyStoreOSS
@@ -740,7 +740,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk
-- GitHub Star: 1,614
+- GitHub Star: 1,620
 - 最新版本: Uperf-Game-Turbo-1.52
 - 官方下载地址: https://github.com/yinwanxi/Uperf-Game-Turbo/releases/download/Uperf-Game-Turbo-1.52/Uperf_Game_Turbo-1.52.zip
 - 上游仓库: https://github.com/yinwanxi/Uperf-Game-Turbo
@@ -752,7 +752,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk, KernelSU
-- GitHub Star: 1,607
+- GitHub Star: 1,609
 - 最新版本: v2.1.5
 - 官方下载地址: https://github.com/bindhosts/bindhosts/releases/download/v2.1.5/bindhosts.zip
 - 上游仓库: https://github.com/bindhosts/bindhosts
@@ -775,7 +775,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk
-- GitHub Star: 1,564
+- GitHub Star: 1,565
 - 最新版本: v0.8.3
 - 官方下载地址: https://github.com/salvogiangri/KnoxPatch/releases/download/v0.8.3/KnoxPatch-Enhancer-v0.4.zip
 - 上游仓库: https://github.com/salvogiangri/KnoxPatch
@@ -787,9 +787,9 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk
-- GitHub Star: 1,540
-- 最新版本: v8.7.5
-- 官方下载地址: https://github.com/Fanju6/NetProxy-Magisk/releases/download/v8.7.5/NetProxy_v8.7.5_1144.zip
+- GitHub Star: 1,548
+- 最新版本: v8.7.6
+- 官方下载地址: https://github.com/Fanju6/NetProxy-Magisk/releases/download/v8.7.6/NetProxy_v8.7.6_1158.zip
 - 上游仓库: https://github.com/Fanju6/NetProxy-Magisk
 
 ### Sunshine 全局高刷解锁 (Sunshine Rate) (`sunshine-global-high-refresh-rate`)
@@ -833,7 +833,7 @@
 - 软件包类型: xposed-module
 - 收录渠道: github
 - 兼容平台: LSPosed, Magisk, KernelSU, APatch
-- GitHub Star: 1,447
+- GitHub Star: 1,448
 - 最新版本: v5.0.1
 - 官方下载地址: https://github.com/LSPosed/DisableFlagSecure/releases/download/v5.0.1/app-release.apk
 - 上游仓库: https://github.com/LSPosed/DisableFlagSecure
@@ -857,7 +857,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk
-- GitHub Star: 1,392
+- GitHub Star: 1,393
 - 最新版本: 0.0.7
 - 官方下载地址: https://github.com/MhmRdd/NoHello/releases/download/0.0.7/Nohello-v0.0.7-53-4d53ecf-release.zip
 - 上游仓库: https://github.com/MhmRdd/NoHello
@@ -957,10 +957,22 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk, KernelSU, APatch
-- GitHub Star: 1,190
+- GitHub Star: 1,191
 - 最新版本: v3.9
 - 官方下载地址: https://github.com/fei-ke/unlock-cn-gms/releases/download/v3.9/unlock-cn-gms-v3.9.zip
 - 上游仓库: https://github.com/fei-ke/unlock-cn-gms
+
+### Busybox for Android NDK (`busybox-ndk`)
+- 模块简介: 由 osm0sis 使用 Android NDK 静态编译的 BusyBox 1.36.1 安装模块，覆盖 ARM/ARM64/x86/x86_64/MIPS 架构，支持 SELinux 版本及无系统分区修改（Systemless）符号链接管理。
+- 中文详情页: https://magisk.yssn.tech/zh/modules/busybox-ndk/
+- 所属分类: https://magisk.yssn.tech/zh/categories/system-utilities/
+- 软件包类型: flashable-module
+- 收录渠道: github
+- 兼容平台: Magisk, KernelSU, APatch
+- GitHub Star: 1,187
+- 最新版本: 13614
+- 官方下载地址: https://github.com/Magisk-Modules-Repo/busybox-ndk/releases/download/13614/UPDATE-Busybox.Installer.v1.36.1-ALL-signed.zip
+- 上游仓库: https://github.com/Magisk-Modules-Repo/busybox-ndk
 
 ### MIUI Display Refresh Rate Locker (小米全局高刷锁定) (`miui-display-refresh-locker`)
 - 模块简介: 面向小米 MIUI 与澎湃 OS 的全局高刷新率锁定模块，通过屏蔽 SmartFPS 动态侦测与 Joyose 降频策略，全场景稳定 120Hz/144Hz 刷新率。
@@ -972,18 +984,6 @@
 - 社区热度指标: 1,187
 - 最新版本: v0.02
 - 官方下载地址: https://apk.magisk.vip/download.php?id=42
-
-### Busybox for Android NDK (`busybox-ndk`)
-- 模块简介: 由 osm0sis 使用 Android NDK 静态编译的 BusyBox 1.36.1 安装模块，覆盖 ARM/ARM64/x86/x86_64/MIPS 架构，支持 SELinux 版本及无系统分区修改（Systemless）符号链接管理。
-- 中文详情页: https://magisk.yssn.tech/zh/modules/busybox-ndk/
-- 所属分类: https://magisk.yssn.tech/zh/categories/system-utilities/
-- 软件包类型: flashable-module
-- 收录渠道: github
-- 兼容平台: Magisk, KernelSU, APatch
-- GitHub Star: 1,185
-- 最新版本: 13614
-- 官方下载地址: https://github.com/Magisk-Modules-Repo/busybox-ndk/releases/download/13614/UPDATE-Busybox.Installer.v1.36.1-ALL-signed.zip
-- 上游仓库: https://github.com/Magisk-Modules-Repo/busybox-ndk
 
 ### MIUI Theme & Font Rights Enabler (小米主题字体权限解锁) (`miui-theme-rights-enabler`)
 - 模块简介: 面向小米 MIUI 与 HyperOS 主题商店的无侵入补丁模块，绕过设计师与小米账号鉴权检查，解锁第三方 MTZ 主题导入与收费字体永久应用。
@@ -1003,7 +1003,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: KernelSU, APatch, Magisk
-- GitHub Star: 1,127
+- GitHub Star: 1,128
 - 最新版本: v4.9.2
 - 官方下载地址: https://github.com/shadow3aaa/fas-rs/releases/download/v4.9.2/fas-rs.zip
 - 上游仓库: https://github.com/shadow3aaa/fas-rs
@@ -1153,6 +1153,18 @@
 - 最新版本: v13.0
 - 官方下载地址: https://apk.magisk.vip/download.php?id=477
 
+### OhMyKeymint (`ohmykeymint`)
+- 模块简介: 基于 Rust 编写的 Android Keystore 2.0 拦截模块，通过挂钩 keystore2 守护进程将密钥证明重定向至自定义 KeyMint 配置。
+- 中文详情页: https://magisk.yssn.tech/zh/modules/ohmykeymint/
+- 所属分类: https://magisk.yssn.tech/zh/categories/root-management/
+- 软件包类型: flashable-module
+- 收录渠道: github
+- 兼容平台: Magisk, KernelSU
+- GitHub Star: 889
+- 最新版本: 1.3.0-7742865
+- 官方下载地址: https://github.com/qwq233/OhMyKeymint/releases/download/1.3.0-7742865/OhMyKeymint-release-arm64-v8a-1.3.0-7742865.zip
+- 上游仓库: https://github.com/qwq233/OhMyKeymint
+
 ### Specter (`specter`)
 - 模块简介: dpejoh 打造的轻量级密钥证明与隐藏管理套件，全面重写自 Yurikey，支持自动监听目标应用、多源 Keybox 管理及 WebUI 可视化配置。
 - 中文详情页: https://magisk.yssn.tech/zh/modules/specter/
@@ -1160,7 +1172,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk, KernelSU
-- GitHub Star: 879
+- GitHub Star: 880
 - 最新版本: v2.0.0
 - 官方下载地址: https://github.com/dpejoh/specter/releases/download/v2.0.0/specter-v2.0.0.zip
 - 上游仓库: https://github.com/dpejoh/specter
@@ -1176,18 +1188,6 @@
 - 最新版本: nightly
 - 官方下载地址: https://github.com/XiaoTong6666/Sui/releases/download/nightly/Sui-v13.5.4.3_607-d550a7b-release.zip
 - 上游仓库: https://github.com/XiaoTong6666/Sui
-
-### OhMyKeymint (`ohmykeymint`)
-- 模块简介: 基于 Rust 编写的 Android Keystore 2.0 拦截模块，通过挂钩 keystore2 守护进程将密钥证明重定向至自定义 KeyMint 配置。
-- 中文详情页: https://magisk.yssn.tech/zh/modules/ohmykeymint/
-- 所属分类: https://magisk.yssn.tech/zh/categories/root-management/
-- 软件包类型: flashable-module
-- 收录渠道: github
-- 兼容平台: Magisk, KernelSU
-- GitHub Star: 876
-- 最新版本: 1.3.0-7742865
-- 官方下载地址: https://github.com/qwq233/OhMyKeymint/releases/download/1.3.0-7742865/OhMyKeymint-release-arm64-v8a-1.3.0-7742865.zip
-- 上游仓库: https://github.com/qwq233/OhMyKeymint
 
 ### Tsukushi A Round Ultra Bold (筑紫A丸体五字重加粗版) (`tsukushi-a-round-ultra-bold-font`)
 - 模块简介: 高对比度五字重加粗版筑紫 A 丸体系统字体模块，针对高分辨率屏幕优化笔画粗细，完整支持 GB2312 与 GB18030 大陆简体中文字形。
@@ -1207,7 +1207,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk
-- GitHub Star: 818
+- GitHub Star: 817
 - 最新版本: v30.0
 - 官方下载地址: https://github.com/DanGLVK/Hide-Navbar/releases/download/v30.0/HideNavBar.zip
 - 上游仓库: https://github.com/DanGLVK/Hide-Navbar
@@ -1242,7 +1242,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk, KernelSU
-- GitHub Star: 738
+- GitHub Star: 740
 - 最新版本: v1.3.1
 - 官方下载地址: https://github.com/okhsunrog/vpnhide/releases/download/v1.3.1/vpnhide-kpm.zip
 - 上游仓库: https://github.com/okhsunrog/vpnhide
@@ -1310,7 +1310,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: KernelSU, APatch, Magisk
-- GitHub Star: 673
+- GitHub Star: 674
 - 最新版本: v4.2.1
 - 官方下载地址: https://github.com/Tools-cx-app/meta-magic_mount-rs/releases/download/v4.2.1/magic_mount_rs-4.2.1-999-universal.zip
 - 上游仓库: https://github.com/Tools-cx-app/meta-magic_mount-rs
@@ -1403,7 +1403,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk, KernelSU
-- GitHub Star: 531
+- GitHub Star: 532
 - 最新版本: v1.2.0
 - 官方下载地址: https://github.com/reveny/Android-VBMeta-Fixer/releases/download/v1.2.0/vbmeta-fixer-v1.2.0.zip
 - 上游仓库: https://github.com/reveny/Android-VBMeta-Fixer
@@ -1462,7 +1462,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk, KernelSU
-- GitHub Star: 497
+- GitHub Star: 498
 - 最新版本: v5
 - 官方下载地址: https://github.com/Rev4N1/GPhotosUnlimited/releases/download/v5/GPhotosUnlimited-v5.zip
 - 上游仓库: https://github.com/Rev4N1/GPhotosUnlimited
@@ -1474,7 +1474,7 @@
 - 软件包类型: standalone-app
 - 收录渠道: github
 - 兼容平台: Magisk, KernelSU, APatch
-- GitHub Star: 492
+- GitHub Star: 494
 - 最新版本: v1.0.0
 - 官方下载地址: https://github.com/Smart-Paocai/violet_Box/releases/download/v1.0.0/VioletBox_V1.0.0_release.apk
 - 上游仓库: https://github.com/Smart-Paocai/violet_Box
@@ -1486,7 +1486,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk, KernelSU
-- GitHub Star: 474
+- GitHub Star: 475
 - 最新版本: v6.0.1
 - 官方下载地址: https://github.com/symbuzzer/livebootmodule/releases/download/v6.0.1/livebootmodule.zip
 - 上游仓库: https://github.com/symbuzzer/livebootmodule
@@ -1498,9 +1498,9 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk, KernelSU
-- GitHub Star: 472
-- 最新版本: v0.0.77
-- 官方下载地址: https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.77/BRENE-v0.0.77.zip
+- GitHub Star: 473
+- 最新版本: v0.0.78
+- 官方下载地址: https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.78/BRENE-v0.0.78.zip
 - 上游仓库: https://github.com/rrr333nnn333/BRENE
 
 ### Redmi Dolby Atmos（红米杜比全景声增强） (`redmi-dolby-atmos`)
@@ -1544,7 +1544,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk
-- GitHub Star: 450
+- GitHub Star: 452
 - 最新版本: v7.8.3
 - 官方下载地址: https://github.com/AlirezaParsi/COPG/releases/download/v7.8.3/COPG-v7.8.3.zip
 - 上游仓库: https://github.com/AlirezaParsi/COPG
@@ -1556,7 +1556,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk
-- GitHub Star: 418
+- GitHub Star: 420
 - 最新版本: v26.4
 - 官方下载地址: https://github.com/Keinta15/Magisk-iOS-Emoji/releases/download/v26.4/Magisk_iOS_Emoji_26.4.zip
 - 上游仓库: https://github.com/Keinta15/Magisk-iOS-Emoji
@@ -1580,7 +1580,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk
-- GitHub Star: 366
+- GitHub Star: 367
 - 最新版本: 1.2
 - 官方下载地址: https://github.com/Rem01Gaming/net-switch/releases/download/1.2/net-switch-1.2-54-64b5764-release.zip
 - 上游仓库: https://github.com/Rem01Gaming/net-switch
@@ -1592,7 +1592,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk, KernelSU
-- GitHub Star: 365
+- GitHub Star: 364
 - 最新版本: 1717180005
 - 官方下载地址: https://github.com/Numbersf/MakeFontsGreatAgain/releases/download/1717180005/MFGA-17.1.1.12-09-alpha.1717180005.zip
 - 上游仓库: https://github.com/Numbersf/MakeFontsGreatAgain
@@ -1604,7 +1604,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk
-- GitHub Star: 360
+- GitHub Star: 361
 - 最新版本: v4.5
 - 官方下载地址: https://github.com/Briclyaz/NLSound/releases/download/v4.5/NLSound.v4.5.Qcom.Devices.zip
 - 上游仓库: https://github.com/Briclyaz/NLSound
@@ -1640,10 +1640,22 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: KernelSU, APatch, Magisk
-- GitHub Star: 333
+- GitHub Star: 334
 - 最新版本: v1.7.0
 - 官方下载地址: https://github.com/Seyud/FreePPS/releases/download/v1.7.0/FreePPS_v1.7.0.zip
 - 上游仓库: https://github.com/Seyud/FreePPS
+
+### Frosty (`frosty`)
+- 模块简介: 功能完善的省电与 Google Play 服务（GMS）优化模块，支持通过 WebUI 分模块冻结 GMS 后台、强化深度 Doze 与内核内存调优。
+- 中文详情页: https://magisk.yssn.tech/zh/modules/frosty/
+- 所属分类: https://magisk.yssn.tech/zh/categories/performance-kernel/
+- 软件包类型: flashable-module
+- 收录渠道: github
+- 兼容平台: Magisk, KernelSU
+- GitHub Star: 317
+- 最新版本: 4.7
+- 官方下载地址: https://github.com/Drsexo/Frosty/releases/download/4.7/Frosty-4.7.zip
+- 上游仓库: https://github.com/Drsexo/Frosty
 
 ### MAGNETAR (`magnetar`)
 - 模块简介: 内置轻量级机器学习启发式引擎的自适应内核与设备性能优化模块，无需手动切换模式即可动态平衡 CPU、GPU 与内存调度。
@@ -1656,18 +1668,6 @@
 - 最新版本: v19.6.0
 - 官方下载地址: https://github.com/Kyliekyler/MAGNETAR/releases/download/v19.6.0/MAGNETAR.19.6.0.YANKEE.zip
 - 上游仓库: https://github.com/Kyliekyler/MAGNETAR
-
-### Frosty (`frosty`)
-- 模块简介: 功能完善的省电与 Google Play 服务（GMS）优化模块，支持通过 WebUI 分模块冻结 GMS 后台、强化深度 Doze 与内核内存调优。
-- 中文详情页: https://magisk.yssn.tech/zh/modules/frosty/
-- 所属分类: https://magisk.yssn.tech/zh/categories/performance-kernel/
-- 软件包类型: flashable-module
-- 收录渠道: github
-- 兼容平台: Magisk, KernelSU
-- GitHub Star: 316
-- 最新版本: 4.7
-- 官方下载地址: https://github.com/Drsexo/Frosty/releases/download/4.7/Frosty-4.7.zip
-- 上游仓库: https://github.com/Drsexo/Frosty
 
 ### Hydro-Brûleur (`hydro-br-leur`)
 - 模块简介: 面向小米、红米及部分一加/真我设备的硬件级性能优化模块，支持 Yuni、AngelBeats、Pandora 等第三方内核，深度调校联发科 fpsgo 与 Pixelworks Iris 独显芯片。
@@ -1760,9 +1760,9 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk, KernelSU
-- GitHub Star: 263
-- 最新版本: v1.3.41
-- 官方下载地址: https://github.com/Xocio/CZero/releases/download/v1.3.41/CZero_v1.3.41.zip
+- GitHub Star: 266
+- 最新版本: v1.3.43
+- 官方下载地址: https://github.com/Xocio/CZero/releases/download/v1.3.43/CZero_v1.3.43.zip
 - 上游仓库: https://github.com/Xocio/CZero
 
 ### MagicNet (sing-box 透明代理) (`magicnet`)
@@ -1772,7 +1772,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk, KernelSU
-- GitHub Star: 250
+- GitHub Star: 251
 - 最新版本: v1.9.14
 - 官方下载地址: https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.14/MagicNet.zip
 - 上游仓库: https://github.com/LIghtJUNction/MagicNet
@@ -1784,7 +1784,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk
-- GitHub Star: 241
+- GitHub Star: 242
 - 最新版本: v0.210
 - 官方下载地址: https://github.com/PixelUpdater/PixelUpdater/releases/download/v0.210/PixelUpdater-v0.210-release.zip
 - 上游仓库: https://github.com/PixelUpdater/PixelUpdater
@@ -1820,7 +1820,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk, KernelSU
-- GitHub Star: 228
+- GitHub Star: 229
 - 最新版本: v10.1
 - 官方下载地址: https://github.com/RipperHybrid/AshLooper/releases/download/v10.1/AshReXcue_Bootloop_Protector_10.1_201.zip
 - 上游仓库: https://github.com/RipperHybrid/AshLooper
@@ -1832,7 +1832,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk
-- GitHub Star: 212
+- GitHub Star: 213
 - 最新版本: v8.138-6537c16
 - 官方下载地址: https://github.com/Magisk-Modules-Alt-Repo/YetAnotherBootloopProtector/releases/download/v8.138-6537c16/YetAnotherBootloopProtector-138-v8.138-6537c16.zip
 - 上游仓库: https://github.com/Magisk-Modules-Alt-Repo/YetAnotherBootloopProtector
@@ -1844,7 +1844,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk
-- GitHub Star: 206
+- GitHub Star: 207
 - 最新版本: 9300
 - 官方下载地址: https://github.com/Magisk-Modules-Repo/nano-ndk/releases/download/9300/UPDATE-nano.Terminal.Editor.v9.3-signed.zip
 - 上游仓库: https://github.com/Magisk-Modules-Repo/nano-ndk
@@ -1861,6 +1861,18 @@
 - 官方下载地址: https://github.com/rompelhd/TermuxRootMods/releases/download/v.1.0.22/TermuxRootMods-v1.0.22.zip
 - 上游仓库: https://github.com/rompelhd/TermuxRootMods
 
+### COPG-VD (`copg-vd`)
+- 模块简介: 基于 Zygisk 的全局设备指纹与系统属性伪装套件，支持 JSON 声明式规则、分进程覆盖、WebUI 管理与 VDLU 启动前增量更新。
+- 中文详情页: https://magisk.yssn.tech/zh/modules/copg-vd/
+- 所属分类: https://magisk.yssn.tech/zh/categories/performance-kernel/
+- 软件包类型: flashable-module
+- 收录渠道: github
+- 兼容平台: Magisk, KernelSU, APatch
+- GitHub Star: 202
+- 最新版本: v6.23-vd
+- 官方下载地址: https://github.com/VD171/COPG-VD/releases/download/v6.23-vd/COPG-VD-v6.23-vd.zip
+- 上游仓库: https://github.com/VD171/COPG-VD
+
 ### Hi-Fi Maximizer (低频音频抖动优化模块) (`hifi-maximizer-mod`)
 - 模块简介: 面向发烧友的 Magisk 数字音频优化模块，通过降低 USB DAC、蓝牙 A2DP 与 DLNA 输出抖动提升高保真音质。
 - 中文详情页: https://magisk.yssn.tech/zh/modules/hifi-maximizer-mod/
@@ -1872,18 +1884,6 @@
 - 最新版本: v2.6.0
 - 官方下载地址: https://github.com/yzyhk904/hifi-maximizer-mod/releases/download/v2.6.0/magisk-hifi-maximizer-mod-v2.6.0.zip
 - 上游仓库: https://github.com/yzyhk904/hifi-maximizer-mod
-
-### COPG-VD (`copg-vd`)
-- 模块简介: 基于 Zygisk 的全局设备指纹与系统属性伪装套件，支持 JSON 声明式规则、分进程覆盖、WebUI 管理与 VDLU 启动前增量更新。
-- 中文详情页: https://magisk.yssn.tech/zh/modules/copg-vd/
-- 所属分类: https://magisk.yssn.tech/zh/categories/performance-kernel/
-- 软件包类型: flashable-module
-- 收录渠道: github
-- 兼容平台: Magisk, KernelSU, APatch
-- GitHub Star: 197
-- 最新版本: v6.22-vd
-- 官方下载地址: https://github.com/VD171/COPG-VD/releases/download/v6.22-vd/COPG-VD-v6.22-vd.zip
-- 上游仓库: https://github.com/VD171/COPG-VD
 
 ### Zygisk CAcerts (`zygisk-cacerts`)
 - 模块简介: 由 vvb2060 开发的无侵入式安全模块，使用上游 AOSP 最新 CA 根证书库替换系统过期证书，并支持 ARM64、RISC-V 及 16KB 内存页内核。
@@ -1928,7 +1928,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk, KernelSU, APatch
-- GitHub Star: 177
+- GitHub Star: 176
 - 最新版本: v1.09
 - 官方下载地址: https://github.com/OnyxZygisk/OnyxZygisk/releases/download/v1.09/OnyxZygisk-v1.09-399-820b68b-release.zip
 - 上游仓库: https://github.com/OnyxZygisk/OnyxZygisk
@@ -1957,6 +1957,18 @@
 - 官方下载地址: https://github.com/wchunlin1006/LocusMimic/releases/download/20500-2.5.0/LocusMimic-2.5.0-20261212.apk
 - 上游仓库: https://github.com/wchunlin1006/LocusMimic
 
+### TCP_Optimiser_Module (TCP 拥塞算法动态优化) (`tcp-optimiser-module`)
+- 模块简介: 根据当前活跃网络类型（Wi-Fi 与移动数据）动态切换 BBR、Cubic 等 TCP 拥塞控制算法与队列调度器的 Root 模块。
+- 中文详情页: https://magisk.yssn.tech/zh/modules/tcp-optimiser-module/
+- 所属分类: https://magisk.yssn.tech/zh/categories/networking-proxies/
+- 软件包类型: flashable-module
+- 收录渠道: github
+- 兼容平台: Magisk, KernelSU
+- GitHub Star: 161
+- 最新版本: v2.5
+- 官方下载地址: https://github.com/fatalcoder524/TCP_Optimiser_Module/releases/download/v2.5/TCP_Optimiser-2.5-17.zip
+- 上游仓库: https://github.com/fatalcoder524/TCP_Optimiser_Module
+
 ### zapret Pocket (Android DPI 绕过模块) (`zapret-pocket`)
 - 模块简介: 面向 Root Android 设备的 zapret 移植模块，基于 nfqws 在本机实现数据包乱序、SNI 分片与伪造 TLS 握手，无需外接 VPN 即可绕过 DPI 审查与限速。
 - 中文详情页: https://magisk.yssn.tech/zh/modules/zapret-pocket/
@@ -1968,18 +1980,6 @@
 - 最新版本: 74
 - 官方下载地址: https://github.com/sevcator/zapret-pocket/releases/download/74/zapret-pocket.zip
 - 上游仓库: https://github.com/sevcator/zapret-pocket
-
-### TCP_Optimiser_Module (TCP 拥塞算法动态优化) (`tcp-optimiser-module`)
-- 模块简介: 根据当前活跃网络类型（Wi-Fi 与移动数据）动态切换 BBR、Cubic 等 TCP 拥塞控制算法与队列调度器的 Root 模块。
-- 中文详情页: https://magisk.yssn.tech/zh/modules/tcp-optimiser-module/
-- 所属分类: https://magisk.yssn.tech/zh/categories/networking-proxies/
-- 软件包类型: flashable-module
-- 收录渠道: github
-- 兼容平台: Magisk, KernelSU
-- GitHub Star: 160
-- 最新版本: v2.5
-- 官方下载地址: https://github.com/fatalcoder524/TCP_Optimiser_Module/releases/download/v2.5/TCP_Optimiser-2.5-17.zip
-- 上游仓库: https://github.com/fatalcoder524/TCP_Optimiser_Module
 
 ### AZenith (动态性能与温控调度模块) (`azenith`)
 - 模块简介: 集前台游戏优先级调度、后台智能冻结、Thermalcore 稳帧控温与图形控制台于一体的动态性能优化模块，兼顾高帧率游戏与日常续航。
@@ -2024,7 +2024,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk, KernelSU, APatch, LSPosed
-- GitHub Star: 152
+- GitHub Star: 153
 - 最新版本: v6.1.7
 - 官方下载地址: https://github.com/anirudhgupta109/PixelXpert-Next/releases/download/v6.1.7/PixelXpert-Next.zip
 - 上游仓库: https://github.com/anirudhgupta109/PixelXpert-Next
@@ -2108,7 +2108,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk
-- GitHub Star: 132
+- GitHub Star: 133
 - 最新版本: v1.5.11
 - 官方下载地址: https://github.com/Magisk-Modules-Alt-Repo/usb-samplerate-unlocker/releases/download/v1.5.11/magisk-module-usb-samplerate-unlocker-v1.5.11.zip
 - 上游仓库: https://github.com/Magisk-Modules-Alt-Repo/usb-samplerate-unlocker
@@ -2144,7 +2144,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: community
 - 兼容平台: Magisk, KernelSU, APatch
-- 社区热度指标: 123
+- 社区热度指标: 124
 - 最新版本: v1.0.6.1
 - 官方下载地址: https://gitlab.com/api/v4/projects/87739512/packages/generic/AlwaysStrong/v1.0.6.1/AlwaysStrong-v1.0.6.1.zip
 
@@ -2287,7 +2287,7 @@
 - 软件包类型: flashable-module
 - 收录渠道: github
 - 兼容平台: Magisk, KernelSU
-- GitHub Star: 87
+- GitHub Star: 88
 - 最新版本: 1.0.0
 - 官方下载地址: https://github.com/TatshSiow/HyperOptimize/releases/download/1.0.0/HyperOptimize_v1.0.0.zip
 - 上游仓库: https://github.com/TatshSiow/HyperOptimize
@@ -2328,6 +2328,18 @@
 - 官方下载地址: https://github.com/DethByte64/Xtreme-Battery-Saver/releases/download/v2.1.4/XtremeBS.zip
 - 上游仓库: https://github.com/DethByte64/Xtreme-Battery-Saver
 
+### UnicodeFontSet (完整 Unicode 字符集字体) (`unicodefontset-magisk-module`)
+- 模块简介: 扩展 Android 系统回退字体配置的 Magisk 模块，补全冷僻文字、数学符号与 COLRv1 矢量字体，彻底消除方框乱码（豆腐块）。
+- 中文详情页: https://magisk.yssn.tech/zh/modules/unicodefontset-magisk-module/
+- 所属分类: https://magisk.yssn.tech/zh/categories/customization-ui/
+- 软件包类型: flashable-module
+- 收录渠道: github
+- 兼容平台: Magisk
+- GitHub Star: 81
+- 最新版本: v2.0.0-beta.1
+- 官方下载地址: https://github.com/Losketch/UnicodeFontSet-magisk-module/releases/download/v2.0.0-beta.1/UnicodeFontSet-CBDT-module.zip
+- 上游仓库: https://github.com/Losketch/UnicodeFontSet-magisk-module
+
 ### Cubic-AdBlock (精简防误杀 Hosts 去广告) (`cubic-adblock`)
 - 模块简介: 通过无侵入式挂载精选 hosts 规则实现全系统广告与遥测拦截，精心保留 Google、微软、Facebook 登录及厂商云同步等核心服务。
 - 中文详情页: https://magisk.yssn.tech/zh/modules/cubic-adblock/
@@ -2351,18 +2363,6 @@
 - 最新版本: v1.1.0
 - 官方下载地址: https://github.com/JingMatrix/FontLoader/releases/download/v1.1.0/FontLoader-release.zip
 - 上游仓库: https://github.com/JingMatrix/FontLoader
-
-### UnicodeFontSet (完整 Unicode 字符集字体) (`unicodefontset-magisk-module`)
-- 模块简介: 扩展 Android 系统回退字体配置的 Magisk 模块，补全冷僻文字、数学符号与 COLRv1 矢量字体，彻底消除方框乱码（豆腐块）。
-- 中文详情页: https://magisk.yssn.tech/zh/modules/unicodefontset-magisk-module/
-- 所属分类: https://magisk.yssn.tech/zh/categories/customization-ui/
-- 软件包类型: flashable-module
-- 收录渠道: github
-- 兼容平台: Magisk
-- GitHub Star: 80
-- 最新版本: v2.0.0-beta.1
-- 官方下载地址: https://github.com/Losketch/UnicodeFontSet-magisk-module/releases/download/v2.0.0-beta.1/UnicodeFontSet-CBDT-module.zip
-- 上游仓库: https://github.com/Losketch/UnicodeFontSet-magisk-module
 
 ### ZRAM-Module (自定义 ZRAM 压缩算法) (`zram-module`)
 - 模块简介: 适用于 Magisk 与 KernelSU 的 ZRAM 优化模块，可在开机阶段无侵入加载 lz4kd、zstdn 等内核压缩驱动并自定义内存压缩容量。
@@ -2424,6 +2424,18 @@
 - 官方下载地址: https://github.com/rhythmcache/partition-backup/releases/download/V2/partition-backup-magisk-module-5d1c7b4.zip
 - 上游仓库: https://github.com/rhythmcache/partition-backup
 
+### supl-replacer (A-GPS 隐私代理替换) (`supl-replacer`)
+- 模块简介: 无侵入式替换 gps.conf 中默认的 Google SUPL 服务器为 GrapheneOS 隐私代理，在保持秒级卫星定位速度的同时防止 SIM 卡 IMSI 与基站信息泄露。
+- 中文详情页: https://magisk.yssn.tech/zh/modules/supl-replacer/
+- 所属分类: https://magisk.yssn.tech/zh/categories/system-utilities/
+- 软件包类型: flashable-module
+- 收录渠道: github
+- 兼容平台: Magisk
+- GitHub Star: 70
+- 最新版本: v2.3.1
+- 官方下载地址: https://github.com/Magisk-Modules-Alt-Repo/supl-replacer/releases/download/v2.3.1/supl-replacer-v2.3.1.zip
+- 上游仓库: https://github.com/Magisk-Modules-Alt-Repo/supl-replacer
+
 ### KernelEnhancer (`kernelenhancer`)
 - 模块简介: 面向 Root 设备的通用 Linux 内核调优模块，精细优化调度器、虚拟内存与 I/O 队列，消除界面微卡顿并兼顾日常流畅度与电池续航。
 - 中文详情页: https://magisk.yssn.tech/zh/modules/kernelenhancer/
@@ -2435,18 +2447,6 @@
 - 最新版本: V6.0
 - 官方下载地址: https://github.com/RAAJK20Pro/KernelEnhancer/releases/download/V6.0/KernelEnhancerV6.0.zip
 - 上游仓库: https://github.com/RAAJK20Pro/KernelEnhancer
-
-### supl-replacer (A-GPS 隐私代理替换) (`supl-replacer`)
-- 模块简介: 无侵入式替换 gps.conf 中默认的 Google SUPL 服务器为 GrapheneOS 隐私代理，在保持秒级卫星定位速度的同时防止 SIM 卡 IMSI 与基站信息泄露。
-- 中文详情页: https://magisk.yssn.tech/zh/modules/supl-replacer/
-- 所属分类: https://magisk.yssn.tech/zh/categories/system-utilities/
-- 软件包类型: flashable-module
-- 收录渠道: github
-- 兼容平台: Magisk
-- GitHub Star: 68
-- 最新版本: v2.3.1
-- 官方下载地址: https://github.com/Magisk-Modules-Alt-Repo/supl-replacer/releases/download/v2.3.1/supl-replacer-v2.3.1.zip
-- 上游仓库: https://github.com/Magisk-Modules-Alt-Repo/supl-replacer
 
 ### ClearBox (系统清理与磁盘 GC) (`clearbox`)
 - 模块简介: 由 FLYCOM-E 开发的开源 Android 系统清理与维护套件，支持自定义清理规则、按后缀与体积分类过滤、F2FS 磁盘垃圾回收（GC）以及交互式终端 TUI 管理面板。
@@ -2544,6 +2544,18 @@
 - 官方下载地址: https://github.com/Dev97633/Fastcharge-next/releases/download/v2.0.2/fastcharge-next-v2.0.2.zip
 - 上游仓库: https://github.com/Dev97633/Fastcharge-next
 
+### Dynamic System Tweaks (DST) (`dynamic-system-tweaks-magisk-module`)
+- 模块简介: 面向 32 位与 64 位 ARM 设备的通用性能优化模块，通过调节内核虚拟内存与 I/O 参数提升界面流畅度与温控稳定性。
+- 中文详情页: https://magisk.yssn.tech/zh/modules/dynamic-system-tweaks-magisk-module/
+- 所属分类: https://magisk.yssn.tech/zh/categories/performance-kernel/
+- 软件包类型: flashable-module
+- 收录渠道: github
+- 兼容平台: Magisk
+- GitHub Star: 51
+- 最新版本: v4.9
+- 官方下载地址: https://github.com/g7755726/Dynamic-System-Tweaks-Magisk-Module/releases/download/v4.9/DynamicSystemTweaks-v4.9.zip
+- 上游仓库: https://github.com/g7755726/Dynamic-System-Tweaks-Magisk-Module
+
 ### Extreme GMS Doze (`extreme-gms-doze`)
 - 模块简介: 熄屏时自动挂起 Google Play 服务后台活动与唤醒锁的省电优化模块，有效提升待机深度休眠率，亮屏即刻恢复。
 - 中文详情页: https://magisk.yssn.tech/zh/modules/extreme-gms-doze/
@@ -2567,18 +2579,6 @@
 - 最新版本: 2.4
 - 官方下载地址: https://github.com/chkndrp/magisk-swapspace/releases/download/2.4/magiskswapspace.zip
 - 上游仓库: https://github.com/chkndrp/magisk-swapspace
-
-### Dynamic System Tweaks (DST) (`dynamic-system-tweaks-magisk-module`)
-- 模块简介: 面向 32 位与 64 位 ARM 设备的通用性能优化模块，通过调节内核虚拟内存与 I/O 参数提升界面流畅度与温控稳定性。
-- 中文详情页: https://magisk.yssn.tech/zh/modules/dynamic-system-tweaks-magisk-module/
-- 所属分类: https://magisk.yssn.tech/zh/categories/performance-kernel/
-- 软件包类型: flashable-module
-- 收录渠道: github
-- 兼容平台: Magisk
-- GitHub Star: 50
-- 最新版本: v4.9
-- 官方下载地址: https://github.com/g7755726/Dynamic-System-Tweaks-Magisk-Module/releases/download/v4.9/DynamicSystemTweaks-v4.9.zip
-- 上游仓库: https://github.com/g7755726/Dynamic-System-Tweaks-Magisk-Module
 
 ### MagicalProtection (零配置系统级去广告) (`magicalprotection`)
 - 模块简介: 仅支持 Magisk 的零配置无系统分区修改（Systemless）hosts 去广告模块，刷入重启即可屏蔽广告与追踪域名。
@@ -2688,6 +2688,18 @@
 - 官方下载地址: https://github.com/ThePedroo/DebugAssistant/releases/download/v3.0.2/DebugAssistant-3.0.2.zip
 - 上游仓库: https://github.com/ThePedroo/DebugAssistant
 
+### Battery Honey (Zig 省电调度模块) (`batteryhoney`)
+- 模块简介: 基于 Zig 编写的超轻量电源管理守护进程，融合 RaiRin-AI 省电策略与 Devfreq/GPU 总线调频，在保持界面流畅的同时显著降低待机与日常功耗。
+- 中文详情页: https://magisk.yssn.tech/zh/modules/batteryhoney/
+- 所属分类: https://magisk.yssn.tech/zh/categories/performance-kernel/
+- 软件包类型: flashable-module
+- 收录渠道: github
+- 兼容平台: Magisk
+- GitHub Star: 31
+- 最新版本: batteryhoney7.2
+- 官方下载地址: https://github.com/kaminarich/BatteryHoney/releases/download/batteryhoney7.2/Battery.Honey.7.2.Awaken.zip
+- 上游仓库: https://github.com/kaminarich/BatteryHoney
+
 ### EvilFont（阿语/波斯语字体与 Apple Emoji 模块） (`evilfont`)
 - 模块简介: 交互式音量键安装的无侵入式字体模块，可替换 Android 默认阿拉伯语、波斯语字体并集成高清 Apple Emoji。
 - 中文详情页: https://magisk.yssn.tech/zh/modules/evilfont/
@@ -2711,18 +2723,6 @@
 - 最新版本: v153.0.8010.37-11507ac1061b5ea227806f5e84db5a57df6ccf6a
 - 官方下载地址: https://github.com/hddq/magisk-cromite-webview/releases/download/v153.0.8010.37-11507ac1061b5ea227806f5e84db5a57df6ccf6a/CromiteSystemWebView-v153.0.8010.37-11507ac1061b5ea227806f5e84db5a57df6ccf6a.zip
 - 上游仓库: https://github.com/hddq/magisk-cromite-webview
-
-### Battery Honey (Zig 省电调度模块) (`batteryhoney`)
-- 模块简介: 基于 Zig 编写的超轻量电源管理守护进程，融合 RaiRin-AI 省电策略与 Devfreq/GPU 总线调频，在保持界面流畅的同时显著降低待机与日常功耗。
-- 中文详情页: https://magisk.yssn.tech/zh/modules/batteryhoney/
-- 所属分类: https://magisk.yssn.tech/zh/categories/performance-kernel/
-- 软件包类型: flashable-module
-- 收录渠道: github
-- 兼容平台: Magisk
-- GitHub Star: 30
-- 最新版本: batteryhoney7.2
-- 官方下载地址: https://github.com/kaminarich/BatteryHoney/releases/download/batteryhoney7.2/Battery.Honey.7.2.Awaken.zip
-- 上游仓库: https://github.com/kaminarich/BatteryHoney
 
 ### xhhttp (xh 终端 HTTP 客户端) (`xhhttp`)
 - 模块简介: 将 Rust 编写的轻量级 HTTPie 替代品 xh 无侵入集成至 Android 系统，在 Root 终端或 Termux 中直接发送 REST API 请求并高亮排版 JSON。
@@ -2755,7 +2755,7 @@
 - 软件包类型: xposed-module
 - 收录渠道: github
 - 兼容平台: LSPosed, Magisk, KernelSU, APatch
-- GitHub Star: 28
+- GitHub Star: 29
 - 最新版本: v12.1
 - 官方下载地址: https://github.com/h3nnes/nsg-tweaks/releases/download/v12.1/nsg_tweaks_lsposed_v12-1.apk
 - 上游仓库: https://github.com/h3nnes/nsg-tweaks
