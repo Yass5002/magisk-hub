@@ -14,11 +14,11 @@
   "icon": "assets/icons/magisk-frida.png",
   "stars": 1498,
   "latestRelease": {
-    "tag": "17.32.0-1",
-    "publishedAt": "2026-12-15T13:39:35Z",
-    "url": "https://github.com/ViRb3/magisk-frida/releases/tag/17.32.0-1",
-    "downloadUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.32.0-1/MagiskFrida-17.32.0-1.zip",
-    "assetName": "MagiskFrida-17.32.0-1.zip"
+    "tag": "17.32.1-1",
+    "publishedAt": "2026-12-16T21:40:44Z",
+    "url": "https://github.com/ViRb3/magisk-frida/releases/tag/17.32.1-1",
+    "downloadUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.32.1-1/MagiskFrida-17.32.1-1.zip",
+    "assetName": "MagiskFrida-17.32.1-1.zip"
   },
   "seo": {
     "title": "Magisk-Frida – Download (Magisk/KSU/APatch) | Magisk Hub",
