@@ -10,13 +10,13 @@
   ],
   "license": "GPL-3.0",
   "icon": "assets/icons/netproxy-magisk.png",
-  "stars": 1559,
+  "stars": 1560,
   "latestRelease": {
-    "tag": "v8.9.0",
-    "publishedAt": "2026-12-17T06:19:46Z",
-    "url": "https://github.com/Fanju6/NetProxy-Magisk/releases/tag/v8.9.0",
-    "downloadUrl": "https://github.com/Fanju6/NetProxy-Magisk/releases/download/v8.9.0/NetProxy_v8.9.0_1192.zip",
-    "assetName": "NetProxy_v8.9.0_1192.zip"
+    "tag": "v8.9.1",
+    "publishedAt": "2026-12-17T16:57:12Z",
+    "url": "https://github.com/Fanju6/NetProxy-Magisk/releases/tag/v8.9.1",
+    "downloadUrl": "https://github.com/Fanju6/NetProxy-Magisk/releases/download/v8.9.1/NetProxy_v8.9.1_1199.zip",
+    "assetName": "NetProxy_v8.9.1_1199.zip"
   },
   "seo": {
     "title": "NetProxy-Magisk – Download (Magisk) | Magisk Hub",
