@@ -12,13 +12,13 @@
   ],
   "license": "GPL-3.0",
   "icon": "assets/icons/lsposed.png",
-  "stars": 26074,
+  "stars": 26088,
   "latestRelease": {
-    "tag": "v2.2.2",
-    "publishedAt": "2026-12-16T17:33:32Z",
-    "url": "https://github.com/LSPosed/LSPosed/releases/tag/v2.2.2",
-    "downloadUrl": "https://github.com/LSPosed/LSPosed/releases/download/v2.2.2/LSPosed-v2.2.2-7954-release.zip",
-    "assetName": "LSPosed-v2.2.2-7954-release.zip"
+    "tag": "v2.2.3",
+    "publishedAt": "2026-12-18T13:53:17Z",
+    "url": "https://github.com/LSPosed/LSPosed/releases/tag/v2.2.3",
+    "downloadUrl": "https://github.com/LSPosed/LSPosed/releases/download/v2.2.3/LSPosed-v2.2.3-7982-release.zip",
+    "assetName": "LSPosed-v2.2.3-7982-release.zip"
   },
   "seo": {
     "title": "LSPosed Framework – Download | Magisk Hub",
