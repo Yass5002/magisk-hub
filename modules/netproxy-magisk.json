@@ -1,7 +1,7 @@
 {
   "id": "netproxy-magisk",
   "name": "NetProxy-Magisk",
-  "repo": "Fanju6/NetProxy-Magisk",
+  "repo": "NetProxy-Project/NetProxy",
   "category": "networking-proxies",
   "softwareType": "flashable-module",
   "description": "Based on the sing-box core, this Android proxy module supports one-click start/stop of transparent proxy and is designed for Android devices.",
@@ -10,12 +10,12 @@
   ],
   "license": "GPL-3.0",
   "icon": "assets/icons/netproxy-magisk.png",
-  "stars": 1567,
+  "stars": 1571,
   "latestRelease": {
     "tag": "v8.9.4",
     "publishedAt": "2026-12-21T04:21:21Z",
-    "url": "https://github.com/Fanju6/NetProxy-Magisk/releases/tag/v8.9.4",
-    "downloadUrl": "https://github.com/Fanju6/NetProxy-Magisk/releases/download/v8.9.4/NetProxy_v8.9.4_1214.zip",
+    "url": "https://github.com/NetProxy-Project/NetProxy/releases/tag/v8.9.4",
+    "downloadUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v8.9.4/NetProxy_v8.9.4_1214.zip",
     "assetName": "NetProxy_v8.9.4_1214.zip"
   },
   "seo": {
