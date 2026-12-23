@@ -13,12 +13,12 @@
   ],
   "license": "Proprietary",
   "icon": "assets/icons/reqable.png",
-  "stars": 7082,
+  "stars": 7080,
   "latestRelease": {
-    "tag": "3.3.19",
-    "publishedAt": "2026-12-08T18:41:58Z",
-    "url": "https://github.com/reqable/reqable-app/releases/tag/3.3.19",
-    "downloadUrl": "https://github.com/reqable/reqable-app/releases/download/3.3.19/reqable-app-android-arm64.apk",
+    "tag": "3.3.20",
+    "publishedAt": "2026-12-23T08:40:57Z",
+    "url": "https://github.com/reqable/reqable-app/releases/tag/3.3.20",
+    "downloadUrl": "https://github.com/reqable/reqable-app/releases/download/3.3.20/reqable-app-android-arm64.apk",
     "assetName": "reqable-app-android-arm64.apk"
   },
   "seo": {
