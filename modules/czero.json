@@ -1,7 +1,7 @@
 {
   "id": "czero",
   "name": "CZero",
-  "repo": "Xocio/CZero",
+  "repo": "Nagikun0/CZero",
   "category": "system-utilities",
   "softwareType": "flashable-module",
   "description": "A system cache cleaning and optimisation module made just for Android.",
@@ -15,8 +15,8 @@
   "latestRelease": {
     "tag": "v1.3.44",
     "publishedAt": "2026-12-19T16:45:57Z",
-    "url": "https://github.com/Xocio/CZero/releases/tag/v1.3.44",
-    "downloadUrl": "https://github.com/Xocio/CZero/releases/download/v1.3.44/CZero_v1.3.44.zip",
+    "url": "https://github.com/Nagikun0/CZero/releases/tag/v1.3.44",
+    "downloadUrl": "https://github.com/Nagikun0/CZero/releases/download/v1.3.44/CZero_v1.3.44.zip",
     "assetName": "CZero_v1.3.44.zip"
   },
   "seo": {
