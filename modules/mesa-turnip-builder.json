@@ -14,10 +14,10 @@
   "icon": "assets/icons/mesa-turnip-builder.png",
   "stars": 236,
   "latestRelease": {
-    "tag": "24_dec_2026-gcc",
-    "publishedAt": "2026-12-24T17:20:23Z",
-    "url": "https://github.com/v3kt0r-87/Mesa-Turnip-Builder/releases/tag/24_dec_2026-gcc",
-    "downloadUrl": "https://github.com/v3kt0r-87/Mesa-Turnip-Builder/releases/download/24_dec_2026-gcc/Turnip-26.3.3-gcc-MAGISK-KSU.zip",
+    "tag": "26_dec_2026-gcc",
+    "publishedAt": "2026-12-25T19:03:03Z",
+    "url": "https://github.com/v3kt0r-87/Mesa-Turnip-Builder/releases/tag/26_dec_2026-gcc",
+    "downloadUrl": "https://github.com/v3kt0r-87/Mesa-Turnip-Builder/releases/download/26_dec_2026-gcc/Turnip-26.3.3-gcc-MAGISK-KSU.zip",
     "assetName": "Turnip-26.3.3-gcc-MAGISK-KSU.zip"
   },
   "seo": {

@@ -12,11 +12,11 @@
   "icon": null,
   "stars": 208,
   "latestRelease": {
-    "tag": "9300",
-    "publishedAt": "2026-10-26T01:11:01Z",
-    "url": "https://github.com/Magisk-Modules-Repo/nano-ndk/releases/tag/9300",
-    "downloadUrl": "https://github.com/Magisk-Modules-Repo/nano-ndk/releases/download/9300/UPDATE-nano.Terminal.Editor.v9.3-signed.zip",
-    "assetName": "UPDATE-nano.Terminal.Editor.v9.3-signed.zip"
+    "tag": "9400",
+    "publishedAt": "2026-12-25T19:26:59Z",
+    "url": "https://github.com/Magisk-Modules-Repo/nano-ndk/releases/tag/9400",
+    "downloadUrl": "https://github.com/Magisk-Modules-Repo/nano-ndk/releases/download/9400/UPDATE-nano.Terminal.Editor.v9.4-signed.zip",
+    "assetName": "UPDATE-nano.Terminal.Editor.v9.4-signed.zip"
   },
   "seo": {
     "title": "nano-ndk – Download (Magisk) | Magisk Hub",
