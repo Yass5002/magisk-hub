@@ -10,12 +10,12 @@
   ],
   "license": "GPL-3.0",
   "icon": null,
-  "stars": 310,
+  "stars": 312,
   "latestRelease": {
-    "tag": "v2.3.2",
-    "publishedAt": "2026-10-14T18:59:22Z",
-    "url": "https://github.com/ukriu/HyperUnlocked/releases/tag/v2.3.2",
-    "downloadUrl": "https://github.com/ukriu/HyperUnlocked/releases/download/v2.3.2/HyperUnlocked.zip",
+    "tag": "v2.4.0",
+    "publishedAt": "2026-12-26T12:32:29Z",
+    "url": "https://github.com/ukriu/HyperUnlocked/releases/tag/v2.4.0",
+    "downloadUrl": "https://github.com/ukriu/HyperUnlocked/releases/download/v2.4.0/HyperUnlocked.zip",
     "assetName": "HyperUnlocked.zip"
   },
   "seo": {

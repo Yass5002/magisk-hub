@@ -14,13 +14,13 @@
   ],
   "license": "GPL-3.0",
   "icon": "assets/icons/dhizuku.png",
-  "stars": 5362,
+  "stars": 5364,
   "latestRelease": {
-    "tag": "v2.13.1",
-    "publishedAt": "2026-11-27T00:00:48Z",
-    "url": "https://github.com/iamr0s/Dhizuku/releases/tag/v2.13.1",
-    "downloadUrl": "https://github.com/iamr0s/Dhizuku/releases/download/v2.13.1/Dhizuku_v2.13.1.apk",
-    "assetName": "Dhizuku_v2.13.1.apk"
+    "tag": "v2.14.0",
+    "publishedAt": "2026-12-26T15:18:24Z",
+    "url": "https://github.com/iamr0s/Dhizuku/releases/tag/v2.14.0",
+    "downloadUrl": "https://github.com/iamr0s/Dhizuku/releases/download/v2.14.0/Dhizuku_v2.14.0.apk",
+    "assetName": "Dhizuku_v2.14.0.apk"
   },
   "seo": {
     "title": "Dhizuku – Download | Magisk Hub",
