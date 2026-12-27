@@ -29,6 +29,8 @@ faq:
   - question: "首次开机后相机闪退怎么解决？"
     answer: "请前往 设置 -> 应用设置 -> 应用管理 -> 相机 -> 清除全部数据，然后重新授予相机与存储读写权限。"
 ---
+> **镜像校验说明：** 原 `apk.magisk.vip` 下载链接在 2026 年 11 月数据库重建后已失效。本词条当前提供经 SHA-256 校验的 **Leica Camera Enabler (Safe) v1.2**（`mexusbg/Nezha-Leica-Camera-Enabler`，`module.prop` id `leica_camera_enabler`）存档包，托管于 [`Yass5002/magisk-hub-archive`](https://github.com/Yass5002/magisk-hub-archive/releases/tag/v1.0.0)。
+
 
 ## 概述
 

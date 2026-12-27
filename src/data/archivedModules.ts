@@ -164,7 +164,7 @@ export const ARCHIVED_MODULES: ArchivedModuleInfo[] = [
     reason: 'removed',
     enSummary: 'The upstream Mods-Center repository is no longer available on GitHub (HTTP 404).',
     zhSummary: '原 Mods-Center/HyperOS-Launcher 仓库已在 GitHub 移除或失效（HTTP 404）。',
-    alternativeSlugs: ['hyperoptimize', 'hyperunlocked', 'miui-stacked-recent-tasks'],
+    alternativeSlugs: ['hyperoptimize', 'hyperunlocked', 'miui-alpha-launcher-mod'],
   },
   {
     slug: 'hyperos-aod',
@@ -194,7 +194,7 @@ export const ARCHIVED_MODULES: ArchivedModuleInfo[] = [
     reason: 'removed',
     enSummary: 'The upstream Mods-Center repository is no longer available on GitHub (HTTP 404).',
     zhSummary: '原 Mods-Center/HyperOS-Theme-Manager 仓库已在 GitHub 移除或失效（HTTP 404）。',
-    alternativeSlugs: ['miui-theme-rights-enabler', 'miui-perfect-icons'],
+    alternativeSlugs: ['hyperoptimize', 'hyperunlocked'],
   },
   {
     slug: 'fps-limitation-patcher',
@@ -204,7 +204,7 @@ export const ARCHIVED_MODULES: ArchivedModuleInfo[] = [
     reason: 'removed',
     enSummary: 'The upstream Mods-Center repository is no longer available on GitHub (HTTP 404). Use active display/game unlockers below.',
     zhSummary: '原 Mods-Center/FPS-Limitation-Patcher 仓库已失效（HTTP 404）。可改用以下活跃的高刷与温控优化模块。',
-    alternativeSlugs: ['miui-display-refresh-locker', 'joyctl-android', 'uperf-game-turbo'],
+    alternativeSlugs: ['joyctl-android', 'uperf-game-turbo'],
   },
   {
     slug: 'mountify',

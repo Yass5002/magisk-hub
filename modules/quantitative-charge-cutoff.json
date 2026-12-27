@@ -2,9 +2,9 @@
   "id": "quantitative-charge-cutoff",
   "name": "BH Quantitative Charging Cutoff & Battery Guard",
   "repo": null,
-  "author": "Bu Tai Hui Qi Wang Ming & HChai",
+  "author": "410154425",
   "sourceType": "community",
-  "sourceUrl": null,
+  "sourceUrl": "https://github.com/410154425/QuantitativeStopCharging_magisk",
   "category": "battery-power-charging",
   "softwareType": "flashable-module",
   "description": "Automated charging controller that enforces customizable upper charge termination thresholds (e.g. stopping at 80% and resuming at 70%) to maximize lithium battery lifespan.",
@@ -18,11 +18,11 @@
   "stars": 1224,
   "contentTier": 1,
   "latestRelease": {
-    "tag": "v1.46",
-    "publishedAt": "2023-01-01T00:00:00Z",
-    "url": null,
-    "downloadUrl": "https://apk.magisk.vip/download.php?id=26",
-    "assetName": "quantitative-charge-cutoff-v1.46.zip"
+    "tag": "20220530",
+    "publishedAt": "2022-05-30T11:04:33Z",
+    "url": "https://github.com/Yass5002/magisk-hub-archive/releases/tag/v1.0.0",
+    "downloadUrl": "https://github.com/Yass5002/magisk-hub-archive/releases/download/v1.0.0/quantitative-charge-cutoff-20220530.zip",
+    "assetName": "quantitative-charge-cutoff-20220530.zip"
   },
   "seo": {
     "title": "BH Quantitative Charging Cutoff & Battery Guard for Magisk & KernelSU",

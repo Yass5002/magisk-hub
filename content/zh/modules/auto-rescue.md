@@ -30,6 +30,8 @@ faq:
   - question: "如何防止重要模块在救砖时被一并禁用？"
     answer: "将关键模块在 /data/adb/modules/ 下的目录名添加到 /data/adb/modules/Automatic_brick_rescue/whitelist.conf 中即可。白名单内的任何模块 ID 在执行救砖流程时都会被跳过。"
 ---
+> **镜像校验说明：** 原 `apk.magisk.vip` 下载链接在 2026 年 11 月数据库重建后已失效。本词条当前提供经 SHA-256 校验的 **RescueX v3.5.11**（`jiayuxuan123/RescueX`，`module.prop` id `RescueX`）存档包，托管于 [`Yass5002/magisk-hub-archive`](https://github.com/Yass5002/magisk-hub-archive/releases/tag/v1.0.0)。
+
 
 ## 概述
 

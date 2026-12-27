@@ -32,6 +32,8 @@ faq:
   - question: "我可以同时叠加开启两款音效引擎的均衡器与空间效果吗？"
     answer: "可以。在合并后的音频处理管线中，音频流会先经过 Dolby Atmos（完成空间扩展、对白增强与响度均衡），随后再进入 ViPER4Android FX（处理脉冲响应卷积 IRS、动态低音与清晰度调校）。"
 ---
+> **镜像校验说明：** 原 `apk.magisk.vip` 下载链接在 2026 年 11 月数据库重建后已失效。本词条当前提供经 SHA-256 校验的 **ViPER4Android & JamesDSP Hybrid v2.7.2.1-arm64**（`cyanoge1-netizen/ViPER4Android-JamesDSP-Hybrid`，`module.prop` id `ViPER4AndroidFX`）存档包，托管于 [`Yass5002/magisk-hub-archive`](https://github.com/Yass5002/magisk-hub-archive/releases/tag/v1.0.0)。
+
 
 ## 概述
 

@@ -8,6 +8,8 @@ version: "183.72"
 updatedAt: "2026-10-04"
 compatibility: ["Magisk", "KernelSU", "APatch"]
 ---
+> **镜像校验说明：** 原 `apk.magisk.vip` 下载链接在 2026 年 11 月数据库重建后已失效。本词条当前提供经 SHA-256 校验的 **XTherm v1.2.1**（`clsxkyyra404/XTherm`，`module.prop` id `xkyyra_xtherm`）存档包，托管于 [`Yass5002/magisk-hub-archive`](https://github.com/Yass5002/magisk-hub-archive/releases/tag/v1.0.0)。
+
 
 ## 概述与系统架构
 

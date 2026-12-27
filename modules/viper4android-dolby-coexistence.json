@@ -2,9 +2,9 @@
   "id": "viper4android-dolby-coexistence",
   "name": "ViPER4Android & Dolby Atmos Coexistence",
   "repo": null,
-  "author": "LazyBug",
+  "author": "cyanoge1-netizen",
   "sourceType": "community",
-  "sourceUrl": null,
+  "sourceUrl": "https://github.com/cyanoge1-netizen/ViPER4Android-JamesDSP-Hybrid",
   "category": "audio-dsp-acoustics",
   "softwareType": "flashable-module",
   "description": "Merges ViPER4Android FX and Dolby Atmos audio DSP engines into a unified audio HAL pipeline with dynamic SELinux policy injection.",
@@ -18,11 +18,11 @@
   "stars": 1781,
   "contentTier": 1,
   "latestRelease": {
-    "tag": "v2.0",
-    "publishedAt": "2019-11-04T00:00:00Z",
-    "url": null,
-    "downloadUrl": "https://apk.magisk.vip/download.php?id=475",
-    "assetName": "viper4android-dolby-coexistence-v2.0.zip"
+    "tag": "v2.7.2.1-arm64",
+    "publishedAt": "2026-09-12T02:15:44Z",
+    "url": "https://github.com/Yass5002/magisk-hub-archive/releases/tag/v1.0.0",
+    "downloadUrl": "https://github.com/Yass5002/magisk-hub-archive/releases/download/v1.0.0/viper4android-dolby-coexistence-v2.7.2.1-arm64.zip",
+    "assetName": "viper4android-dolby-coexistence-v2.7.2.1-arm64.zip"
   },
   "seo": {
     "title": "ViPER4Android & Dolby Atmos Coexistence - Dual Audio DSP Module",

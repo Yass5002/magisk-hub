@@ -29,6 +29,8 @@ faq:
   - question: "How do I fix app force close on first boot?"
     answer: "Go to Settings -> Apps -> Manage Apps -> Camera -> Clear all data, then grant all camera and storage permissions."
 ---
+> **Verified Mirror Notice:** The original `apk.magisk.vip` download link broke after a November 2026 database reset. This entry now serves a SHA-256-verified archive copy of **Leica Camera Enabler (Safe) v1.2** (`mexusbg/Nezha-Leica-Camera-Enabler`, `module.prop` id `leica_camera_enabler`) hosted at [`Yass5002/magisk-hub-archive`](https://github.com/Yass5002/magisk-hub-archive/releases/tag/v1.0.0).
+
 
 ## Overview
 

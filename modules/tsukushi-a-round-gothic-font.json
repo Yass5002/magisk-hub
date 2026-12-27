@@ -2,9 +2,9 @@
   "id": "tsukushi-a-round-gothic-font",
   "name": "Tsukushi A Round Gothic Typography Suite",
   "repo": null,
-  "author": "Xin Yu",
+  "author": "aimerneige",
   "sourceType": "community",
-  "sourceUrl": null,
+  "sourceUrl": "https://github.com/aimerneige/FZFWZhuZiAYuan-Magisk-Simple",
   "category": "system-typography-fonts",
   "softwareType": "flashable-module",
   "description": "Elegant Japanese Tsukushi A Round Gothic typeface adapted for Android with simplified Chinese glyph harmonization and calibrated 85% UI optical scaling.",
@@ -18,11 +18,11 @@
   "stars": 1276,
   "contentTier": 1,
   "latestRelease": {
-    "tag": "v20210226",
-    "publishedAt": "2021-02-26T00:00:00Z",
-    "url": null,
-    "downloadUrl": "https://apk.magisk.vip/download.php?id=219",
-    "assetName": "tsukushi-a-round-gothic-font-v20210226.zip"
+    "tag": "v1.0.220801",
+    "publishedAt": "2022-07-31T17:09:27Z",
+    "url": "https://github.com/Yass5002/magisk-hub-archive/releases/tag/v1.0.0",
+    "downloadUrl": "https://github.com/Yass5002/magisk-hub-archive/releases/download/v1.0.0/tsukushi-a-round-gothic-font-v1.0.220801.zip",
+    "assetName": "tsukushi-a-round-gothic-font-v1.0.220801.zip"
   },
   "seo": {
     "title": "Tsukushi A Round Gothic Font for Magisk & KernelSU",

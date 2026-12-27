@@ -2,9 +2,9 @@
   "id": "thermal-controller-bypass",
   "name": "Thermal Controller Disabler",
   "repo": null,
-  "author": "Xiao Bai Yang / AiWanJi",
+  "author": "clsxkyyra404",
   "sourceType": "community",
-  "sourceUrl": null,
+  "sourceUrl": "https://github.com/clsxkyyra404/XTherm",
   "category": "performance-kernel",
   "softwareType": "flashable-module",
   "description": "Systemless thermal management remover created by AiWanJi ToolBox to bypass thermal throttling, eliminate thermal limit configuration files, and prevent aggressive CPU/GPU downclocking.",
@@ -18,11 +18,11 @@
   "stars": 686,
   "contentTier": 1,
   "latestRelease": {
-    "tag": "183.72",
-    "publishedAt": "2025-04-04T08:18:04Z",
-    "url": null,
-    "downloadUrl": "https://apk.magisk.vip/download.php?id=174",
-    "assetName": "thermal-controller-bypass-183.72.zip"
+    "tag": "v1.2.1",
+    "publishedAt": "2026-06-21T03:13:38Z",
+    "url": "https://github.com/Yass5002/magisk-hub-archive/releases/tag/v1.0.0",
+    "downloadUrl": "https://github.com/Yass5002/magisk-hub-archive/releases/download/v1.0.0/thermal-controller-bypass-xtherm-v1.2.1.zip",
+    "assetName": "thermal-controller-bypass-xtherm-v1.2.1.zip"
   },
   "seo": {
     "title": "Thermal Controller Disabler for Magisk & KernelSU",

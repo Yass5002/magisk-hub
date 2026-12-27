@@ -30,6 +30,8 @@ faq:
   - question: "How can I prevent a critical module from being disabled?"
     answer: "Add the directory name of your essential module (as found in /data/adb/modules/) to /data/adb/modules/Automatic_brick_rescue/whitelist.conf. Any module ID specified in the whitelist is skipped during rescue execution."
 ---
+> **Verified Mirror Notice:** The original `apk.magisk.vip` download link broke after a November 2026 database reset. This entry now serves a SHA-256-verified archive copy of **RescueX v3.5.11** (`jiayuxuan123/RescueX`, `module.prop` id `RescueX`) hosted at [`Yass5002/magisk-hub-archive`](https://github.com/Yass5002/magisk-hub-archive/releases/tag/v1.0.0).
+
 
 ## Overview
 

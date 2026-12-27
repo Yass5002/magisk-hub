@@ -28,6 +28,8 @@ faq:
   - question: "如何调整电池图标内百分比数字的字体大小？"
     answer: "电池百分比的字号与系统全局字体缩放联动，可前往 设置 -> 显示与亮度 -> 字体大小 中进行调整。"
 ---
+> **镜像校验说明：** 原 `apk.magisk.vip` 下载链接在 2026 年 11 月数据库重建后已失效。本词条当前提供经 SHA-256 校验的 **Blur_And_StatusBar_IOS v1.0.5**（`antoniomalheirs/Blur_And_StatusBar_IOS`，`module.prop` id `Blur_And_StatusBar_IOS`）存档包，托管于 [`Yass5002/magisk-hub-archive`](https://github.com/Yass5002/magisk-hub-archive/releases/tag/v1.0.0)。
+
 
 ## 概述
 

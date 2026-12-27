@@ -2,9 +2,9 @@
   "id": "harmonyos-sans-dynamic-font",
   "name": "HarmonyOS Sans Variable Typography Suite",
   "repo": null,
-  "author": "Quiet Rain",
+  "author": "ncattJPC",
   "sourceType": "community",
-  "sourceUrl": null,
+  "sourceUrl": "https://github.com/ncattJPC/Roboto_to_HarmonyOS_Sans",
   "category": "system-typography-fonts",
   "softwareType": "flashable-module",
   "description": "Complete systemless port of Huawei HarmonyOS Sans variable font with 9 dynamic weight axes, global ColorOS/OxygenOS compatibility, and bilingual glyph support.",
@@ -13,15 +13,15 @@
     "KernelSU",
     "APatch"
   ],
-  "license": "OFL-1.1",
+  "license": "GPL-2.0-only",
   "icon": "assets/icons/harmonyos-sans-dynamic-font.png",
   "stars": 3394,
   "contentTier": 1,
   "latestRelease": {
     "tag": "v1.0",
-    "publishedAt": "2023-01-01T00:00:00Z",
-    "url": null,
-    "downloadUrl": "https://apk.magisk.vip/download.php?id=228",
+    "publishedAt": "2025-10-11T13:41:12Z",
+    "url": "https://github.com/Yass5002/magisk-hub-archive/releases/tag/v1.0.0",
+    "downloadUrl": "https://github.com/Yass5002/magisk-hub-archive/releases/download/v1.0.0/harmonyos-sans-dynamic-font-v1.0.zip",
     "assetName": "harmonyos-sans-dynamic-font-v1.0.zip"
   },
   "seo": {

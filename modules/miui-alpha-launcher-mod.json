@@ -2,9 +2,9 @@
   "id": "miui-alpha-launcher-mod",
   "name": "MIUI Alpha Launcher Mod",
   "repo": null,
-  "author": "Hanhan Hatsune",
+  "author": "mods-center",
   "sourceType": "community",
-  "sourceUrl": null,
+  "sourceUrl": "https://gitlab.com/mods-center/HyperOS-Launcher",
   "category": "customization-ui",
   "softwareType": "flashable-module",
   "description": "Enhanced Xiaomi Alpha Launcher systemless modification unlocking custom desktop grid dimensions, app icon hiding, folder animation physics, and full background blur.",
@@ -18,11 +18,11 @@
   "stars": 1034,
   "contentTier": 1,
   "latestRelease": {
-    "tag": "v4.39.0.5785",
-    "publishedAt": "2023-01-01T00:00:00Z",
-    "url": null,
-    "downloadUrl": "https://apk.magisk.vip/download.php?id=206",
-    "assetName": "miui-alpha-launcher-mod-v4.39.0.5785.zip"
+    "tag": "v7.5",
+    "publishedAt": "2026-11-25T08:03:21Z",
+    "url": "https://github.com/Yass5002/magisk-hub-archive/releases/tag/v1.0.0",
+    "downloadUrl": "https://github.com/Yass5002/magisk-hub-archive/releases/download/v1.0.0/miui-alpha-launcher-mod-hyperos-v7.5.zip",
+    "assetName": "miui-alpha-launcher-mod-hyperos-v7.5.zip"
   },
   "seo": {
     "title": "MIUI Alpha Launcher Mod for Magisk & KernelSU",

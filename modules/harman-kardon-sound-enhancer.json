@@ -2,9 +2,9 @@
   "id": "harman-kardon-sound-enhancer",
   "name": "Harman Kardon Sound Enhancement & Dolby Driver",
   "repo": null,
-  "author": "xiaoran777",
+  "author": "2940088516",
   "sourceType": "community",
-  "sourceUrl": null,
+  "sourceUrl": "https://github.com/2940088516/TQ-magisk",
   "category": "audio-dsp-acoustics",
   "softwareType": "flashable-module",
   "description": "Systemless extraction of authentic Xiaomi 10S Harman Kardon audio HAL drivers, custom tuned Dolby Atmos profiles, and MiSound DSP enhancements.",
@@ -18,11 +18,11 @@
   "stars": 5921,
   "contentTier": 1,
   "latestRelease": {
-    "tag": "bate1",
-    "publishedAt": "2025-04-04T08:18:04Z",
-    "url": null,
-    "downloadUrl": "https://apk.magisk.vip/download.php?id=139",
-    "assetName": "harman-kardon-sound-enhancer-bate1.zip"
+    "tag": "v3.0",
+    "publishedAt": "2022-10-19T01:38:30Z",
+    "url": "https://github.com/Yass5002/magisk-hub-archive/releases/tag/v1.0.0",
+    "downloadUrl": "https://github.com/Yass5002/magisk-hub-archive/releases/download/v1.0.0/harman-kardon-sound-enhancer-v3.0.zip",
+    "assetName": "harman-kardon-sound-enhancer-v3.0.zip"
   },
   "seo": {
     "title": "Harman Kardon Audio Drivers & Dolby Port for Magisk & KernelSU",

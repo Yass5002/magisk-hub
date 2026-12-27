@@ -2,9 +2,9 @@
   "id": "redmagic-8pro-device-spoofer",
   "name": "Nubia RedMagic 8 Pro Device Identity Spoofer",
   "repo": null,
-  "author": "Da Feng Qi Xi Yun Fei Yang",
+  "author": "L0NE-6",
   "sourceType": "community",
-  "sourceUrl": null,
+  "sourceUrl": "https://github.com/L0NE-6/Magisk-DeviceSpoofer",
   "category": "system-environment",
   "softwareType": "flashable-module",
   "description": "Systemless device identity spoofer masquerading device properties as Nubia RedMagic 8 Pro (NX729J) to unlock gaming high refresh rates up to 165Hz and extreme gaming profiles.",
@@ -13,16 +13,16 @@
     "KernelSU",
     "APatch"
   ],
-  "license": "Proprietary",
+  "license": "MIT",
   "icon": "assets/icons/redmagic-8pro-device-spoofer.png",
   "stars": 616,
   "contentTier": 1,
   "latestRelease": {
-    "tag": "v1",
-    "publishedAt": "2025-04-04T08:18:04Z",
-    "url": null,
-    "downloadUrl": "https://apk.magisk.vip/download.php?id=180",
-    "assetName": "redmagic-8pro-device-spoofer-v1.zip"
+    "tag": "v2026.10.09.2",
+    "publishedAt": "2026-10-09T00:00:00Z",
+    "url": "https://github.com/Yass5002/magisk-hub-archive/releases/tag/v1.0.0",
+    "downloadUrl": "https://github.com/Yass5002/magisk-hub-archive/releases/download/v1.0.0/redmagic-8pro-device-spoofer-v2026.10.09.2.zip",
+    "assetName": "redmagic-8pro-device-spoofer-v2026.10.09.2.zip"
   },
   "seo": {
     "title": "Nubia RedMagic 8 Pro Gaming Device Spoofer for Magisk",

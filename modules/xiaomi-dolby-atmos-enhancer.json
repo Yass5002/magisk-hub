@@ -2,9 +2,9 @@
   "id": "xiaomi-dolby-atmos-enhancer",
   "name": "Dolby Atmos Xiaomi Tuning & Pad 6 Max Surround",
   "repo": null,
-  "author": "xiaoran777",
+  "author": "2940088516",
   "sourceType": "community",
-  "sourceUrl": null,
+  "sourceUrl": "https://github.com/2940088516/TQ-magisk",
   "category": "audio-dsp-acoustics",
   "softwareType": "flashable-module",
   "description": "Dolby Atmos acoustic enhancement delivering punchy low frequencies, smooth high frequencies, user-tunable Bluetooth equalizer, and Xiaomi Pad 6 Max spatial surround sound.",
@@ -18,11 +18,11 @@
   "stars": 736,
   "contentTier": 1,
   "latestRelease": {
-    "tag": "bate7",
-    "publishedAt": "2025-04-04T08:18:04Z",
-    "url": null,
-    "downloadUrl": "https://apk.magisk.vip/download.php?id=171",
-    "assetName": "xiaomi-dolby-atmos-enhancer-bate7.zip"
+    "tag": "v7.3-beta.1",
+    "publishedAt": "2022-10-19T01:38:30Z",
+    "url": "https://github.com/Yass5002/magisk-hub-archive/releases/tag/v1.0.0",
+    "downloadUrl": "https://github.com/Yass5002/magisk-hub-archive/releases/download/v1.0.0/xiaomi-dolby-atmos-enhancer-v7.3-beta.1.zip",
+    "assetName": "xiaomi-dolby-atmos-enhancer-v7.3-beta.1.zip"
   },
   "seo": {
     "title": "Xiaomi Dolby Atmos Audio Enhancer & Pad 6 Max Surround Sound",

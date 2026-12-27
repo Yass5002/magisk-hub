@@ -29,6 +29,8 @@ faq:
   - question: "Android 12 到 Android 14 系统上都能开启文件夹背景模糊吗？"
     answer: "高端 SoC（如骁龙 870、888、8 Gen 1 及以上平台）均完整支持文件夹模糊效果；在部分中低端机型上，小米硬件渲染策略可能会出于节省 GPU 带宽的考虑禁用实时高斯着色器。"
 ---
+> **镜像校验说明：** 原 `apk.magisk.vip` 下载链接在 2026 年 11 月数据库重建后已失效。本词条当前提供经 SHA-256 校验的 **Modded HyperOS Launcher v7.5**（`mods-center/HyperOS-Launcher`，`module.prop` id `miui_launcher_mod`）存档包，托管于 [`Yass5002/magisk-hub-archive`](https://github.com/Yass5002/magisk-hub-archive/releases/tag/v1.0.0)。
+
 
 ## 概述
 

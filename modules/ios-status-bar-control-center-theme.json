@@ -2,9 +2,9 @@
   "id": "ios-status-bar-control-center-theme",
   "name": "iOS Status Bar & Control Center Theme",
   "repo": null,
-  "author": "Jiuhen",
+  "author": "antoniomalheirs",
   "sourceType": "community",
-  "sourceUrl": null,
+  "sourceUrl": "https://github.com/antoniomalheirs/Blur_And_StatusBar_IOS",
   "category": "customization-ui",
   "softwareType": "flashable-module",
   "description": "High-fidelity iOS-style status bar theme featuring single-row cellular signal indicators, battery glyphs, and control center styling for ColorOS and AOSP.",
@@ -13,16 +13,16 @@
     "KernelSU",
     "APatch"
   ],
-  "license": "Proprietary",
+  "license": "MIT",
   "icon": "assets/icons/ios-status-bar-control-center-theme.png",
   "stars": 6610,
   "contentTier": 1,
   "latestRelease": {
-    "tag": "v15.0.1",
-    "publishedAt": "2023-01-01T00:00:00Z",
-    "url": null,
-    "downloadUrl": "https://apk.magisk.vip/download.php?id=832",
-    "assetName": "ios-status-bar-control-center-theme-v15.0.1.zip"
+    "tag": "v1.0.5",
+    "publishedAt": "2024-10-31T07:34:34Z",
+    "url": "https://github.com/Yass5002/magisk-hub-archive/releases/tag/v1.0.0",
+    "downloadUrl": "https://github.com/Yass5002/magisk-hub-archive/releases/download/v1.0.0/ios-status-bar-control-center-theme-v1.0.5.zip",
+    "assetName": "ios-status-bar-control-center-theme-v1.0.5.zip"
   },
   "seo": {
     "title": "iOS Status Bar & Control Center Theme for Magisk & KernelSU",

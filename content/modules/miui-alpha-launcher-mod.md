@@ -29,6 +29,8 @@ faq:
   - question: "Does folder background blur work on Android 12 through Android 14?"
     answer: "Folder blur is fully supported on high-end SoCs (Snapdragon 870, 888, 8 Gen 1+). On budget devices, Xiaomi hardware rendering policies may disable real-time Gaussian shaders to conserve GPU bandwidth."
 ---
+> **Verified Mirror Notice:** The original `apk.magisk.vip` download link broke after a November 2026 database reset. This entry now serves a SHA-256-verified archive copy of **Modded HyperOS Launcher v7.5** (`mods-center/HyperOS-Launcher`, `module.prop` id `miui_launcher_mod`) hosted at [`Yass5002/magisk-hub-archive`](https://github.com/Yass5002/magisk-hub-archive/releases/tag/v1.0.0).
+
 
 ## Overview
 

@@ -32,6 +32,8 @@ faq:
   - question: "Can I use equalization and spatial effects from both engines simultaneously?"
     answer: "Yes. In the merged audio pipeline, audio streams pass through Dolby Atmos first (for spatial expansion, dialogue enhancement, and loudness equalization) and then through ViPER4Android FX (for convolver impulse responses, dynamic bass, and clarity tuning)."
 ---
+> **Verified Mirror Notice:** The original `apk.magisk.vip` download link broke after a November 2026 database reset. This entry now serves a SHA-256-verified archive copy of **ViPER4Android & JamesDSP Hybrid v2.7.2.1-arm64** (`cyanoge1-netizen/ViPER4Android-JamesDSP-Hybrid`, `module.prop` id `ViPER4AndroidFX`) hosted at [`Yass5002/magisk-hub-archive`](https://github.com/Yass5002/magisk-hub-archive/releases/tag/v1.0.0).
+
 
 ## Overview
 

@@ -2,9 +2,9 @@
   "id": "leica-camera-port",
   "name": "Leica Camera MIUI Port & Color Profiles",
   "repo": null,
-  "author": "Wan Feng Qiu Ci",
+  "author": "mexusbg",
   "sourceType": "community",
-  "sourceUrl": null,
+  "sourceUrl": "https://github.com/mexusbg/Nezha-Leica-Camera-Enabler",
   "category": "customization-ui",
   "softwareType": "flashable-module",
   "description": "Systemless privileged MIUI Camera replacement injecting authentic Leica Authentic and Leica Vibrant color profiles, Leica watermark processing, and custom ISP tuning.",
@@ -18,11 +18,11 @@
   "stars": 7691,
   "contentTier": 1,
   "latestRelease": {
-    "tag": "v4.3.04750.0",
-    "publishedAt": "2023-01-01T00:00:00Z",
-    "url": null,
-    "downloadUrl": "https://apk.magisk.vip/download.php?id=167",
-    "assetName": "leica-camera-port-v4.3.04750.0.zip"
+    "tag": "v1.2",
+    "publishedAt": "2026-08-12T10:34:45Z",
+    "url": "https://github.com/Yass5002/magisk-hub-archive/releases/tag/v1.0.0",
+    "downloadUrl": "https://github.com/Yass5002/magisk-hub-archive/releases/download/v1.0.0/leica-camera-port-nezha-v1.2.zip",
+    "assetName": "leica-camera-port-nezha-v1.2.zip"
   },
   "seo": {
     "title": "Leica Camera MIUI Port & Color Profiles for Magisk & KernelSU",

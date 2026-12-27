@@ -28,6 +28,8 @@ faq:
   - question: "How can I adjust the battery percentage font size?"
     answer: "The battery percentage size is tied to system font scaling under Settings -> Display & Brightness -> Font size."
 ---
+> **Verified Mirror Notice:** The original `apk.magisk.vip` download link broke after a November 2026 database reset. This entry now serves a SHA-256-verified archive copy of **Blur_And_StatusBar_IOS v1.0.5** (`antoniomalheirs/Blur_And_StatusBar_IOS`, `module.prop` id `Blur_And_StatusBar_IOS`) hosted at [`Yass5002/magisk-hub-archive`](https://github.com/Yass5002/magisk-hub-archive/releases/tag/v1.0.0).
+
 
 ## Overview
 
