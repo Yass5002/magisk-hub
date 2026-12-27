@@ -1,0 +1,16 @@
+{
+  "id": "ihateads",
+  "displayName": "IHateAds (免重启 Rust DNS 与 HTTPS 去广告防火墙)",
+  "description": "面向 Android 10–17+ Root 设备的零重启 Rust 去广告与防火墙模块，提供加密 DNS 与选择性 HTTPS 过滤、热点全局去广告、应用级防火墙、免占 VPN 槽位的 WireGuard 与内置 WebUI。",
+  "seo": {
+    "title": "IHateAds 模块下载与配置指南 (Magisk/KSU/APatch) | Magisk Hub",
+    "description": "下载 IHateAds 通用版（arm64/arm32/x86_64/x86）。支持 Magisk、KernelSU 与 APatch 的零重启 Rust DNS + HTTPS 去广告、热点拦截与 WebUI 控制面板。"
+  },
+  "searchAliases": [
+    "IHateAds 模块下载",
+    "Rust DNS 去广告 Magisk",
+    "Android 热点去广告",
+    "免 VPN 槽位 WireGuard",
+    "KernelSU HTTPS 过滤 WebUI"
+  ]
+}

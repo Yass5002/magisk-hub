@@ -1,0 +1,26 @@
+{
+  "id": "hyperos-torch-hold",
+  "name": "HyperOS Torch Hold",
+  "repo": "mchipta/HyperOS-Torch-Hold",
+  "category": "customization-ui",
+  "softwareType": "flashable-module",
+  "description": "Hold the physical power button on Xiaomi HyperOS to toggle the stock flashlight via miui.intent.action.TOGGLE_TORCH, with configurable hold threshold and Magisk Action toggle.",
+  "compatibility": [
+    "Magisk"
+  ],
+  "license": "Proprietary",
+  "icon": "assets/icons/hyperos-torch-hold.png",
+  "stars": 0,
+  "latestRelease": {
+    "tag": "v1.2",
+    "publishedAt": "2026-12-13T06:20:11Z",
+    "url": "https://github.com/mchipta/HyperOS-Torch-Hold/releases/tag/v1.2",
+    "downloadUrl": "https://github.com/mchipta/HyperOS-Torch-Hold/releases/download/v1.2/HyperOS-Torch-Hold-1.2.zip",
+    "assetName": "HyperOS-Torch-Hold-1.2.zip"
+  },
+  "seo": {
+    "title": "HyperOS Torch Hold – Power Button Flashlight Toggle | Magisk Hub",
+    "description": "Download HyperOS Torch Hold for Magisk. Long-press the physical power button (default 600 ms) to toggle Xiaomi's stock flashlight on HyperOS without LSPosed."
+  },
+  "contentTier": 1
+}

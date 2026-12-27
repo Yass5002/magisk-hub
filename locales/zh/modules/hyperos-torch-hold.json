@@ -1,0 +1,15 @@
+{
+  "id": "hyperos-torch-hold",
+  "displayName": "HyperOS Torch Hold (澎湃 OS 长按电源键开关手电筒)",
+  "description": "无需 LSPosed 的轻量 Magisk 模块，在小米 HyperOS 上长按实体电源键（默认 600ms）即可通过系统广播开关原生手电筒，支持热更新配置与 Action 快捷切换。",
+  "seo": {
+    "title": "HyperOS Torch Hold 模块下载与配置 (Magisk) | Magisk Hub",
+    "description": "下载 HyperOS Torch Hold（v1.2），在小米 HyperOS 上长按实体电源键直接开关系统手电筒，默认阈值 600ms，支持自定义时长与一键卸载回滚。"
+  },
+  "searchAliases": [
+    "HyperOS 长按电源键手电筒",
+    "小米 澎湃OS 电源键 手电筒 模块",
+    "HyperOS Torch Hold 下载",
+    "Magisk 长按电源键开关闪光灯"
+  ]
+}
