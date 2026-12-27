@@ -10,13 +10,13 @@
   ],
   "license": "GPL-3.0",
   "icon": null,
-  "stars": 129,
+  "stars": 130,
   "latestRelease": {
-    "tag": "v17.3",
-    "publishedAt": "2026-11-24T21:52:55Z",
-    "url": "https://github.com/JUANIMAN/PerfMTK/releases/tag/v17.3",
-    "downloadUrl": "https://github.com/JUANIMAN/PerfMTK/releases/download/v17.3/PerfMTKv17.3.zip",
-    "assetName": "PerfMTKv17.3.zip"
+    "tag": "v18.0",
+    "publishedAt": "2026-12-27T08:07:49Z",
+    "url": "https://github.com/JUANIMAN/PerfMTK/releases/tag/v18.0",
+    "downloadUrl": "https://github.com/JUANIMAN/PerfMTK/releases/download/v18.0/PerfMTK-v18.0.zip",
+    "assetName": "PerfMTK-v18.0.zip"
   },
   "seo": {
     "title": "PerfMTK – Download (Magisk) | Magisk Hub",
