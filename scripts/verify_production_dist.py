@@ -164,7 +164,8 @@ def verify_dist():
         ("modules/playintegrityfix", "zh/modules/playintegrityfix"),
         ("modules/shamiko", "zh/modules/shamiko"),
         ("modules/trickystore", "zh/modules/trickystore"),
-        ("modules/acc", "zh/modules/acc"),
+        ("modules/ihateads", "zh/modules/ihateads"),
+        ("modules/hyperos-torch-hold", "zh/modules/hyperos-torch-hold"),
     ]
     for en_rel, zh_rel in samples:
         en_file = os.path.join(dist_dir, en_rel, "index.html") if en_rel else os.path.join(dist_dir, "index.html")

@@ -264,7 +264,7 @@ def generate():
         '- [PlayIntegrityFix (PIF)](https://magisk.yssn.tech/zh/modules/playintegrityfix/): 通过 Zygisk 注入与设备指纹伪装修复 Play Integrity 认证。',
         '- [Shamiko](https://magisk.yssn.tech/zh/modules/shamiko/): LSPosed 团队开发的高隐蔽性 Zygisk Root 隐藏模块。',
         '- [TrickyStore](https://magisk.yssn.tech/zh/modules/trickystore/): 基于 Keystore HAL 拦截与 Keybox 注入通过强完整性认证。',
-        '- [ACC 高级充电控制](https://magisk.yssn.tech/zh/modules/acc/): 充电上限保护、限流控温与旁路供电（Idle Mode）守护进程。',
+        '- [BH 定量断充](https://magisk.yssn.tech/zh/modules/quantitative-charge-cutoff/): 充电上限保护、限流控温与自动停充守护进程。',
         ''
     ])
 

@@ -80,13 +80,13 @@ test('Chinese home search filters by Chinese aliases and English module names', 
   assert.ok(searchInput, 'searchInput exists');
   assert.match(countEl.textContent.trim(), /^共 \d+ 个模块$/);
 
-  // Search Chinese alias "旁路供电" -> should narrow results and include acc
+  // Search Chinese alias "旁路供电" -> should narrow results and include fde-ai
   searchInput.value = '旁路供电';
   searchInput.dispatchEvent(new dom.window.Event('input', { bubbles: true }));
   const visibleCards = Array.from(doc.querySelectorAll('.module-card-wrapper'))
     .filter(el => el.style.display !== 'none')
     .map(el => el.getAttribute('data-id'));
-  assert.ok(visibleCards.includes('acc'), `Expected 'acc' in results for '旁路供电', got ${visibleCards}`);
+  assert.ok(visibleCards.includes('fde-ai'), `Expected 'fde-ai' in results for '旁路供电', got ${visibleCards}`);
   assert.ok(visibleCards.length < 30, `Expected filtered results (< 30), got ${visibleCards.length}`);
 
   // Search English name "Shamiko" on /zh/ -> should match shamiko
@@ -150,7 +150,7 @@ test('Home search handles punctuation differences, asset names, URLs, prompts, a
   assert.ok(queryVisible('bindhosts.zip').includes('bindhosts'), 'assetName search');
   assert.ok(queryVisible('https://magisk.yssn.tech/modules/ohmykeymint/').includes('ohmykeymint'), 'pasted URL search');
   assert.ok(queryVisible('Please install playintegrityfix on KernelSU').includes('playintegrityfix'), 'pasted prompt extraction');
-  assert.ok(queryVisible('旁路供电').includes('acc'), 'cross-locale Chinese query on EN home');
+  assert.ok(queryVisible('旁路供电').includes('fde-ai'), 'cross-locale Chinese query on EN home');
 
   const zero = queryVisible('zzzznonexistentmodule999');
   assert.equal(zero.length, 0, 'genuine miss returns zero results');

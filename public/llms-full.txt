@@ -1,6 +1,6 @@
 # Magisk Hub - Full Module Catalog (llms-full.txt)
 
-> Complete directory of 260 community-maintained root modules and extensions for Magisk, KernelSU, APatch, and LSPosed.
+> Complete directory of 226 community-maintained root modules and extensions for Magisk, KernelSU, APatch, and LSPosed.
 
 Website: https://magisk.yssn.tech/
 Chinese Version: https://magisk.yssn.tech/zh/
@@ -69,8 +69,8 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Source Channel: community
 - Supported Platforms: Magisk, KernelSU, APatch
 - Community Metric: 19,260
-- Latest Release: v221204
-- Download Asset: https://apk.magisk.vip/download.php?id=795
+- Latest Release: v3.5.11
+- Download Asset: https://github.com/Yass5002/magisk-hub-archive/releases/download/v1.0.0/auto-rescue-rescuex-v3.5.11.zip
 
 ### Vector (`vector`)
 - Description: The official modern successor to the LSPosed framework maintained by JingMatrix, bringing advanced ART hooking to Android 14 and 15.
@@ -84,18 +84,6 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Latest Release: v2.2
 - Download Asset: https://github.com/JingMatrix/Vector/releases/download/v2.2/Vector-v2.2-3080-Release.zip
 - Upstream Source: https://github.com/JingMatrix/Vector
-
-### Touch Optimization Turbo (`touch-optimization-turbo`)
-- Description: Reduces Android SurfaceFlinger frame pipeline latency and optimizes touch responsiveness using Qualcomm QTI input tuners.
-- Module URL: https://magisk.yssn.tech/modules/touch-optimization-turbo/
-- Chinese Module URL: https://magisk.yssn.tech/zh/modules/touch-optimization-turbo/
-- Category: https://magisk.yssn.tech/categories/performance-kernel/
-- Software Type: flashable-module
-- Source Channel: community
-- Supported Platforms: Magisk, KernelSU, APatch
-- Community Metric: 12,110
-- Latest Release: v3.0
-- Download Asset: https://apk.magisk.vip/download.php?id=822
 
 ### Zygisk Next (`zygisknext`)
 - Description: Standalone implementation of Zygisk providing modern Zygisk API support for KernelSU and APatch and replacing Magisk's built-in Zygisk.
@@ -197,8 +185,8 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Source Channel: community
 - Supported Platforms: Magisk, KernelSU, APatch
 - Community Metric: 7,906
-- Latest Release: v2.0
-- Download Asset: https://apk.magisk.vip/download.php?id=736
+- Latest Release: Compact
+- Download Asset: https://github.com/Yass5002/magisk-hub-archive/releases/download/v1.0.0/ios-san-francisco-fonts-compact.zip
 
 ### Leica Camera MIUI Port & Color Profiles (`leica-camera-port`)
 - Description: Systemless privileged MIUI Camera replacement injecting authentic Leica Authentic and Leica Vibrant color profiles, Leica watermark processing, and custom ISP tuning.
@@ -209,20 +197,8 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Source Channel: community
 - Supported Platforms: Magisk, KernelSU, APatch
 - Community Metric: 7,691
-- Latest Release: v4.3.04750.0
-- Download Asset: https://apk.magisk.vip/download.php?id=167
-
-### Battery Fuel Gauge Fix (`battery-fuel-gauge-fix`)
-- Description: Synchronizes Android system UI battery percentage with Qualcomm kernel BMS coulomb counter registers to prevent battery level drift.
-- Module URL: https://magisk.yssn.tech/modules/battery-fuel-gauge-fix/
-- Chinese Module URL: https://magisk.yssn.tech/zh/modules/battery-fuel-gauge-fix/
-- Category: https://magisk.yssn.tech/categories/battery-power-charging/
-- Software Type: flashable-module
-- Source Channel: community
-- Supported Platforms: Magisk, KernelSU, APatch
-- Community Metric: 7,326
-- Latest Release: v1.3.0
-- Download Asset: https://apk.magisk.vip/download.php?id=820
+- Latest Release: v1.2
+- Download Asset: https://github.com/Yass5002/magisk-hub-archive/releases/download/v1.0.0/leica-camera-port-nezha-v1.2.zip
 
 ### Reqable (`reqable`)
 - Description: All-in-one Android HTTP/HTTPS MITM traffic capture and API debugging client supporting rootless local VPN mode as well as Root/Magisk system CA installation.
@@ -237,18 +213,6 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Download Asset: https://github.com/reqable/reqable-app/releases/download/3.3.20/reqable-app-android-arm64.apk
 - Upstream Source: https://github.com/reqable/reqable-app
 
-### Multi-OEM Dynamic Boot Animation (`multi-oem-bootanimation`)
-- Description: Systemless boot animation engine for MIUI, ColorOS, and Realme UI with random animation cycling and 60-second crash-rescue watchdog.
-- Module URL: https://magisk.yssn.tech/modules/multi-oem-bootanimation/
-- Chinese Module URL: https://magisk.yssn.tech/zh/modules/multi-oem-bootanimation/
-- Category: https://magisk.yssn.tech/categories/boot-animations-ui/
-- Software Type: flashable-module
-- Source Channel: community
-- Supported Platforms: Magisk, KernelSU, APatch
-- Community Metric: 6,761
-- Latest Release: v2.0
-- Download Asset: https://apk.magisk.vip/download.php?id=651
-
 ### iOS Status Bar & Control Center Theme (`ios-status-bar-control-center-theme`)
 - Description: High-fidelity iOS-style status bar theme featuring single-row cellular signal indicators, battery glyphs, and control center styling for ColorOS and AOSP.
 - Module URL: https://magisk.yssn.tech/modules/ios-status-bar-control-center-theme/
@@ -258,8 +222,8 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Source Channel: community
 - Supported Platforms: Magisk, KernelSU, APatch
 - Community Metric: 6,610
-- Latest Release: v15.0.1
-- Download Asset: https://apk.magisk.vip/download.php?id=832
+- Latest Release: v1.0.5
+- Download Asset: https://github.com/Yass5002/magisk-hub-archive/releases/download/v1.0.0/ios-status-bar-control-center-theme-v1.0.5.zip
 
 ### TrickyStore (`trickystore`)
 - Description: Advanced Keystore HAL interception module enabling devices with unlocked bootloaders to satisfy MEETS_STRONG_INTEGRITY via custom keybox injection.
@@ -287,18 +251,6 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Download Asset: https://github.com/LSPosed/LSPosed.github.io/releases/download/shamiko-414/Shamiko-v1.2.5-414-release.zip
 - Upstream Source: https://github.com/LSPosed/LSPosed.github.io
 
-### MIUI Stacked Recent Tasks Launcher (`miui-stacked-recent-tasks`)
-- Description: Systemless packaging of Xposeded's stacked desktop engine, unlocking iOS-style horizontal card stacking and smooth task switching in Xiaomi MIUI Launcher.
-- Module URL: https://magisk.yssn.tech/modules/miui-stacked-recent-tasks/
-- Chinese Module URL: https://magisk.yssn.tech/zh/modules/miui-stacked-recent-tasks/
-- Category: https://magisk.yssn.tech/categories/customization-ui/
-- Software Type: flashable-module
-- Source Channel: community
-- Supported Platforms: Magisk, KernelSU, APatch
-- Community Metric: 5,932
-- Latest Release: v1.9.1
-- Download Asset: https://apk.magisk.vip/download.php?id=96
-
 ### Harman Kardon Sound Enhancement & Dolby Driver (`harman-kardon-sound-enhancer`)
 - Description: Systemless extraction of authentic Xiaomi 10S Harman Kardon audio HAL drivers, custom tuned Dolby Atmos profiles, and MiSound DSP enhancements.
 - Module URL: https://magisk.yssn.tech/modules/harman-kardon-sound-enhancer/
@@ -308,8 +260,8 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Source Channel: community
 - Supported Platforms: Magisk, KernelSU, APatch
 - Community Metric: 5,921
-- Latest Release: bate1
-- Download Asset: https://apk.magisk.vip/download.php?id=139
+- Latest Release: v3.0
+- Download Asset: https://github.com/Yass5002/magisk-hub-archive/releases/download/v1.0.0/harman-kardon-sound-enhancer-v3.0.zip
 
 ### Dhizuku (`dhizuku`)
 - Description: A tool that can share DeviceOwner permissions to other application.
@@ -349,18 +301,6 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Latest Release: v19
 - Download Asset: https://github.com/osm0sis/PlayIntegrityFork/releases/download/v19/PlayIntegrityFork-v19.zip
 - Upstream Source: https://github.com/osm0sis/PlayIntegrityFork
-
-### Google Mobile Services Core Suite (`google-mobile-services-core`)
-- Description: Systemless Google Mobile Services (GMS) framework and Google Play Store suite that eliminates regional restrictions on Chinese firmware.
-- Module URL: https://magisk.yssn.tech/modules/google-mobile-services-core/
-- Chinese Module URL: https://magisk.yssn.tech/zh/modules/google-mobile-services-core/
-- Category: https://magisk.yssn.tech/categories/system-environment/
-- Software Type: flashable-module
-- Source Channel: community
-- Supported Platforms: Magisk, KernelSU, APatch
-- Community Metric: 4,665
-- Latest Release: v11.0
-- Download Asset: https://apk.magisk.vip/download.php?id=221
 
 ### FingerprintPay (`fingerprintpay`)
 - Description: Bridges standard Android BiometricPrompt APIs to proprietary payment services (Alipay, WeChat Pay, QQ) on rooted and custom AOSP ROMs.
@@ -427,18 +367,6 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Download Asset: https://github.com/LSPosed/CorePatch/releases/download/N-1.1/app-release.apk
 - Upstream Source: https://github.com/LSPosed/CorePatch
 
-### AdBlock & MIUI Download Speed Limit Remover (`adblock-miui-speed-limit-remover`)
-- Description: Deep systemless adblocking engine and MIUI network throttling remover utilizing iptables, chattr, and hosts redirection to eliminate bloatware ads and bypass download restrictions.
-- Module URL: https://magisk.yssn.tech/modules/adblock-miui-speed-limit-remover/
-- Chinese Module URL: https://magisk.yssn.tech/zh/modules/adblock-miui-speed-limit-remover/
-- Category: https://magisk.yssn.tech/categories/networking-proxies/
-- Software Type: flashable-module
-- Source Channel: community
-- Supported Platforms: Magisk, KernelSU, APatch
-- Community Metric: 3,706
-- Latest Release: v1.7.0
-- Download Asset: https://apk.magisk.vip/download.php?id=359
-
 ### Tricky Addon - Update Target List (`tricky-addon-update-target-list`)
 - Description: A KSU WebUI to configure Tricky Store target.txt
 - Module URL: https://magisk.yssn.tech/modules/tricky-addon-update-target-list/
@@ -475,19 +403,7 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Supported Platforms: Magisk, KernelSU, APatch
 - Community Metric: 3,394
 - Latest Release: v1.0
-- Download Asset: https://apk.magisk.vip/download.php?id=228
-
-### HarmonyOS Boot Animation & Chime (`harmonyos-boot-animation`)
-- Description: Replaces the default Android second-stage boot animation and startup sound with Huawei HarmonyOS concentric luminous ring animation and boot chime.
-- Module URL: https://magisk.yssn.tech/modules/harmonyos-boot-animation/
-- Chinese Module URL: https://magisk.yssn.tech/zh/modules/harmonyos-boot-animation/
-- Category: https://magisk.yssn.tech/categories/boot-animations-ui/
-- Software Type: flashable-module
-- Source Channel: community
-- Supported Platforms: Magisk, KernelSU, APatch
-- Community Metric: 3,266
-- Latest Release: v1.0
-- Download Asset: https://apk.magisk.vip/download.php?id=453
+- Download Asset: https://github.com/Yass5002/magisk-hub-archive/releases/download/v1.0.0/harmonyos-sans-dynamic-font-v1.0.zip
 
 ### BCR (`bcr`)
 - Description: A Basic Call Recorder for rooted Android devices
@@ -606,18 +522,6 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Download Asset: https://github.com/taamarin/box_for_magisk/releases/download/v1.10.2/box_for_root-v1.10.2.zip
 - Upstream Source: https://github.com/taamarin/box_for_magisk
 
-### Auto Skip Splash Screen Ads (`auto-skip-splash-screens`)
-- Description: Systemless privileged background utility that detects application launch splash screens and automatically clicks skip countdown timers.
-- Module URL: https://magisk.yssn.tech/modules/auto-skip-splash-screens/
-- Chinese Module URL: https://magisk.yssn.tech/zh/modules/auto-skip-splash-screens/
-- Category: https://magisk.yssn.tech/categories/system-utilities/
-- Software Type: flashable-module
-- Source Channel: community
-- Supported Platforms: Magisk, KernelSU, APatch
-- Community Metric: 2,367
-- Latest Release: v2.0
-- Download Asset: https://apk.magisk.vip/download.php?id=426
-
 ### Key Attestation (`key-attestation`)
 - Description: Diagnostic security application by vvb2060 for generating, parsing, and verifying Android Hardware Keystore, StrongBox, and KeyMint certificate chains without network dependencies.
 - Module URL: https://magisk.yssn.tech/modules/key-attestation/
@@ -631,18 +535,6 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Download Asset: https://github.com/vvb2060/KeyAttestation/releases/download/v1.8.4/KeyAttestation-v1.8.4.apk
 - Upstream Source: https://github.com/vvb2060/KeyAttestation
 
-### Xiaomi 12 Pro Speaker & ADSP Audio Booster (`xiaomi-12pro-speaker-enhancer`)
-- Description: Comprehensive speaker, ADSP mixer paths, and Dolby Atmos audio enhancement package tailored for Xiaomi 12 Pro (Snapdragon 8 Gen 1) and compatible Waipio platforms.
-- Module URL: https://magisk.yssn.tech/modules/xiaomi-12pro-speaker-enhancer/
-- Chinese Module URL: https://magisk.yssn.tech/zh/modules/xiaomi-12pro-speaker-enhancer/
-- Category: https://magisk.yssn.tech/categories/audio-dsp-acoustics/
-- Software Type: flashable-module
-- Source Channel: community
-- Supported Platforms: Magisk, KernelSU, APatch
-- Community Metric: 2,260
-- Latest Release: v6.0.5-X12Pro
-- Download Asset: https://apk.magisk.vip/download.php?id=153
-
 ### zygisk-detach (`zygisk-detach`)
 - Description: Zygisk module to detach installed apps from Play Store, hooking binder
 - Module URL: https://magisk.yssn.tech/modules/zygisk-detach/
@@ -655,18 +547,6 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Latest Release: v1.24.0
 - Download Asset: https://github.com/j-hc/zygisk-detach/releases/download/v1.24.0/zygisk-detach-v1.24.0.zip
 - Upstream Source: https://github.com/j-hc/zygisk-detach
-
-### Ultraman Tiga Charging Animation & SFX (`ultraman-tiga-charging-animation`)
-- Description: Lockscreen charging animation overlay featuring Ultraman Tiga Spark Lens transformation effects and authentic sound effects upon USB connection.
-- Module URL: https://magisk.yssn.tech/modules/ultraman-tiga-charging-animation/
-- Chinese Module URL: https://magisk.yssn.tech/zh/modules/ultraman-tiga-charging-animation/
-- Category: https://magisk.yssn.tech/categories/customization-ui/
-- Software Type: flashable-module
-- Source Channel: community
-- Supported Platforms: Magisk, KernelSU, APatch
-- Community Metric: 2,217
-- Latest Release: v3.0
-- Download Asset: https://apk.magisk.vip/download.php?id=442
 
 ### TEESimulator-RS (`teesimulator-rs`)
 - Description: Software simulation for Android hardware-backed key pairs with key attestation | https://t.me/superpowers9
@@ -720,30 +600,6 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Download Asset: https://github.com/Yurii0307/yurikey/releases/download/v3.0.6/Yurikey-v3.0.6.signed.zip
 - Upstream Source: https://github.com/Yurii0307/yurikey
 
-### MIUI Gallery AI Feature Unlocker (`miui-gallery-feature-unlocker`)
-- Description: Unlocks advanced flagship AI camera and editing features in MIUI Gallery, including AI cutout, object removal, ID photos, dynamic sky filters, and document de-moiré enhancement.
-- Module URL: https://magisk.yssn.tech/modules/miui-gallery-feature-unlocker/
-- Chinese Module URL: https://magisk.yssn.tech/zh/modules/miui-gallery-feature-unlocker/
-- Category: https://magisk.yssn.tech/categories/system-utilities/
-- Software Type: flashable-module
-- Source Channel: community
-- Supported Platforms: Magisk, KernelSU, APatch
-- Community Metric: 1,967
-- Latest Release: v2.2.21.5
-- Download Asset: https://apk.magisk.vip/download.php?id=197
-
-### 210W Screen-On Extreme Fast Charging Mod (`super-charge-210w-booster`)
-- Description: Unlocks maximum charging current and wattage (up to 210W) during active screen-on time on Xiaomi and Redmi devices by overriding thermal policies with 80°C hardware protection.
-- Module URL: https://magisk.yssn.tech/modules/super-charge-210w-booster/
-- Chinese Module URL: https://magisk.yssn.tech/zh/modules/super-charge-210w-booster/
-- Category: https://magisk.yssn.tech/categories/battery-power-charging/
-- Software Type: flashable-module
-- Source Channel: community
-- Supported Platforms: Magisk, KernelSU, APatch
-- Community Metric: 1,903
-- Latest Release: v3.0
-- Download Asset: https://apk.magisk.vip/download.php?id=21
-
 ### ViPER4Android & Dolby Atmos Coexistence (`viper4android-dolby-coexistence`)
 - Description: Merges ViPER4Android FX and Dolby Atmos audio DSP engines into a unified audio HAL pipeline with dynamic SELinux policy injection.
 - Module URL: https://magisk.yssn.tech/modules/viper4android-dolby-coexistence/
@@ -753,8 +609,8 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Source Channel: community
 - Supported Platforms: Magisk, KernelSU, APatch
 - Community Metric: 1,781
-- Latest Release: v2.0
-- Download Asset: https://apk.magisk.vip/download.php?id=475
+- Latest Release: v2.7.2.1-arm64
+- Download Asset: https://github.com/Yass5002/magisk-hub-archive/releases/download/v1.0.0/viper4android-dolby-coexistence-v2.7.2.1-arm64.zip
 
 ### AdGuardHomeForRoot (`adguardhomeforroot`)
 - Description: A module to easily execute AdGuardHome on Android
@@ -821,18 +677,6 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Download Asset: https://github.com/NetProxy-Project/NetProxy/releases/download/v9.2.3/NetProxy_v9.2.3_1327_android_arm64.zip
 - Upstream Source: https://github.com/NetProxy-Project/NetProxy
 
-### Battery Health Diagnostics & Cycle Monitor (`battery-health-query`)
-- Description: Real-time battery health calculation daemon polling Linux power supply sysfs nodes to track charge cycles, true capacity retention, and health percentages.
-- Module URL: https://magisk.yssn.tech/modules/battery-health-query/
-- Chinese Module URL: https://magisk.yssn.tech/zh/modules/battery-health-query/
-- Category: https://magisk.yssn.tech/categories/battery-power-charging/
-- Software Type: flashable-module
-- Source Channel: community
-- Supported Platforms: Magisk, KernelSU, APatch
-- Community Metric: 1,573
-- Latest Release: v0.5
-- Download Asset: https://apk.magisk.vip/download.php?id=4
-
 ### KnoxPatch (`knoxpatch`)
 - Description: LSPosed module to get Samsung apps/features working again in your rooted Galaxy device.
 - Module URL: https://magisk.yssn.tech/modules/knoxpatch/
@@ -846,18 +690,6 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Download Asset: https://github.com/salvogiangri/KnoxPatch/releases/download/v0.8.3/KnoxPatch-Enhancer-v0.4.zip
 - Upstream Source: https://github.com/salvogiangri/KnoxPatch
 
-### Sunshine Global High Refresh Rate Enabler (`sunshine-global-high-refresh-rate`)
-- Description: Forces universal 120Hz/144Hz high refresh rate display operation across all applications, video players, and system dialogs without downclocking.
-- Module URL: https://magisk.yssn.tech/modules/sunshine-global-high-refresh-rate/
-- Chinese Module URL: https://magisk.yssn.tech/zh/modules/sunshine-global-high-refresh-rate/
-- Category: https://magisk.yssn.tech/categories/performance-kernel/
-- Software Type: flashable-module
-- Source Channel: community
-- Supported Platforms: Magisk, KernelSU, APatch
-- Community Metric: 1,508
-- Latest Release: v1.0.0
-- Download Asset: https://apk.magisk.vip/download.php?id=74
-
 ### Magisk-Frida (`magisk-frida`)
 - Description: Packs and runs the official frida-server daemon systemlessly on boot across ARM, ARM64, x86, and x86_64 devices with Action toggle support.
 - Module URL: https://magisk.yssn.tech/modules/magisk-frida/
@@ -870,18 +702,6 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Latest Release: 17.32.3-1
 - Download Asset: https://github.com/ViRb3/magisk-frida/releases/download/17.32.3-1/MagiskFrida-17.32.3-1.zip
 - Upstream Source: https://github.com/ViRb3/magisk-frida
-
-### MIUI Camera Feature Completion & Expansion (`miui-camera-feature-expansion`)
-- Description: Systemless privileged MIUI Camera upgrade unlocking 480FPS slow motion, Super Moon, Clone, Movie Frame, Multi-Camera concurrent recording, and Pro photography profiles.
-- Module URL: https://magisk.yssn.tech/modules/miui-camera-feature-expansion/
-- Chinese Module URL: https://magisk.yssn.tech/zh/modules/miui-camera-feature-expansion/
-- Category: https://magisk.yssn.tech/categories/customization-ui/
-- Software Type: flashable-module
-- Source Channel: community
-- Supported Platforms: Magisk, KernelSU, APatch
-- Community Metric: 1,494
-- Latest Release: v4.3.001951.0
-- Download Asset: https://apk.magisk.vip/download.php?id=290
 
 ### DisableFlagSecure (Enable Screenshot) (`disable-flag-secure`)
 - Description: Official LSPosed module that enables screenshots and screen recording in FLAG_SECURE-protected apps while disabling Android 14+ screenshot and Android 15+ recording detection.
@@ -922,18 +742,6 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Download Asset: https://github.com/MhmRdd/NoHello/releases/download/0.0.7/Nohello-v0.0.7-53-4d53ecf-release.zip
 - Upstream Source: https://github.com/MhmRdd/NoHello
 
-### PUI System Interface & Control Suite (`pui-interface-control-suite`)
-- Description: Customized UI theme and control center styling suite specifically engineered for ColorOS 15 and OxygenOS 15.
-- Module URL: https://magisk.yssn.tech/modules/pui-interface-control-suite/
-- Chinese Module URL: https://magisk.yssn.tech/zh/modules/pui-interface-control-suite/
-- Category: https://magisk.yssn.tech/categories/customization-ui/
-- Software Type: flashable-module
-- Source Channel: community
-- Supported Platforms: Magisk, KernelSU, APatch
-- Community Metric: 1,384
-- Latest Release: v15.0.2.84
-- Download Asset: https://apk.magisk.vip/download.php?id=836
-
 ### FreezeIt Background App Optimizer (`freezeit-background-optimizer`)
 - Description: Intelligent background application freezer leveraging Linux kernel cgroups and process freezer subsystems to eliminate standby battery drain and background wakelocks.
 - Module URL: https://magisk.yssn.tech/modules/freezeit-background-optimizer/
@@ -943,8 +751,8 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Source Channel: community
 - Supported Platforms: Magisk, KernelSU, APatch
 - Community Metric: 1,375
-- Latest Release: v2.1.1
-- Download Asset: https://apk.magisk.vip/download.php?id=65
+- Latest Release: v3.0.0
+- Download Asset: https://github.com/Yass5002/magisk-hub-archive/releases/download/v1.0.0/freezeit-background-optimizer-v3.0.0.zip
 
 ### OnePlus Ace 2 Device Identity Spoofer (`oneplus-ace2-device-spoofer`)
 - Description: Systemless build property override injecting OnePlus Ace 2 (PHK110) hardware signatures to unlock 90FPS/120FPS options in competitive mobile games.
@@ -955,8 +763,8 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Source Channel: community
 - Supported Platforms: Magisk, KernelSU, APatch
 - Community Metric: 1,319
-- Latest Release: v1.0
-- Download Asset: https://apk.magisk.vip/download.php?id=169
+- Latest Release: v2026.10.09.2
+- Download Asset: https://github.com/Yass5002/magisk-hub-archive/releases/download/v1.0.0/oneplus-ace2-device-spoofer-v2026.10.09.2.zip
 
 ### Tencent ROG Phone 6 Dimensity Edition Device Spoofer (`tencent-rog6-device-spoofer`)
 - Description: Overrides build fingerprint and manufacturer properties to ASUS ROG Phone 6 Dimensity Supreme Edition (ASUS_AI2203_B) to bypass game graphics caps.
@@ -967,20 +775,8 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Source Channel: community
 - Supported Platforms: Magisk, KernelSU, APatch
 - Community Metric: 1,317
-- Latest Release: v1.0
-- Download Asset: https://apk.magisk.vip/download.php?id=185
-
-### Pikachu Animated Boot Sequence (`pikachu-boot-animation`)
-- Description: Vibrant 1080x1920 60 FPS animated Pikachu boot sequence replacing standard OEM startup graphics with fluid lightning animations.
-- Module URL: https://magisk.yssn.tech/modules/pikachu-boot-animation/
-- Chinese Module URL: https://magisk.yssn.tech/zh/modules/pikachu-boot-animation/
-- Category: https://magisk.yssn.tech/categories/boot-animations-ui/
-- Software Type: flashable-module
-- Source Channel: community
-- Supported Platforms: Magisk, KernelSU, APatch
-- Community Metric: 1,285
-- Latest Release: v1.0
-- Download Asset: https://apk.magisk.vip/download.php?id=417
+- Latest Release: v2026.10.09.2
+- Download Asset: https://github.com/Yass5002/magisk-hub-archive/releases/download/v1.0.0/tencent-rog6-device-spoofer-v2026.10.09.2.zip
 
 ### Tsukushi A Round Gothic Typography Suite (`tsukushi-a-round-gothic-font`)
 - Description: Elegant Japanese Tsukushi A Round Gothic typeface adapted for Android with simplified Chinese glyph harmonization and calibrated 85% UI optical scaling.
@@ -991,8 +787,8 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Source Channel: community
 - Supported Platforms: Magisk, KernelSU, APatch
 - Community Metric: 1,276
-- Latest Release: v20210226
-- Download Asset: https://apk.magisk.vip/download.php?id=219
+- Latest Release: v1.0.220801
+- Download Asset: https://github.com/Yass5002/magisk-hub-archive/releases/download/v1.0.0/tsukushi-a-round-gothic-font-v1.0.220801.zip
 
 ### BH Quantitative Charging Cutoff & Battery Guard (`quantitative-charge-cutoff`)
 - Description: Automated charging controller that enforces customizable upper charge termination thresholds (e.g. stopping at 80% and resuming at 70%) to maximize lithium battery lifespan.
@@ -1003,8 +799,8 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Source Channel: community
 - Supported Platforms: Magisk, KernelSU, APatch
 - Community Metric: 1,224
-- Latest Release: v1.46
-- Download Asset: https://apk.magisk.vip/download.php?id=26
+- Latest Release: 20220530
+- Download Asset: https://github.com/Yass5002/magisk-hub-archive/releases/download/v1.0.0/quantitative-charge-cutoff-20220530.zip
 
 ### Unlock CN GMS (`unlock-cn-gms`)
 - Description: Systemless module that strips cn.google.services and services_updater feature restrictions across OEM partitions to restore Google Location History and Maps Timeline on China-ROM devices.
@@ -1019,18 +815,6 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Download Asset: https://github.com/fei-ke/unlock-cn-gms/releases/download/v3.9/unlock-cn-gms-v3.9.zip
 - Upstream Source: https://github.com/fei-ke/unlock-cn-gms
 
-### Soft Bear Handwritten Typography Suite (`soft-bear-handwritten-font`)
-- Description: Charming and playful handwritten system font replacement featuring smooth glyph outlines, custom numeric characters, and full Roboto font map overriding.
-- Module URL: https://magisk.yssn.tech/modules/soft-bear-handwritten-font/
-- Chinese Module URL: https://magisk.yssn.tech/zh/modules/soft-bear-handwritten-font/
-- Category: https://magisk.yssn.tech/categories/system-typography-fonts/
-- Software Type: flashable-module
-- Source Channel: community
-- Supported Platforms: Magisk, KernelSU, APatch
-- Community Metric: 1,193
-- Latest Release: v1.0
-- Download Asset: https://apk.magisk.vip/download.php?id=224
-
 ### Busybox for Android NDK (`busybox-ndk`)
 - Description: Static NDK-built BusyBox 1.36.1 binary installer for ARM, ARM64, x86, x86_64, and MIPS with SELinux support and systemless symlink management.
 - Module URL: https://magisk.yssn.tech/modules/busybox-ndk/
@@ -1043,30 +827,6 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Latest Release: 13614
 - Download Asset: https://github.com/Magisk-Modules-Repo/busybox-ndk/releases/download/13614/UPDATE-Busybox.Installer.v1.36.1-ALL-signed.zip
 - Upstream Source: https://github.com/Magisk-Modules-Repo/busybox-ndk
-
-### MIUI Display Refresh Rate Locker (`miui-display-refresh-locker`)
-- Description: Locks high refresh rate (120Hz/144Hz) globally on Xiaomi MIUI and HyperOS by disabling dynamic SurfaceFlinger fps detection and vendor Joyose throttling.
-- Module URL: https://magisk.yssn.tech/modules/miui-display-refresh-locker/
-- Chinese Module URL: https://magisk.yssn.tech/zh/modules/miui-display-refresh-locker/
-- Category: https://magisk.yssn.tech/categories/performance-kernel/
-- Software Type: flashable-module
-- Source Channel: community
-- Supported Platforms: Magisk, KernelSU, APatch
-- Community Metric: 1,187
-- Latest Release: v0.02
-- Download Asset: https://apk.magisk.vip/download.php?id=42
-
-### MIUI Theme & Font Rights Enabler (`miui-theme-rights-enabler`)
-- Description: Systemless patch for Xiaomi Theme Manager that unlocks third-party and premium theme importation, permanent font persistence, and removes account authentication checks.
-- Module URL: https://magisk.yssn.tech/modules/miui-theme-rights-enabler/
-- Chinese Module URL: https://magisk.yssn.tech/zh/modules/miui-theme-rights-enabler/
-- Category: https://magisk.yssn.tech/categories/customization-ui/
-- Software Type: flashable-module
-- Source Channel: community
-- Supported Platforms: Magisk, KernelSU, APatch
-- Community Metric: 1,145
-- Latest Release: v2.0.0.0
-- Download Asset: https://apk.magisk.vip/download.php?id=194
 
 ### FAS-RS (`fas-rs`)
 - Description: Frame aware scheduling for android.
@@ -1094,54 +854,6 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Download Asset: https://github.com/lico-n/ZygiskFrida/releases/download/v1.9.0/ZygiskFrida-v1.9.0-release.zip
 - Upstream Source: https://github.com/lico-n/ZygiskFrida
 
-### Apple iOS Classic Boot Animation (`apple-ios-boot-animation`)
-- Description: Minimalist Apple iOS boot sequence featuring the classic monochrome Apple logo with dynamic progress bar on a pure black OLED background.
-- Module URL: https://magisk.yssn.tech/modules/apple-ios-boot-animation/
-- Chinese Module URL: https://magisk.yssn.tech/zh/modules/apple-ios-boot-animation/
-- Category: https://magisk.yssn.tech/categories/boot-animations-ui/
-- Software Type: flashable-module
-- Source Channel: community
-- Supported Platforms: Magisk, KernelSU, APatch
-- Community Metric: 1,100
-- Latest Release: v7.0
-- Download Asset: https://apk.magisk.vip/download.php?id=427
-
-### ColorOS Battery Details & Usage Display Lite (`coloros-battery-details-lite`)
-- Description: Lightweight notification center daemon displaying comprehensive real-time power metrics, battery drain velocity, and hardware sensor telemetry.
-- Module URL: https://magisk.yssn.tech/modules/coloros-battery-details-lite/
-- Chinese Module URL: https://magisk.yssn.tech/zh/modules/coloros-battery-details-lite/
-- Category: https://magisk.yssn.tech/categories/system-utilities/
-- Software Type: flashable-module
-- Source Channel: community
-- Supported Platforms: Magisk, KernelSU, APatch
-- Community Metric: 1,087
-- Latest Release: v1.1
-- Download Asset: https://apk.magisk.vip/download.php?id=28
-
-### MIUI Perfect Icons HD Suite (`miui-perfect-icons`)
-- Description: High-definition 2K vector icon harmonization suite for Xiaomi MIUI Launcher, replacing low-resolution third-party icons with uniform squircles and removing ad badges.
-- Module URL: https://magisk.yssn.tech/modules/miui-perfect-icons/
-- Chinese Module URL: https://magisk.yssn.tech/zh/modules/miui-perfect-icons/
-- Category: https://magisk.yssn.tech/categories/customization-ui/
-- Software Type: flashable-module
-- Source Channel: community
-- Supported Platforms: Magisk, KernelSU, APatch
-- Community Metric: 1,076
-- Latest Release: v2022.03.25
-- Download Asset: https://apk.magisk.vip/download.php?id=213
-
-### Minecraft Pixel Boot Animation (`minecraft-boot-animation`)
-- Description: Retro 8-bit Minecraft block generation and crafting animation systemless replacement for Android boot sequences.
-- Module URL: https://magisk.yssn.tech/modules/minecraft-boot-animation/
-- Chinese Module URL: https://magisk.yssn.tech/zh/modules/minecraft-boot-animation/
-- Category: https://magisk.yssn.tech/categories/boot-animations-ui/
-- Software Type: flashable-module
-- Source Channel: community
-- Supported Platforms: Magisk, KernelSU, APatch
-- Community Metric: 1,045
-- Latest Release: v1.1
-- Download Asset: https://apk.magisk.vip/download.php?id=447
-
 ### MIUI Alpha Launcher Mod (`miui-alpha-launcher-mod`)
 - Description: Enhanced Xiaomi Alpha Launcher systemless modification unlocking custom desktop grid dimensions, app icon hiding, folder animation physics, and full background blur.
 - Module URL: https://magisk.yssn.tech/modules/miui-alpha-launcher-mod/
@@ -1151,56 +863,8 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Source Channel: community
 - Supported Platforms: Magisk, KernelSU, APatch
 - Community Metric: 1,034
-- Latest Release: v4.39.0.5785
-- Download Asset: https://apk.magisk.vip/download.php?id=206
-
-### Hatsune Miku & Luo Tianyi Boot Animation (`miku-luotianyi-boot-animation`)
-- Description: High-definition Vocaloid anime startup animation showcasing Hatsune Miku and Luo Tianyi with fluid frame dynamics.
-- Module URL: https://magisk.yssn.tech/modules/miku-luotianyi-boot-animation/
-- Chinese Module URL: https://magisk.yssn.tech/zh/modules/miku-luotianyi-boot-animation/
-- Category: https://magisk.yssn.tech/categories/boot-animations-ui/
-- Software Type: flashable-module
-- Source Channel: community
-- Supported Platforms: Magisk, KernelSU, APatch
-- Community Metric: 1,015
-- Latest Release: v1.0
-- Download Asset: https://apk.magisk.vip/download.php?id=352
-
-### Nintendo Switch System Sound Effects Mod (`nintendo-switch-system-sounds`)
-- Description: Systemless audio replacement overriding Android UI sounds with Nintendo Switch Joy-Con clicks, screen locks, volume chimes, and charging notifications.
-- Module URL: https://magisk.yssn.tech/modules/nintendo-switch-system-sounds/
-- Chinese Module URL: https://magisk.yssn.tech/zh/modules/nintendo-switch-system-sounds/
-- Category: https://magisk.yssn.tech/categories/audio-dsp-acoustics/
-- Software Type: flashable-module
-- Source Channel: community
-- Supported Platforms: Magisk, KernelSU, APatch
-- Community Metric: 1,012
-- Latest Release: v1.1
-- Download Asset: https://apk.magisk.vip/download.php?id=27
-
-### Earpiece Stereo & Volume Boost (`earpiece-stereo-volume-boost`)
-- Description: Routes media audio through the front call earpiece for pseudo-stereo playback while boosting ALSA mixer analog gain and digital registers.
-- Module URL: https://magisk.yssn.tech/modules/earpiece-stereo-volume-boost/
-- Chinese Module URL: https://magisk.yssn.tech/zh/modules/earpiece-stereo-volume-boost/
-- Category: https://magisk.yssn.tech/categories/audio-dsp-acoustics/
-- Software Type: flashable-module
-- Source Channel: community
-- Supported Platforms: Magisk, KernelSU, APatch
-- Community Metric: 1,007
-- Latest Release: v1.0
-- Download Asset: https://apk.magisk.vip/download.php?id=474
-
-### Honor of Kings 120Hz Ultra High Frame Rate Unlocker (`honor-of-kings-120hz-unlocker`)
-- Description: Systemless iQOO 8 Pro device profile spoofing that unlocks native 120 FPS ultra-high frame rate graphics in Tencent Honor of Kings / Arena of Valor.
-- Module URL: https://magisk.yssn.tech/modules/honor-of-kings-120hz-unlocker/
-- Chinese Module URL: https://magisk.yssn.tech/zh/modules/honor-of-kings-120hz-unlocker/
-- Category: https://magisk.yssn.tech/categories/performance-kernel/
-- Software Type: flashable-module
-- Source Channel: community
-- Supported Platforms: Magisk, KernelSU, APatch
-- Community Metric: 1,007
-- Latest Release: v1.0
-- Download Asset: https://apk.magisk.vip/download.php?id=175
+- Latest Release: v7.5
+- Download Asset: https://github.com/Yass5002/magisk-hub-archive/releases/download/v1.0.0/miui-alpha-launcher-mod-hyperos-v7.5.zip
 
 ### device_faker (`device-faker`)
 - Description: High-performance Rust-based Zygisk module for granular per-application device model spoofing and identity cloaking with modern WebUI support.
@@ -1224,8 +888,8 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Source Channel: community
 - Supported Platforms: Magisk, KernelSU, APatch
 - Community Metric: 955
-- Latest Release: v1.0
-- Download Asset: https://apk.magisk.vip/download.php?id=156
+- Latest Release: v2026.10.09.2
+- Download Asset: https://github.com/Yass5002/magisk-hub-archive/releases/download/v1.0.0/xiaomi-13pro-device-spoofer-v2026.10.09.2.zip
 
 ### OhMyKeymint (`ohmykeymint`)
 - Description: Rust-engineered attestation redirection module hooking Android 12+ keystore2 daemons to route cryptographic attestation to custom KeyMint profiles.
@@ -1275,8 +939,8 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Source Channel: community
 - Supported Platforms: Magisk, KernelSU, APatch
 - Community Metric: 891
-- Latest Release: v13.0
-- Download Asset: https://apk.magisk.vip/download.php?id=477
+- Latest Release: v12
+- Download Asset: https://github.com/Yass5002/magisk-hub-archive/releases/download/v1.0.0/redmi-k20pro-dual-speaker-v12.zip
 
 ### Tsukushi A Round Ultra Bold 5-Weight Font (`tsukushi-a-round-ultra-bold-font`)
 - Description: Heavyweight Japanese Tsukushi A Round Gothic font suite featuring 5 high-density bold typographic weights optimized for high-resolution displays.
@@ -1287,8 +951,8 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Source Channel: community
 - Supported Platforms: Magisk, KernelSU, APatch
 - Community Metric: 860
-- Latest Release: v1.0
-- Download Asset: https://apk.magisk.vip/download.php?id=223
+- Latest Release: v1.0.220801
+- Download Asset: https://github.com/Yass5002/magisk-hub-archive/releases/download/v1.0.0/tsukushi-a-round-ultra-bold-font-v1.0.220801.zip
 
 ### Hide-Navbar (`hide-navbar`)
 - Description: Customizes the appearance of Android navigation bars, enabling true fullscreen gesture navigation by hiding the gesture pill and keyboard spacer.
@@ -1316,18 +980,6 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Download Asset: https://github.com/daboynb/playcurlNEXT/releases/download/v1.19/playcurlNEXT.zip
 - Upstream Source: https://github.com/daboynb/playcurlNEXT
 
-### DAC Noise Floor Filter & Stereo Fix (`dac-noise-floor-filter`)
-- Description: Calibrates Qualcomm WCD9335/Tasha DAC audio mixer paths to filter out low-volume analog hiss and ground loop interference on IEMs.
-- Module URL: https://magisk.yssn.tech/modules/dac-noise-floor-filter/
-- Chinese Module URL: https://magisk.yssn.tech/zh/modules/dac-noise-floor-filter/
-- Category: https://magisk.yssn.tech/categories/audio-dsp-acoustics/
-- Software Type: flashable-module
-- Source Channel: community
-- Supported Platforms: Magisk, KernelSU, APatch
-- Community Metric: 761
-- Latest Release: v3.0
-- Download Asset: https://apk.magisk.vip/download.php?id=476
-
 ### vpnhide (`vpnhide`)
 - Description: Hide active VPN from selected Android apps (kernel module + LSPosed + Zygisk)
 - Module URL: https://magisk.yssn.tech/modules/vpnhide/
@@ -1350,20 +1002,8 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Source Channel: community
 - Supported Platforms: Magisk, KernelSU, APatch
 - Community Metric: 736
-- Latest Release: bate7
-- Download Asset: https://apk.magisk.vip/download.php?id=171
-
-### Thunderbolt Lock & Unlock Sound Effects (`thunderbolt-lock-unlock-sounds`)
-- Description: Replaces stock Android lock and unlock audio cues with crisp, electric Thunderbolt acoustic effects.
-- Module URL: https://magisk.yssn.tech/modules/thunderbolt-lock-unlock-sounds/
-- Chinese Module URL: https://magisk.yssn.tech/zh/modules/thunderbolt-lock-unlock-sounds/
-- Category: https://magisk.yssn.tech/categories/customization-ui/
-- Software Type: flashable-module
-- Source Channel: community
-- Supported Platforms: Magisk, KernelSU, APatch
-- Community Metric: 734
-- Latest Release: v1.0
-- Download Asset: https://apk.magisk.vip/download.php?id=480
+- Latest Release: v7.3-beta.1
+- Download Asset: https://github.com/Yass5002/magisk-hub-archive/releases/download/v1.0.0/xiaomi-dolby-atmos-enhancer-v7.3-beta.1.zip
 
 ### FDE.AI (`fde-ai`)
 - Description: Systemless AI-driven Android optimizer tuning kernel, VM, CPU/GPU governors, thermal throttling, and charging behavior for rooted devices.
@@ -1377,18 +1017,6 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Latest Release: 26.12.1
 - Download Asset: https://github.com/fitsuli/FDE.AI-docs/releases/download/26.12.1/FDE.AI-v26.12.1.apk
 - Upstream Source: https://github.com/fitsuli/FDE.AI-docs
-
-### Google Pixel Boot Animation (Dark) (`google-pixel-boot-animation-dark`)
-- Description: Authentic Google Pixel dark-mode boot animation featuring smooth 60 FPS geometric loading transitions and pure black background.
-- Module URL: https://magisk.yssn.tech/modules/google-pixel-boot-animation-dark/
-- Chinese Module URL: https://magisk.yssn.tech/zh/modules/google-pixel-boot-animation-dark/
-- Category: https://magisk.yssn.tech/categories/boot-animations-ui/
-- Software Type: flashable-module
-- Source Channel: community
-- Supported Platforms: Magisk, KernelSU, APatch
-- Community Metric: 691
-- Latest Release: v1.0
-- Download Asset: https://apk.magisk.vip/download.php?id=188
 
 ### Magic Mount-rs (`meta-magic-mount-rs`)
 - Description: Rust-based metamodule implementing Magic Mount systemless file overlays, custom bind rules, and WebUI configuration for KernelSU and APatch.
@@ -1412,32 +1040,8 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Source Channel: community
 - Supported Platforms: Magisk, KernelSU, APatch
 - Community Metric: 686
-- Latest Release: 183.72
-- Download Asset: https://apk.magisk.vip/download.php?id=174
-
-### Turbo Fast Charge Current Step Booster (`turbo-fast-charge-booster`)
-- Description: Low-level power delivery tuning script modulating thermal thresholds to maintain 2000mA AC charging current and 1100mA USB/wireless charging rates.
-- Module URL: https://magisk.yssn.tech/modules/turbo-fast-charge-booster/
-- Chinese Module URL: https://magisk.yssn.tech/zh/modules/turbo-fast-charge-booster/
-- Category: https://magisk.yssn.tech/categories/battery-power-charging/
-- Software Type: flashable-module
-- Source Channel: community
-- Supported Platforms: Magisk, KernelSU, APatch
-- Community Metric: 655
-- Latest Release: v1.79
-- Download Asset: https://apk.magisk.vip/download.php?id=11
-
-### Automated Full-Charge Disconnect Guard (`auto-charge-disconnect`)
-- Description: Zero-dependency shell watchdog that toggles charging input switches upon reaching 100% and automatically reconnects power when charge drops to 95%.
-- Module URL: https://magisk.yssn.tech/modules/auto-charge-disconnect/
-- Chinese Module URL: https://magisk.yssn.tech/zh/modules/auto-charge-disconnect/
-- Category: https://magisk.yssn.tech/categories/battery-power-charging/
-- Software Type: flashable-module
-- Source Channel: community
-- Supported Platforms: Magisk, KernelSU, APatch
-- Community Metric: 626
-- Latest Release: v1.2
-- Download Asset: https://apk.magisk.vip/download.php?id=8
+- Latest Release: v1.2.1
+- Download Asset: https://github.com/Yass5002/magisk-hub-archive/releases/download/v1.0.0/thermal-controller-bypass-xtherm-v1.2.1.zip
 
 ### Nubia RedMagic 8 Pro Device Identity Spoofer (`redmagic-8pro-device-spoofer`)
 - Description: Systemless device identity spoofer masquerading device properties as Nubia RedMagic 8 Pro (NX729J) to unlock gaming high refresh rates up to 165Hz and extreme gaming profiles.
@@ -1448,8 +1052,8 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Source Channel: community
 - Supported Platforms: Magisk, KernelSU, APatch
 - Community Metric: 616
-- Latest Release: v1
-- Download Asset: https://apk.magisk.vip/download.php?id=180
+- Latest Release: v2026.10.09.2
+- Download Asset: https://github.com/Yass5002/magisk-hub-archive/releases/download/v1.0.0/redmagic-8pro-device-spoofer-v2026.10.09.2.zip
 
 ### Magisk-Ad-Blocking-Module (`magisk-ad-blocking-module`)
 - Description: Magisk module to block ads on android
@@ -1581,18 +1185,6 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Download Asset: https://github.com/evdenis/adb_root/releases/download/v2.0/adb_root-v2.0.zip
 - Upstream Source: https://github.com/evdenis/adb_root
 
-### Redmi K30 Pro Symmetric Dual Speakers (`redmi-k30pro-dual-speaker`)
-- Description: Enables stereo dual speaker audio output on Redmi K30 Pro / POCO F2 Pro by routing media channels through the top earpiece receiver.
-- Module URL: https://magisk.yssn.tech/modules/redmi-k30pro-dual-speaker/
-- Chinese Module URL: https://magisk.yssn.tech/zh/modules/redmi-k30pro-dual-speaker/
-- Category: https://magisk.yssn.tech/categories/audio-dsp-acoustics/
-- Software Type: flashable-module
-- Source Channel: community
-- Supported Platforms: Magisk, KernelSU, APatch
-- Community Metric: 509
-- Latest Release: v2.0
-- Download Asset: https://apk.magisk.vip/download.php?id=478
-
 ### BRENE (`brene`)
 - Description: KernelSU module with SUSFS support and more
 - Module URL: https://magisk.yssn.tech/modules/brene/
@@ -1619,18 +1211,6 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Download Asset: https://github.com/symbuzzer/livebootmodule/releases/download/v6.0.1/livebootmodule.zip
 - Upstream Source: https://github.com/symbuzzer/livebootmodule
 
-### Redmi Dolby Atmos Sound Enhancement (`redmi-dolby-atmos`)
-- Description: Configures vendor audio properties and DAX profiles to unlock Dolby Atmos spatial surround sound and acoustic enhancements on Redmi devices.
-- Module URL: https://magisk.yssn.tech/modules/redmi-dolby-atmos/
-- Chinese Module URL: https://magisk.yssn.tech/zh/modules/redmi-dolby-atmos/
-- Category: https://magisk.yssn.tech/categories/audio-dsp-acoustics/
-- Software Type: flashable-module
-- Source Channel: community
-- Supported Platforms: Magisk, KernelSU, APatch
-- Community Metric: 470
-- Latest Release: v23.11.08
-- Download Asset: https://apk.magisk.vip/download.php?id=469
-
 ### ViPERFX_RE (`viperfx-re`)
 - Description: Reverse Engineering of ViPER4Android FX
 - Module URL: https://magisk.yssn.tech/modules/viperfx-re/
@@ -1656,18 +1236,6 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Latest Release: v7.9.7
 - Download Asset: https://github.com/AlirezaParsi/COPG/releases/download/v7.9.7/COPG-v7.9.7.zip
 - Upstream Source: https://github.com/AlirezaParsi/COPG
-
-### Redmi K20 Pro Dual Speaker Low-Latency Edition (`redmi-k20pro-dual-speaker-low-latency`)
-- Description: Optimized stereo earpiece speaker mod for Redmi K20 Pro / Xiaomi Mi 9T Pro that resolves audio playback latency and eliminates distortion.
-- Module URL: https://magisk.yssn.tech/modules/redmi-k20pro-dual-speaker-low-latency/
-- Chinese Module URL: https://magisk.yssn.tech/zh/modules/redmi-k20pro-dual-speaker-low-latency/
-- Category: https://magisk.yssn.tech/categories/audio-dsp-acoustics/
-- Software Type: flashable-module
-- Source Channel: community
-- Supported Platforms: Magisk, KernelSU, APatch
-- Community Metric: 453
-- Latest Release: v1.0
-- Download Asset: https://apk.magisk.vip/download.php?id=471
 
 ### Magisk-iOS-Emoji (`magisk-ios-emoji`)
 - Description: Systemlessly replaces emoji font with iOS Emoji
@@ -3085,6 +2653,19 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Download Asset: https://github.com/mango0oo/G-News-Control/releases/download/V2_20.09.2025/G-News.Control.V2.zip
 - Upstream Source: https://github.com/mango0oo/G-News-Control
 
+### IHateAds (`ihateads`)
+- Description: Zero-reboot Rust DNS and HTTPS ad blocker for rooted Android 10–17+ with hotspot ad blocking, per-app firewall, WireGuard without consuming the VPN slot, and an integrated WebUI.
+- Module URL: https://magisk.yssn.tech/modules/ihateads/
+- Chinese Module URL: https://magisk.yssn.tech/zh/modules/ihateads/
+- Category: https://magisk.yssn.tech/categories/networking-proxies/
+- Software Type: flashable-module
+- Source Channel: github
+- Supported Platforms: Magisk, KernelSU, APatch
+- GitHub Stars: 17
+- Latest Release: v1.0.171
+- Download Asset: https://github.com/ash-iir/ihateads/releases/download/v1.0.171/ihateads-v1.0.171-universal.zip
+- Upstream Source: https://github.com/ash-iir/ihateads
+
 ### disable-low-ram (`disable-low-ram`)
 - Description: Magisk module to disable Low-RAM flag on Android Go devices
 - Module URL: https://magisk.yssn.tech/modules/disable-low-ram/
@@ -3331,3 +2912,16 @@ Repository: https://github.com/Yass5002/magisk-hub
 - Latest Release: Latest
 - Download Asset: https://github.com/AdalynAstatine/rsync-magisk/releases/download/Latest/rsync-magisk.zip
 - Upstream Source: https://github.com/AdalynAstatine/rsync-magisk
+
+### HyperOS Torch Hold (`hyperos-torch-hold`)
+- Description: Hold the physical power button on Xiaomi HyperOS to toggle the stock flashlight via miui.intent.action.TOGGLE_TORCH, with configurable hold threshold and Magisk Action toggle.
+- Module URL: https://magisk.yssn.tech/modules/hyperos-torch-hold/
+- Chinese Module URL: https://magisk.yssn.tech/zh/modules/hyperos-torch-hold/
+- Category: https://magisk.yssn.tech/categories/customization-ui/
+- Software Type: flashable-module
+- Source Channel: github
+- Supported Platforms: Magisk
+- GitHub Stars: 0
+- Latest Release: v1.2
+- Download Asset: https://github.com/mchipta/HyperOS-Torch-Hold/releases/download/v1.2/HyperOS-Torch-Hold-1.2.zip
+- Upstream Source: https://github.com/mchipta/HyperOS-Torch-Hold
