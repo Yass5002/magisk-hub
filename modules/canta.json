@@ -14,12 +14,12 @@
   ],
   "license": "LGPL-3.0",
   "icon": "assets/icons/canta.png",
-  "stars": 8923,
+  "stars": 8939,
   "latestRelease": {
-    "tag": "v4.3.0",
-    "publishedAt": "2026-12-28T17:46:41Z",
-    "url": "https://github.com/samolego/Canta/releases/tag/v4.3.0",
-    "downloadUrl": "https://github.com/samolego/Canta/releases/download/v4.3.0/androidApp-release.apk",
+    "tag": "v4.3.1",
+    "publishedAt": "2026-12-29T21:38:54Z",
+    "url": "https://github.com/samolego/Canta/releases/tag/v4.3.1",
+    "downloadUrl": "https://github.com/samolego/Canta/releases/download/v4.3.1/androidApp-release.apk",
     "assetName": "androidApp-release.apk"
   },
   "seo": {
