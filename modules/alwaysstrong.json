@@ -15,14 +15,14 @@
   ],
   "license": "GPL-3.0",
   "icon": "assets/icons/alwaysstrong.png",
-  "stars": 138,
+  "stars": 141,
   "contentTier": 1,
   "latestRelease": {
-    "tag": "v1.0.6.1",
-    "publishedAt": "2026-11-12T00:21:42.219Z",
-    "url": "https://gitlab.com/Evokerr/AlwaysStrong/-/releases/v1.0.6.1",
-    "downloadUrl": "https://gitlab.com/api/v4/projects/87739512/packages/generic/AlwaysStrong/v1.0.6.1/AlwaysStrong-v1.0.6.1.zip",
-    "assetName": "AlwaysStrong-v1.0.6.1.zip"
+    "tag": "v1.0.7",
+    "publishedAt": "2026-12-29T11:30:27.159Z",
+    "url": "https://gitlab.com/Evokerr/AlwaysStrong/-/releases/v1.0.7",
+    "downloadUrl": "https://gitlab.com/api/v4/projects/87739512/packages/generic/AlwaysStrong/v1.0.7/AlwaysStrong-v1.0.7.zip",
+    "assetName": "AlwaysStrong-v1.0.7.zip"
   },
   "seo": {
     "title": "AlwaysStrong – Download (Magisk/KSU/APatch) | Magisk Hub",

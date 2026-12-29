@@ -10,13 +10,13 @@
   ],
   "license": "GPL-3.0",
   "icon": "assets/icons/netproxy-magisk.png",
-  "stars": 1624,
+  "stars": 1626,
   "latestRelease": {
-    "tag": "v9.2.5",
-    "publishedAt": "2026-12-28T03:46:45Z",
-    "url": "https://github.com/NetProxy-Project/NetProxy/releases/tag/v9.2.5",
-    "downloadUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v9.2.5/NetProxy_v9.2.5_1346_android_arm64.zip",
-    "assetName": "NetProxy_v9.2.5_1346_android_arm64.zip"
+    "tag": "v9.2.6",
+    "publishedAt": "2026-12-29T06:46:00Z",
+    "url": "https://github.com/NetProxy-Project/NetProxy/releases/tag/v9.2.6",
+    "downloadUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v9.2.6/NetProxy_v9.2.6_1350_android_arm64.zip",
+    "assetName": "NetProxy_v9.2.6_1350_android_arm64.zip"
   },
   "seo": {
     "title": "NetProxy-Magisk – Download (Magisk) | Magisk Hub",

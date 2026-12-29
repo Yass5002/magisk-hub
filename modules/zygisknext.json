@@ -12,13 +12,13 @@
   ],
   "license": "Proprietary",
   "icon": "assets/icons/zygisknext.png",
-  "stars": 11860,
+  "stars": 11887,
   "latestRelease": {
-    "tag": "v1.5.3",
-    "publishedAt": "2026-11-07T16:32:11Z",
-    "url": "https://github.com/Dr-TSNG/ZygiskNext/releases/tag/v1.5.3",
-    "downloadUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.5.3/Zygisk-Next-1.5.3-880-22a1bf5-release.zip",
-    "assetName": "Zygisk-Next-1.5.3-880-22a1bf5-release.zip"
+    "tag": "v1.5.4",
+    "publishedAt": "2026-12-29T10:26:31Z",
+    "url": "https://github.com/Dr-TSNG/ZygiskNext/releases/tag/v1.5.4",
+    "downloadUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.5.4/Zygisk-Next-1.5.4-905-8e766fa-release.zip",
+    "assetName": "Zygisk-Next-1.5.4-905-8e766fa-release.zip"
   },
   "seo": {
     "title": "Zygisk Next – Download (Magisk/KSU/APatch) | Magisk Hub",
