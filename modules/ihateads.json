@@ -12,13 +12,13 @@
   ],
   "license": "MIT",
   "icon": "assets/icons/ihateads.png",
-  "stars": 19,
+  "stars": 18,
   "latestRelease": {
-    "tag": "v1.0.172",
-    "publishedAt": "2026-12-28T15:09:05Z",
-    "url": "https://github.com/ash-iir/ihateads/releases/tag/v1.0.172",
-    "downloadUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.172/ihateads-v1.0.172-universal.zip",
-    "assetName": "ihateads-v1.0.172-universal.zip"
+    "tag": "v1.0.179",
+    "publishedAt": "2026-12-29T00:23:48Z",
+    "url": "https://github.com/ash-iir/ihateads/releases/tag/v1.0.179",
+    "downloadUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.179/ihateads-v1.0.179-universal.zip",
+    "assetName": "ihateads-v1.0.179-universal.zip"
   },
   "seo": {
     "title": "IHateAds – Zero-Reboot Rust DNS & HTTPS Ad Blocker | Magisk Hub",
