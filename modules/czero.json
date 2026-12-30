@@ -11,13 +11,13 @@
   ],
   "license": "GPL-3.0",
   "icon": "assets/icons/czero.png",
-  "stars": 295,
+  "stars": 294,
   "latestRelease": {
-    "tag": "v1.3.44",
-    "publishedAt": "2026-12-19T16:45:57Z",
-    "url": "https://github.com/Nagikun0/CZero/releases/tag/v1.3.44",
-    "downloadUrl": "https://github.com/Nagikun0/CZero/releases/download/v1.3.44/CZero_v1.3.44.zip",
-    "assetName": "CZero_v1.3.44.zip"
+    "tag": "v1.3.45",
+    "publishedAt": "2026-12-30T11:05:32Z",
+    "url": "https://github.com/Nagikun0/CZero/releases/tag/v1.3.45",
+    "downloadUrl": "https://github.com/Nagikun0/CZero/releases/download/v1.3.45/CZero_v1.3.45.zip",
+    "assetName": "CZero_v1.3.45.zip"
   },
   "seo": {
     "title": "CZero – Download (Magisk/KSU) | Magisk Hub",

@@ -10,13 +10,13 @@
   ],
   "license": "GPL-3.0",
   "icon": "assets/icons/zerotier-magisk.png",
-  "stars": 155,
+  "stars": 156,
   "latestRelease": {
-    "tag": "v1.14.2-2",
-    "publishedAt": "2025-04-11T05:57:01Z",
-    "url": "https://github.com/eventlOwOp/zerotier-magisk/releases/tag/v1.14.2-2",
-    "downloadUrl": "https://github.com/eventlOwOp/zerotier-magisk/releases/download/v1.14.2-2/zerotier-magisk-aarch64-ndk-4191d8c.zip",
-    "assetName": "zerotier-magisk-aarch64-ndk-4191d8c.zip"
+    "tag": "v1.16.2",
+    "publishedAt": "2026-12-30T08:49:34Z",
+    "url": "https://github.com/eventlOwOp/zerotier-magisk/releases/tag/v1.16.2",
+    "downloadUrl": "https://github.com/eventlOwOp/zerotier-magisk/releases/download/v1.16.2/zerotier-magisk-v1.16.2-aarch64-gcc.zip",
+    "assetName": "zerotier-magisk-v1.16.2-aarch64-gcc.zip"
   },
   "seo": {
     "title": "zerotier-magisk – Download (Magisk) | Magisk Hub",
